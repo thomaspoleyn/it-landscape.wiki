@@ -1,1 +1,1 @@
-Dit is een footer
+Auteur: Thomas Poleyn | IT Landscape | © 2025
