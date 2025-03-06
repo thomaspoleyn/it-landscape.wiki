@@ -1,6 +1,4 @@
 # IT Landscape GitHub Wiki 
-Author: Thomas Poleyn
-Start Date: 06/03/2025
 
 ## Welkom op mijn Wiki pagina. 
 Op deze Wiki zal je documentatie vinden over Docker, CMS, ERP en MongoDB.
