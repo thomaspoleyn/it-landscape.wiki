@@ -25,36 +25,36 @@ docker build -t getting-started .
 ```
 
 ## Essentiële Dockercommando's
-
-Toont in de Terminal van alle containers die opgestart zijn.
+### Lijst van alle actieve containers
 
 ```
 docker ps
 ```
-
-Verschil met dit command is dat ook nog eens de gestopte/niet actieve containers laat zien.
+### Lijst alle actieve en niet actieve containers
 
 ```
 docker ps --al
 ```
 
-Dit commando zorgt ervoor om een container op niet actief te zetten.
+### Stoppen van een container
 
 ```
 docker stop <container_id>
 ```
 
-Zorgt ervoor om een container te verwijderen.
+### Container verwijderen
 
 ```
 bash docker rm <container_id>
 ```
 
-Deze uitbreiding zorgt ervoor dat je container die actief staat dat je kan stoppen en verwijderen.
+### Container stoppen en verwijderen
 
 ```
 docker rm –f <container_id>
 ```
+>[!NOTE]
+> Gelieve op de plaats <container_id> wel de container ID te plaatsen bv. docker start f7a6fce88905
 
 ## Wat is een Dockerfile?
 
