@@ -13,35 +13,48 @@ Docker kan je installeren via de officiële website: [https://www.docker.com/](h
 
 Nadat het programma geinstalleeërd is het aangeraden om nog eens je computer opnieuw op starten zodat Docker correct kan opstarten.
 
-**Let op!** Zorg dat je de correct versie kiest die overeenkomt met jouw besturingssysteem.
+> [!Warning] 
+> Zorg dat je de correct versie kiest die overeenkomt met jouw besturingssysteem.
 
 ![image](https://github.com/user-attachments/assets/80972b5f-d95a-499b-b0b2-f860a3c59d5b)
 
 
 ## Basiscommando's Docker
-**`docker build -t getting-started .`**
+```
+docker build -t getting-started .
+```
 
 ## Essentiële Dockercommando's
 
 Toont in de Terminal van alle containers die opgestart zijn.
 
-**`docker ps`**
+```
+docker ps
+```
 
 Verschil met dit command is dat ook nog eens de gestopte/niet actieve containers laat zien.
 
-**`docker ps --al`**
+```
+docker ps --al
+```
 
 Dit commando zorgt ervoor om een container op niet actief te zetten.
 
-**`docker stop <container_id>`**
+```
+docker stop <container_id>
+```
 
 Zorgt ervoor om een container te verwijderen.
 
-**`docker rm <container_id>`**
+```
+bash docker rm <container_id>
+```
 
 Deze uitbreiding zorgt ervoor dat je container die actief staat dat je kan stoppen en verwijderen.
 
-**`docker rm –f <container_id>`**
+```
+docker rm –f <container_id>
+```
 
 ## Wat is een Dockerfile?
 
