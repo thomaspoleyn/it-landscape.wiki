@@ -1,5 +1,8 @@
 # Wat is Docker?
 
+
+[Video](https://www.youtube.com/watch?v=Gjnup-PuquQ&ab_channel=Fireship)
+
 ## Waarom wordt Docker op de dag vandaag toegepast?
 
 ## Hoe installeer je Docker?
