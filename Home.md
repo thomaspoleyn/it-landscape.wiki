@@ -1,5 +1,5 @@
-# Welcome to the IT_Landscape wiki!
-
+# IT Landscape GitHub Wiki 
+Author: Thomas Poleyn
 
 
 [Docker Inleiding](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Inleiding)
