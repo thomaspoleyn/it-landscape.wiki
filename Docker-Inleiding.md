@@ -7,7 +7,7 @@
 Docker kan je installeren via de officiële website: [https://www.docker.com/](https://www.docker.com/)
 Nadat je het programma is geinstalleeërd is het aangeraden om nog eens je computer opnieuw op starten zodat Docker correct kan opstarten.
 
-**Waarschuwing:** Hou wel rekening met welk versie die je kiest die overeenkomt met het besturingssysteem.
+**Let op!** Zorg dat je de correct versie kiest die overeenkomt met jouw besturingssysteem.
 
 ![image](https://github.com/user-attachments/assets/80972b5f-d95a-499b-b0b2-f860a3c59d5b)
 
