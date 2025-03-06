@@ -1,14 +1,15 @@
 # Wat is Docker?
 
-
-[Video](https://www.youtube.com/watch?v=Gjnup-PuquQ&ab_channel=Fireship)
-
-## Waarom wordt Docker op de dag vandaag toegepast?
+## Waarom wordt Docker op de dag van vandaag gebruikt?
 
 ## Hoe installeer je Docker?
 
-## Basiscommando's Docker
+Docker kan je installeren via de officiële website:
 
+[https://www.docker.com/](https://www.docker.com/)
+
+## Basiscommando's Docker
+`docker build -t getting-started .`
 
 ## Essentiële Dockercommando's
 
