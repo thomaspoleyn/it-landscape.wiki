@@ -1,9 +1,10 @@
 # Wat is Docker?
 Docker is een open-source platform om applicaties te delen.
 
-Binnen Docker kan je dus geen besturingssysteem installeren zoals in een virtuele machine.
+> [!NOTE]
+> Binnen Docker kan je dus geen besturingssysteem installeren zoals een virtuele machine bv.
 
-## Waarom wordt Docker op de dag van vandaag gebruikt?
+## Waarom wordt Docker tot op de dag van vandaag gebruikt?
 * Het zorgt _It works on my machine probleem op_ zodat iedere developer op de zelfde versie kan programmeren
 * 
 
@@ -35,21 +36,15 @@ docker ps
 ```
 docker ps --al
 ```
-
 ### Stoppen van een container
-
 ```
 docker stop <container_id>
 ```
-
 ### Container verwijderen
-
 ```
 bash docker rm <container_id>
 ```
-
 ### Container stoppen en verwijderen
-
 ```
 docker rm –f <container_id>
 ```
