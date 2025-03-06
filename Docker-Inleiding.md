@@ -19,6 +19,8 @@ Nadat het programma geinstalleeërd is het aangeraden om nog eens je computer op
 
 ![image](https://github.com/user-attachments/assets/80972b5f-d95a-499b-b0b2-f860a3c59d5b)
 
+# Hoe maak je container aan?
+# Hoe maak je een Image aan?
 
 ## Basiscommando's Docker
 ```
