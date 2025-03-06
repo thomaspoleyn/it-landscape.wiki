@@ -4,9 +4,7 @@
 
 ## Hoe installeer je Docker?
 
-Docker kan je installeren via de officiële website:
-
-[https://www.docker.com/](https://www.docker.com/)
+Docker kan je installeren via de officiële website: [https://www.docker.com/](https://www.docker.com/)
 
 ## Basiscommando's Docker
 `docker build -t getting-started .`
