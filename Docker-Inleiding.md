@@ -21,8 +21,6 @@ Nadat het programma geinstalleeërd is het aangeraden om nog eens je computer op
 ## Basiscommando's Docker
 `docker build -t getting-started .`
 
-
-
 ## Essentiële Dockercommando's
 Toont in de Terminal van alle containers die opgestart zijn.
 `docker ps`
