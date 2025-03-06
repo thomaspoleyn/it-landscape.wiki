@@ -1,6 +1,11 @@
 # Wat is Docker?
+Docker is een open-source platform om applicaties te delen.
+
+Binnen Docker kan je dus geen besturingssysteem installeren zoals in een virtuele machine.
 
 ## Waarom wordt Docker op de dag van vandaag gebruikt?
+* Het zorgt _It works on my machine probleem op_ zodat iedere developer op de zelfde versie kan programmeren
+* 
 
 ## Hoe installeer je Docker?
 
