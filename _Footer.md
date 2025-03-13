@@ -1,1 +1,1 @@
-Auteur: Thomas Poleyn | Opleiding: Graduaat Programmeren | OPO: IT Landscape | Lector: Bart Thumas | 2025
+Auteur: Thomas Poleyn | Opleiding: Graduaat Programmeren | OPO: IT Landscape | 2025 - ©
