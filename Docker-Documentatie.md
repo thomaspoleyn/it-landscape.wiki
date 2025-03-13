@@ -22,8 +22,14 @@ Nadat het programma geinstalleeërd is het aangeraden om nog eens je computer op
 
 ![image](https://github.com/user-attachments/assets/80972b5f-d95a-499b-b0b2-f860a3c59d5b)
 
-# Hoe maak je container aan?
+Zodra **Docker is geïnstalleerd,** kun je in de **Terminal** het commando `docker version` **uitvoeren** om te controleren of de **installatie** is **geslaagd** 
+en om te zien welke **versie** van **Docker** je hebt.
 
+![image](https://github.com/user-attachments/assets/47117f1e-f8d0-4444-811f-33688f76e652)
+
+
+# Hoe maak je container aan?
+Voordat de je een container kan aanmaken/bouwen moet je eerst een Docker File hebben.
 
 
 # Hoe maak je een Image aan?
