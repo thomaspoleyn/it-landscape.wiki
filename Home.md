@@ -9,7 +9,7 @@ De doelgroep voor deze documentatie is gericht voor beginners die nog nooit met 
 ***
 
 ### Hieronder kan je inhoudsopgave met links met uitgebreide documentatie:
-[Docker Documentaite](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
+[Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
 
 [CMS Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/CMS-Documentatie)
 
