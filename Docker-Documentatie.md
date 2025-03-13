@@ -1,5 +1,8 @@
 # Wat is Docker?
-Docker is een open-source platform om applicaties te delen.
+Docker is een open-source platform waar software-ontwikkelaars eenvoudig applicaties te delen en ontwikkelen.
+De software of applicatie wordt verpakt in containers en kunnen ze daarop verder op distribueren.
+
+
 
 > [!NOTE]
 > Binnen Docker kan je dus geen besturingssysteem installeren zoals een virtuele machine bv.
@@ -20,6 +23,9 @@ Nadat het programma geinstalleeërd is het aangeraden om nog eens je computer op
 ![image](https://github.com/user-attachments/assets/80972b5f-d95a-499b-b0b2-f860a3c59d5b)
 
 # Hoe maak je container aan?
+
+
+
 # Hoe maak je een Image aan?
 
 ## Basiscommando's Docker
@@ -54,24 +60,30 @@ docker rm –f <container_id>
 > Gelieve op de plaats <container_id> wel de container ID te plaatsen bv. docker start f7a6fce88905
 
 ## Wat is een Dockerfile?
-Een Dockerfile is een bestand zonder extensie waarbij je instructies instelt hoe een Docker-Image moet gebouwd worden. 
-Wanneer je als Developer/ontwikkelaar een applicatie wilt uitwerken en dit op een Docker Container wilt draaien 
-dan ben je verplict om een Dockerfile aan te maken. Dit zorgt ervoor dat je software op elke computer of server op dezelfde manier werkt.
+Een **Dockerfile **is een **bestand zonder extensie** waarbij je **instructies instelt** hoe een **Docker-Image moet gebouwd worden.** 
+Wanneer je als Developer/ontwikkelaar een applicatie wilt uitwerken en dit op een **Docker Container wilt draaien **
+dan ben je **verplict **om een **Dockerfile **aan te maken. Dit zorgt ervoor dat je **software **op **elke computer of server op dezelfde manier werkt.**
 
 
-Screenshot waar de Dockerfile wordt  geplaats
+Screenshot waar de **Dockerfile **wordt  geplaats
 
 ![image](https://github.com/user-attachments/assets/b7db39cc-8865-4d82-8a19-92b1ed3d9c20)
 
 
 > [!Warning] 
-> Let op! Wanneer je een Docker File aanmaakt mag je geen bestandsextentie achteraan toevoegen zoals`.txt` of `.docker`
+> **Let op!** Wanneer je een Docker File aanmaakt mag je geen bestandsextentie achteraan toevoegen zoals `.txt` of `.docker`
 > 
 > Het is aangeraden om de Docker File helemaal bovenaan in je root folder te plaatsen van je applicatie folder.
 
 ## Wat doet Docker Compose?
 Docker Compose is een tool om 
 
+
+### Bronnen:
+
+[Wat is Docker?](https://www.combell.com/nl/blog/wat-is-docker/)
+
+[Wat is Docker en waarom wil je ermee werken?](https://learn.microsoft.com/nl-nl/dotnet/architecture/microservices/container-docker-introduction/docker-defined)
 
 
 Documenteer (Wiki)
