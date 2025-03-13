@@ -1,3 +1,5 @@
+![itl-banner](https://github.com/user-attachments/assets/284aeb17-1ca6-41fd-9e1a-2474dcb0785e)
+
 # IT Landscape GitHub Wiki 
 
 ## Welkom op mijn Wiki pagina. 
