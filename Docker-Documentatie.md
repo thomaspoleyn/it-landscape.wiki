@@ -1,8 +1,25 @@
 # Wat is Docker?
-Docker is een open-source platform waar software-ontwikkelaars eenvoudig applicaties kunnen delen en ontwikkelen.
-De software of applicatie wordt verpakt in containers en de software-ontwikkelaars kunnen daarop verder distribueren.
 
+Wel heb je ooit al eens werkende code op jouw machine dan overzet naar een andere computer of aan een collega gegeven maar het blijkt niet te werken?
+Of heb je al eens geprobeerd om stapewijs een installatie te volgen via een documentatie maar het blijkt toch niet te werken?
+Heb je ook al eens meegemaakt wanneer je een appplicatie installeerd dat de dag nog werkt maar de volgende dag moet je update uitvoeren de applicatie werkt volgens niet meer? 
 
+Al deze vervelende opgesommede problemen zorgen voor frustatie of dat je applicatie volledig niet meer werkt.
+De kern van dit probleem is dat er meer aan de hand is dan je source-code. Je moet ervoor zorgen dat alle juiste versie en dependencies zijn geinstalleerd.
+Dat je besturingssystemen al nodige packages heeft geinstalleerd, config files en dat permissie juist in gesteld enzovoort...
+
+**Gelukkig is er Docker die met deze problemen kan helpen!**
+Docker is een open-source platform waar software voor het inzetten en uitvoeren van container applicaties.
+Docker lost al deze problemen met het gebruik van containers, die geïsoleerde groepen processen.
+Elke container heeft zijn eigen file-system dat alles heeft om een jouw applicatie van dependencies, packages te kunnen draaien.
+
+Dus alle problemen die conflicten geven zoals hidden dependencies, system upgrades van de host die code breken zijn nu verdwenen dankzij Docker Containers.
+Containers zijn van elkaar isoleert en maken gebruik van Kernel Isolation features dus hebben containers maar een beperkte mogelijkheid om elkaar te verstoren of vechten voor het netwerk tenzij je de container specifiek extra permissies heeft.
+
+Dit klinkt zeer gelijkaardig wanneer je gebruik maak van een virtual machine.
+Maar toch is er een verschil, bij een VM is draait dit systeem veel dragen en komt veel meer kijken op gebied van hosting en hardware en wat het minder interessant maakt om applicaties op te draaien. Wat ook nog interessant is om te weten is dat VM meestal op Gigabytes veel opslag voor nodig terwijl Docker Containers enkel maar megabytes nodig waardoor ze sneller opstarten en betere efficënte prestaties opleveren.
+
+Wat een Docker Image voorzorgt is dat niet alle progressen opneemt van een virtual machine en zich bijna gedraagt als een eigen virtual machine in een virtual machine
 
 > [!NOTE]
 > Binnen Docker kan je dus geen besturingssysteem installeren zoals een virtuele machine bv.
@@ -55,6 +72,7 @@ _(Bekijk onderstaande screenshot)_
 docker ps --al
 ```
 _(Bekijk onderstaande screenshot)_
+
 ![image](https://github.com/user-attachments/assets/c4c03794-64b7-43b3-ad9a-7d6cb43c107e)
 
 
@@ -63,6 +81,7 @@ _(Bekijk onderstaande screenshot)_
 docker stop <container_id>
 ```
 _(Bekijk onderstaande screenshot)_
+
 ![image](https://github.com/user-attachments/assets/d355c757-521e-4c4d-b26a-72f637bf49b7)
 
 ### Container verwijderen
