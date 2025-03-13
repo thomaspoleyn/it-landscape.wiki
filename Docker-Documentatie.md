@@ -8,25 +8,39 @@ Al deze vervelende opgesommede problemen zorgen voor frustatie of dat je applica
 De kern van dit probleem is dat er meer aan de hand is dan je source-code. Je moet ervoor zorgen dat alle juiste versie en dependencies zijn geinstalleerd.
 Dat je besturingssystemen al nodige packages heeft geinstalleerd, config files en dat permissie juist in gesteld enzovoort...
 
+### De oplossing: Docker 🐳
+
 **Gelukkig is er Docker die met deze problemen kan helpen!**
 Docker is een open-source platform waar software voor het inzetten en uitvoeren van container applicaties.
 Docker lost al deze problemen met het gebruik van containers, die geïsoleerde groepen processen.
 Elke container heeft zijn eigen file-system dat alles heeft om een jouw applicatie van dependencies, packages te kunnen draaien.
 
-Dus alle problemen die conflicten geven zoals hidden dependencies, system upgrades van de host die code breken zijn nu verdwenen dankzij Docker Containers.
-Containers zijn van elkaar isoleert en maken gebruik van Kernel Isolation features dus hebben containers maar een beperkte mogelijkheid om elkaar te verstoren of vechten voor het netwerk tenzij je de container specifiek extra permissies heeft.
+### Voordelen van Docker ✅
 
-Dit klinkt zeer gelijkaardig wanneer je gebruik maak van een virtual machine.
-Maar toch is er een verschil, bij een VM is draait dit systeem veel dragen en komt veel meer kijken op gebied van hosting en hardware en wat het minder interessant maakt om applicaties op te draaien. Wat ook nog interessant is om te weten is dat VM meestal op Gigabytes veel opslag voor nodig terwijl Docker Containers enkel maar megabytes nodig waardoor ze sneller opstarten en betere efficënte prestaties opleveren.
+- **Geen niet correcte versie conflicten**: Alles wat je applicatie nodig heeft, zit in de container.
+- **Geen problemen door systeemupdates**: De container is geïsoleerd van de host.
+- **Sneller dan virtual machines**: Containers gebruiken minder opslag en starten sneller op.
+- **Makkelijker te delen en te deployen**: Bouw een container op je machine en draai dezelfde container overal.
 
-Wat een Docker Image voorzorgt is dat niet alle progressen opneemt van een virtual machine en zich bijna gedraagt als een eigen virtual machine in een virtual machine
+### Containers vs. Virtual Machines 💡
+
+Hoewel containers lijken op virtual machines, toch zijn er verschillen.
+
+_(Hieronder vindt je overzicht tabel met de verschillen.)_
+| Eigenschap       | Virtual Machine       | Docker Container    |
+|------------------|-----------------------|---------------------|
+| Opslagruimte     | Gigabytes             | Megabytes           |
+| Opstarttijd      | Enkele minuten        | Enkele seconden     |
+| Isolatie         | Volledig OS per VM    | Gedeelde kernel     |
+| Systeemimpact    | Zwaarder              | Lichter             |
+
+Docker maakt het eenvoudig om applicaties te ontwikkelen, te testen en te distribueren zonder dat je je zorgen hoeft te maken over verschillen tussen systemen. Geen "het werkt op mijn machine"-problemen meer!
+
+### Conclusie: Waarom wordt Docker tot op de dag van vandaag gebruikt? 🎯
+* Het lost _It works on my machine probleem op_ zodat iedere developer in dezelfde versie kan programmeren.
 
 > [!NOTE]
 > Binnen Docker kan je dus geen besturingssysteem installeren zoals een virtuele machine bv.
-
-## Waarom wordt Docker tot op de dag van vandaag gebruikt?
-* Het lost _It works on my machine probleem op_ zodat iedere developer in dezelfde versie kan programmeren.
-* 
 
 ## Hoe installeer je Docker?
 
