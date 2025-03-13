@@ -73,7 +73,33 @@ Screenshot waar de **Dockerfile **wordt  geplaats
 > [!Warning] 
 > **Let op!** Wanneer je een Docker File aanmaakt mag je geen bestandsextentie achteraan toevoegen zoals `.txt` of `.docker`
 > 
-> Het is aangeraden om de Docker File helemaal bovenaan in je root folder te plaatsen van je applicatie folder.
+> Het is aangeraden om de Docker File helemaal bovenaan in je root folder te plaatsen op hetzelfde niveau waar de package.json file zich bevind.
+
+
+### Wat bestaat een Dockerfile uit?
+
+Bekijk screenshot
+
+![image](https://github.com/user-attachments/assets/4f07a437-401f-4cab-a277-b55ff43a179b)
+
+Je merkt op dat file uit verschillende lagen bestaat. 
+Ik ligt even kort wat ze lijn per lijn daadwerkelijke doen:
+
+`FROM node:18-alpine`
+Definieert de image die zal worden gebruikt in de container.
+
+`WORKDIR /app`
+Hiermee wordt de working directory in de container ingesteld en zorgt ervoor dat alle volgende commando's indeze directory zullen worden uitgevoerd.
+
+`COPY..`
+Kopieert alle bestanden uit de huidige directory van je local machine naar de container in de app-directory.
+
+`RUN yarn install --production`
+Dit commando gaat alle nodige productiondependencies voor het project installeren. Hier start de Node-js server mee op.
+
+`CMD`
+Dit bepaalt het standaardcommando dat wordt uitgevoerd wanneer de container start.
+
 
 ## Wat doet Docker Compose?
 Docker Compose is een tool om 
@@ -84,6 +110,10 @@ Docker Compose is een tool om
 [Wat is Docker?](https://www.combell.com/nl/blog/wat-is-docker/)
 
 [Wat is Docker en waarom wil je ermee werken?](https://learn.microsoft.com/nl-nl/dotnet/architecture/microservices/container-docker-introduction/docker-defined)
+
+[What is a DOckerfile?](https://www.geeksforgeeks.org/what-is-dockerfile/)
+
+[Dockerfile Overview](https://docs.docker.com/build/concepts/dockerfile/)
 
 
 Documenteer (Wiki)
