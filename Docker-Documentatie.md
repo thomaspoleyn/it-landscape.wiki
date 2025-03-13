@@ -39,15 +39,26 @@ docker build -t getting-started .
 ```
 docker ps
 ```
+_(Bekijk onderstaande screenshot)_
+
+![image](https://github.com/user-attachments/assets/ad6c8549-5d7a-4ea5-98a3-24196fe0d30c)
+
 ### Lijst alle actieve en niet actieve containers
 
 ```
 docker ps --al
 ```
+_(Bekijk onderstaande screenshot)_
+![image](https://github.com/user-attachments/assets/c4c03794-64b7-43b3-ad9a-7d6cb43c107e)
+
+
 ### Stoppen van een container
 ```
 docker stop <container_id>
 ```
+_(Bekijk onderstaande screenshot)_
+![image](https://github.com/user-attachments/assets/d355c757-521e-4c4d-b26a-72f637bf49b7)
+
 ### Container verwijderen
 ```
 bash docker rm <container_id>
@@ -103,6 +114,11 @@ Dit bepaalt het standaardcommando dat wordt uitgevoerd wanneer de container star
 
 ## Wat doet Docker Compose?
 Docker Compose is een tool om 
+
+
+Zie screenshot
+![image](https://github.com/user-attachments/assets/e943a9f5-7f73-4655-9363-e7061a7f8874)
+
 
 
 ### Bronnen:
