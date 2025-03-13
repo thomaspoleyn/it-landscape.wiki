@@ -1,6 +1,6 @@
 # Wat is Docker?
-Docker is een open-source platform waar software-ontwikkelaars eenvoudig applicaties te delen en ontwikkelen.
-De software of applicatie wordt verpakt in containers en kunnen ze daarop verder op distribueren.
+Docker is een open-source platform waar software-ontwikkelaars eenvoudig applicaties kunnen delen en ontwikkelen.
+De software of applicatie wordt verpakt in containers en de software-ontwikkelaars kunnen daarop verder distribueren.
 
 
 
@@ -8,28 +8,28 @@ De software of applicatie wordt verpakt in containers en kunnen ze daarop verder
 > Binnen Docker kan je dus geen besturingssysteem installeren zoals een virtuele machine bv.
 
 ## Waarom wordt Docker tot op de dag van vandaag gebruikt?
-* Het zorgt _It works on my machine probleem op_ zodat iedere developer op de zelfde versie kan programmeren
+* Het lost _It works on my machine probleem op_ zodat iedere developer in dezelfde versie kan programmeren.
 * 
 
 ## Hoe installeer je Docker?
 
 Docker kan je installeren via de officiële website: [https://www.docker.com/](https://www.docker.com/)
 
-Nadat het programma geinstalleeërd is het aangeraden om nog eens je computer opnieuw op starten zodat Docker correct kan opstarten.
+Nadat het programma geinstalleeërd is, is het aangeraden om nog eens je computer opnieuw op te starten zodat Docker correct kan opstarten.
 
 > [!Warning] 
-> Zorg dat je de correct versie kiest die overeenkomt met jouw besturingssysteem.
+> Zorg dat je de correcte versie kiest die overeenkomt met jouw besturingssysteem.
 
 ![image](https://github.com/user-attachments/assets/80972b5f-d95a-499b-b0b2-f860a3c59d5b)
 
-Zodra **Docker is geïnstalleerd,** kun je in de **Terminal** het commando `docker version` **uitvoeren** om te controleren of de **installatie** is **geslaagd** 
+Zodra **Docker is geïnstalleerd,** kun je in de **Terminal** het commando `docker version` **uitvoeren** om te controleren of de **installatie** **geslaagd** is
 en om te zien welke **versie** van **Docker** je hebt.
 
 ![image](https://github.com/user-attachments/assets/47117f1e-f8d0-4444-811f-33688f76e652)
 
 
 # Hoe maak je container aan?
-Voordat de je een container kan aanmaken/bouwen moet je eerst een Docker File hebben.
+Voordat je een container kan aanmaken/bouwen moet je eerst een Docker File hebben.
 
 
 # Hoe maak je een Image aan?
@@ -79,7 +79,7 @@ docker rm –f <container_id>
 ## Wat is een Dockerfile?
 Een **Dockerfile **is een **bestand zonder extensie** waarbij je **instructies instelt** hoe een **Docker-Image moet gebouwd worden.** 
 Wanneer je als Developer/ontwikkelaar een applicatie wilt uitwerken en dit op een **Docker Container wilt draaien **
-dan ben je **verplict **om een **Dockerfile **aan te maken. Dit zorgt ervoor dat je **software **op **elke computer of server op dezelfde manier werkt.**
+dan ben je **verplicht **om een **Dockerfile **aan te maken. Dit zorgt ervoor dat je **software **op **elke computer of server op dezelfde manier werkt.**
 
 
 Screenshot waar de **Dockerfile **wordt  geplaats
@@ -90,29 +90,29 @@ Screenshot waar de **Dockerfile **wordt  geplaats
 > [!Warning] 
 > **Let op!** Wanneer je een Docker File aanmaakt mag je geen bestandsextentie achteraan toevoegen zoals `.txt` of `.docker`
 > 
-> Het is aangeraden om de Docker File helemaal bovenaan in je root folder te plaatsen op hetzelfde niveau waar de package.json file zich bevind.
+> Het is aangeraden om de Docker File helemaal bovenaan in je root folder te plaatsen op hetzelfde niveau waar de package.json file zich bevindt.
 
 
 ### Wat bestaat een Dockerfile uit?
 
-Bekijk screenshot
+_Bekijk onderstaande screenshot_
 
 ![image](https://github.com/user-attachments/assets/4f07a437-401f-4cab-a277-b55ff43a179b)
 
-Je merkt op dat file uit verschillende lagen bestaat. 
-Ik ligt even kort wat ze lijn per lijn daadwerkelijke doen:
+Je merkt op dat de file uit verschillende lagen bestaat. 
+Ik licht even kort toe wat ze lijn per lijn daadwerkelijk doen:
 
 `FROM node:18-alpine`
 Definieert de image die zal worden gebruikt in de container.
 
 `WORKDIR /app`
-Hiermee wordt de working directory in de container ingesteld en zorgt ervoor dat alle volgende commando's indeze directory zullen worden uitgevoerd.
+Hiermee wordt de working directory in de container ingesteld en zorgt ervoor dat alle volgende commando's in deze directory zullen worden uitgevoerd.
 
 `COPY..`
 Kopieert alle bestanden uit de huidige directory van je local machine naar de container in de app-directory.
 
 `RUN yarn install --production`
-Dit commando gaat alle nodige productiondependencies voor het project installeren. Hier start de Node-js server mee op.
+Dit commando gaat alle nodige production-dependencies voor het project installeren. Hier start de Node-js server mee op.
 
 `CMD`
 Dit bepaalt het standaardcommando dat wordt uitgevoerd wanneer de container start.
