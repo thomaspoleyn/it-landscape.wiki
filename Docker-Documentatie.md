@@ -26,7 +26,7 @@ Elke container heeft zijn eigen file-system dat alles heeft om een jouw applicat
 
 Hoewel containers lijken op virtual machines, toch zijn er verschillen.
 
-_(Hieronder vindt je overzicht tabel met de verschillen.)_
+_(Hieronder vind je overzicht tabel met de verschillen.)_
 | Eigenschap       | Virtual Machine       | Docker Container    |
 |------------------|-----------------------|---------------------|
 | Opslagruimte     | Gigabytes             | Megabytes           |
