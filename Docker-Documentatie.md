@@ -83,7 +83,7 @@ _(Bekijk onderstaande screenshot)_
 ### Lijst alle actieve en niet actieve containers
 
 ```
-docker ps --al
+docker ps --all
 ```
 _(Bekijk onderstaande screenshot)_
 
