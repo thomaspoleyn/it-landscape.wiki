@@ -49,7 +49,7 @@ _(Bekijk onderstaande screenshot)_
 
 <img src="https://github.com/user-attachments/assets/47117f1e-f8d0-4444-811f-33688f76e652" width="450">
 
-## Basiscommando's Docker
+# Basiscommando's Docker
 ### Lijst van alle actieve containers
 
 ```
@@ -101,7 +101,7 @@ _(Bekijk onderstaande screenshot)_
 >[!NOTE]
 > Gelieve op de plaats <container_id> wel de container ID te plaatsen bv. docker start f7a6fce88905
 
-## Wat is een Dockerfile?
+# Wat is een Dockerfile?
 Een **Dockerfile** is een **bestand zonder extensie** waarbij je **instructies instelt** hoe een **Docker-Image moet gebouwd worden.** 
 Wanneer je als Developer/ontwikkelaar een applicatie wilt uitwerken en dit op een **Docker Container wilt draaien**
 dan ben je **verplicht** om een **Dockerfile** aan te maken. Dit zorgt ervoor dat je **software** op **elke computer of server op dezelfde manier werkt.**
@@ -147,7 +147,7 @@ Dit commando gaat alle nodige production-dependencies voor het project installer
 Dit bepaalt het standaardcommando dat wordt uitgevoerd wanneer de container start.
 
 
-## Wat doet Docker Compose?
+# Wat doet Docker Compose?
 Nu dat je weet wat Docker is en containers/images kan maken zal je opgemerkt hebben dat het wel best hinderlijk is om veel verschillende containers te zien staan je in dashboard of je terminal. En als je applicatie maakt weet je dat een applicatie niet uit component bestaan denk aan onze front-end en back-end
 
 Dat is omdat docker er zijn voor indivuele compenenten
