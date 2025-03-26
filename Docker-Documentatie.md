@@ -15,24 +15,12 @@ Docker is een open-source platform waar software voor het inzetten en uitvoeren 
 Docker lost al deze problemen met het gebruik van containers, die geïsoleerde groepen processen.
 Elke container heeft zijn eigen file-system dat alles heeft om een jouw applicatie van dependencies, packages te kunnen draaien.
 
-### Voordelen van Docker ✅
+### Waarom Docker Gebruiken?
 
 - **Geen niet correcte versie conflicten**: Alles wat je applicatie nodig heeft, zit in de container.
 - **Geen problemen door systeemupdates**: De container is geïsoleerd van de host.
 - **Sneller dan virtual machines**: Containers gebruiken minder opslag en starten sneller op.
 - **Makkelijker te delen en te deployen**: Bouw een container op je machine en draai dezelfde container overal.
-
-### Containers vs. Virtual Machines 💡
-
-Hoewel containers lijken op virtual machines, toch zijn er verschillen.
-
-_(Hieronder vind je overzicht tabel met de verschillen.)_
-| Eigenschap       | Virtual Machine       | Docker Container    |
-|------------------|-----------------------|---------------------|
-| Opslagruimte     | Gigabytes             | Megabytes           |
-| Opstarttijd      | Enkele minuten        | Enkele seconden     |
-| Isolatie         | Volledig OS per VM    | Gedeelde kernel     |
-| Systeemimpact    | Zwaarder              | Lichter             |
 
 Docker maakt het eenvoudig om applicaties te ontwikkelen, te testen en te distribueren zonder dat je je zorgen hoeft te maken over verschillen tussen systemen. Dat is de reden waarom Docker tot op de dag van vandaag gebruikt wordt, Geen "het werkt op mijn machine"-problemen meer!
 
@@ -48,26 +36,13 @@ Nadat het programma geinstalleeërd is, is het aangeraden om nog eens je compute
 > [!Warning] 
 > Zorg dat je de correcte versie kiest die overeenkomt met jouw besturingssysteem.
 
-![image](https://github.com/user-attachments/assets/80972b5f-d95a-499b-b0b2-f860a3c59d5b)
+<img src="https://github.com/user-attachments/assets/80972b5f-d95a-499b-b0b2-f860a3c59d5b" width="600">
 
-Zodra **Docker is geïnstalleerd,** kun je in de **Terminal** het commando `docker version` **uitvoeren** om te controleren of de **installatie** **geslaagd** is
-en om te zien welke **versie** van **Docker** je hebt.
+Zodra **Docker is geïnstalleerd,** kun je in de **Terminal** het commando `docker version` **uitvoeren** om te controleren of de **installatie** **geslaagd** is en om te zien welke **versie** van **Docker** je hebt.
 
-![image](https://github.com/user-attachments/assets/47117f1e-f8d0-4444-811f-33688f76e652)
-
-
-# Hoe maak je container aan?
-Voordat je een container kan aanmaken/bouwen moet je eerst een Docker File hebben.
-
-
-# Hoe maak je een Image aan?
+<img src="https://github.com/user-attachments/assets/47117f1e-f8d0-4444-811f-33688f76e652" width="600">
 
 ## Basiscommando's Docker
-```
-docker build -t getting-started .
-```
-
-## Essentiële Dockercommando's
 ### Lijst van alle actieve containers
 
 ```
@@ -86,6 +61,11 @@ _(Bekijk onderstaande screenshot)_
 
 ![image](https://github.com/user-attachments/assets/c4c03794-64b7-43b3-ad9a-7d6cb43c107e)
 
+### Toon alle locale Docker Images
+```
+docker images
+```
+![image](https://github.com/user-attachments/assets/25497fd5-3a7f-4485-938b-777085f1c408)
 
 ### Stoppen van een container
 ```
@@ -119,8 +99,12 @@ Een **Dockerfile** is een **bestand zonder extensie** waarbij je **instructies i
 Wanneer je als Developer/ontwikkelaar een applicatie wilt uitwerken en dit op een **Docker Container wilt draaien**
 dan ben je **verplicht** om een **Dockerfile** aan te maken. Dit zorgt ervoor dat je **software** op **elke computer of server op dezelfde manier werkt.**
 
+> [!NOTE] 
+> Voordat je een container kan aanmaken/bouwen moet je eerst een Dockerfile hebben. 
+> De Dockerfile bevat de instructies om een image te bouwen.
 
-Screenshot waar de **Dockerfile **wordt  geplaats
+
+Screenshot waar de **Dockerfile** wordt geplaats
 
 ![image](https://github.com/user-attachments/assets/b7db39cc-8865-4d82-8a19-92b1ed3d9c20)
 
@@ -157,16 +141,23 @@ Dit bepaalt het standaardcommando dat wordt uitgevoerd wanneer de container star
 
 
 ## Wat doet Docker Compose?
-Docker Compose is een tool om 
+Nu dat je weet wat Docker is en containers/images kan maken zal je opgemerkt hebben dat het wel best hinderlijk is om veel verschillende containers te zien staan je in dashboard of je terminal. En als je applicatie maakt weet je dat een applicatie niet uit component bestaan denk aan onze front-end en back-end
 
+Dat is omdat docker er zijn voor indivuele compenenten
 
+Om gemakkelijker compisitions te behren wordt er gebruikt van de Docker Compose tool.
+
+### Hoe maak je een Docker Compose file aan?
+Een Docker compose File 
+
+### Voorbeeld van een Docker Compose bestand
 _Bekijk onderstaande screenshot_
 
-![image](https://github.com/user-attachments/assets/e943a9f5-7f73-4655-9363-e7061a7f8874)
+<img src="https://github.com/user-attachments/assets/e943a9f5-7f73-4655-9363-e7061a7f8874" width="450">
 
 
 
-### Bronnen:
+## Bronnen:
 
 [Wat is Docker?](https://www.combell.com/nl/blog/wat-is-docker/)
 
@@ -175,6 +166,12 @@ _Bekijk onderstaande screenshot_
 [What is a Dockerfile?](https://www.geeksforgeeks.org/what-is-dockerfile/)
 
 [Dockerfile Overview](https://docs.docker.com/build/concepts/dockerfile/)
+
+[Docker Cheatsheet](https://docs.docker.com/get-started/docker_cheatsheet.pdf)
+
+[Docker in 100 Seconds](https://www.youtube.com/watch?v=Gjnup-PuquQ)
+
+[Docker Tutorial for Beginners by mCoding](https://www.youtube.com/watch?v=b0HMimUb4f0&ab_channel=mCoding)
 
 
 Documenteer (Wiki)
