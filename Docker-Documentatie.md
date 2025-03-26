@@ -100,12 +100,20 @@ _(Bekijk onderstaande screenshot)_
 
 ### Container verwijderen
 ```
-bash docker rm <container_id>
+docker rm <container_id>
 ```
+_(Bekijk onderstaande screenshot)_
+
+![image](https://github.com/user-attachments/assets/dbc5eaf9-eb70-4a3a-8008-880f673ae148)
+
 ### Container stoppen en verwijderen
 ```
 docker rm –f <container_id>
 ```
+_(Bekijk onderstaande screenshot)_
+
+![image](https://github.com/user-attachments/assets/95520e02-ed67-4b68-8b75-9fdfa39d9667)
+
 >[!NOTE]
 > Gelieve op de plaats <container_id> wel de container ID te plaatsen bv. docker start f7a6fce88905
 
