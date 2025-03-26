@@ -34,10 +34,7 @@ _(Hieronder vind je overzicht tabel met de verschillen.)_
 | Isolatie         | Volledig OS per VM    | Gedeelde kernel     |
 | Systeemimpact    | Zwaarder              | Lichter             |
 
-Docker maakt het eenvoudig om applicaties te ontwikkelen, te testen en te distribueren zonder dat je je zorgen hoeft te maken over verschillen tussen systemen. Geen "het werkt op mijn machine"-problemen meer!
-
-### Conclusie: Waarom wordt Docker tot op de dag van vandaag gebruikt? 🎯
-* Het lost _It works on my machine probleem op_ zodat iedere developer in dezelfde versie kan programmeren.
+Docker maakt het eenvoudig om applicaties te ontwikkelen, te testen en te distribueren zonder dat je je zorgen hoeft te maken over verschillen tussen systemen. Dat is de reden waarom Docker tot op de dag van vandaag gebruikt wordt, Geen "het werkt op mijn machine"-problemen meer!
 
 > [!NOTE]
 > Binnen Docker kan je dus geen besturingssysteem installeren zoals een virtuele machine bv.
@@ -119,8 +116,8 @@ _(Bekijk onderstaande screenshot)_
 
 ## Wat is een Dockerfile?
 Een **Dockerfile** is een **bestand zonder extensie** waarbij je **instructies instelt** hoe een **Docker-Image moet gebouwd worden.** 
-Wanneer je als Developer/ontwikkelaar een applicatie wilt uitwerken en dit op een **Docker Container wilt draaien **
-dan ben je **verplicht **om een **Dockerfile **aan te maken. Dit zorgt ervoor dat je **software **op **elke computer of server op dezelfde manier werkt.**
+Wanneer je als Developer/ontwikkelaar een applicatie wilt uitwerken en dit op een **Docker Container wilt draaien**
+dan ben je **verplicht** om een **Dockerfile** aan te maken. Dit zorgt ervoor dat je **software** op **elke computer of server op dezelfde manier werkt.**
 
 
 Screenshot waar de **Dockerfile **wordt  geplaats
