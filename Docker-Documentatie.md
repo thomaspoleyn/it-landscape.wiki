@@ -118,7 +118,7 @@ _(Bekijk onderstaande screenshot)_
 > Gelieve op de plaats <container_id> wel de container ID te plaatsen bv. docker start f7a6fce88905
 
 ## Wat is een Dockerfile?
-Een **Dockerfile **is een **bestand zonder extensie** waarbij je **instructies instelt** hoe een **Docker-Image moet gebouwd worden.** 
+Een **Dockerfile** is een **bestand zonder extensie** waarbij je **instructies instelt** hoe een **Docker-Image moet gebouwd worden.** 
 Wanneer je als Developer/ontwikkelaar een applicatie wilt uitwerken en dit op een **Docker Container wilt draaien **
 dan ben je **verplicht **om een **Dockerfile **aan te maken. Dit zorgt ervoor dat je **software **op **elke computer of server op dezelfde manier werkt.**
 
@@ -163,7 +163,8 @@ Dit bepaalt het standaardcommando dat wordt uitgevoerd wanneer de container star
 Docker Compose is een tool om 
 
 
-Zie screenshot
+_Bekijk onderstaande screenshot_
+
 ![image](https://github.com/user-attachments/assets/e943a9f5-7f73-4655-9363-e7061a7f8874)
 
 
@@ -174,7 +175,7 @@ Zie screenshot
 
 [Wat is Docker en waarom wil je ermee werken?](https://learn.microsoft.com/nl-nl/dotnet/architecture/microservices/container-docker-introduction/docker-defined)
 
-[What is a DOckerfile?](https://www.geeksforgeeks.org/what-is-dockerfile/)
+[What is a Dockerfile?](https://www.geeksforgeeks.org/what-is-dockerfile/)
 
 [Dockerfile Overview](https://docs.docker.com/build/concepts/dockerfile/)
 
