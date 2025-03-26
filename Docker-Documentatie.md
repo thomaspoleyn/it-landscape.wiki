@@ -33,14 +33,21 @@ Docker kan je installeren via de officiële website: [https://www.docker.com/](h
 
 Nadat het programma geinstalleeërd is, is het aangeraden om nog eens je computer opnieuw op te starten zodat Docker correct kan opstarten.
 
-> [!Warning] 
+> [!Important] 
 > Zorg dat je de correcte versie kiest die overeenkomt met jouw besturingssysteem.
 
-<img src="https://github.com/user-attachments/assets/80972b5f-d95a-499b-b0b2-f860a3c59d5b" width="600">
+<img src="https://github.com/user-attachments/assets/80972b5f-d95a-499b-b0b2-f860a3c59d5b" width="450">
 
 Zodra **Docker is geïnstalleerd,** kun je in de **Terminal** het commando `docker version` **uitvoeren** om te controleren of de **installatie** **geslaagd** is en om te zien welke **versie** van **Docker** je hebt.
 
-<img src="https://github.com/user-attachments/assets/47117f1e-f8d0-4444-811f-33688f76e652" width="600">
+### Docker-versie weergeven
+
+```
+docker version
+```
+_(Bekijk onderstaande screenshot)_
+
+<img src="https://github.com/user-attachments/assets/47117f1e-f8d0-4444-811f-33688f76e652" width="450">
 
 ## Basiscommando's Docker
 ### Lijst van alle actieve containers
