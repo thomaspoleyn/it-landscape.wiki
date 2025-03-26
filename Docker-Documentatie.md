@@ -1,8 +1,8 @@
 # Wat is Docker?
 
-Wel heb je ooit al eens werkende code op jouw machine dan overzet naar een andere computer of aan een collega gegeven maar het blijkt niet te werken?
-Of heb je al eens geprobeerd om stapewijs een installatie te volgen via een documentatie maar het blijkt toch niet te werken?
-Heb je ook al eens meegemaakt wanneer je een appplicatie installeerd dat de dag nog werkt maar de volgende dag moet je update uitvoeren de applicatie werkt volgens niet meer? 
+* Wel heb je ooit al eens werkende code op jouw machine dan overzet naar een andere computer of aan een collega gegeven maar het blijkt niet te werken?
+* Of heb je al eens geprobeerd om stapewijs een installatie te volgen via een documentatie maar het blijkt toch niet te werken?
+* Heb je ook al eens meegemaakt wanneer je een appplicatie installeerd dat de dag nog werkt maar de volgende dag moet je update uitvoeren de applicatie werkt volgens niet meer? 
 
 Al deze vervelende opgesommede problemen zorgen voor frustatie of dat je applicatie volledig niet meer werkt.
 De kern van dit probleem is dat er meer aan de hand is dan je source-code. Je moet ervoor zorgen dat alle juiste versie en dependencies zijn geinstalleerd.
