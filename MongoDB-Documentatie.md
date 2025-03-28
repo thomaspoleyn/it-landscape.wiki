@@ -1,4 +1,14 @@
-Volg voor deze opdracht de volgende stappen:
+![itl-mongodb-banner](https://github.com/user-attachments/assets/a46e9a6a-7fea-4e35-beba-d731e09eda12)
+
+# Wat is MongoDB?
+
+# Voordelen van een NoSQL Database
+
+# Hoe installeer je MongoDB
+
+# Bronnen
+
+olg voor deze opdracht de volgende stappen:
 
     Zoek op hoe je via DockerCompose een MongoDB kan opzetten
     Start de MongoDB via docker
