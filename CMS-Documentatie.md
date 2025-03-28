@@ -1,3 +1,5 @@
+![itl-wordpress-banner](https://github.com/user-attachments/assets/406e8e6a-cfe7-42a3-b84f-76777eee0a3c)
+
 # Wat is CMS?
 
 ## Waarom wordt CMS tot de dag vandaag gebruikt?
