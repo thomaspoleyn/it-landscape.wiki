@@ -1,3 +1,5 @@
+![itl-docker-banner](https://github.com/user-attachments/assets/b1f29aca-11e2-4280-9f50-87b067c703e4)
+
 # Wat is Docker?
 
 * Wel heb je ooit al eens werkende code op jouw machine dan overzet naar een andere computer of aan een collega gegeven maar het blijkt niet te werken?
