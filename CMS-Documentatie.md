@@ -6,6 +6,12 @@
 
 ## Welke CMS Systemen bestaan er?
 
+# Hoe installeer je een Wordpress?
+
+# Tutorial hoe maak je CV pagina in Wordpress
+
+# Bronnen
+
 Je documenteert dus jouw opdracht op jouw Github wiki:
 
     Inleiding tot jouw gekozen CMS:
