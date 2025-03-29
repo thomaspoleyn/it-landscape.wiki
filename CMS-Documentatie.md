@@ -2,11 +2,15 @@
 
 # Wat is CMS?
 
+CMS
+
 ## Waarom wordt CMS tot de dag vandaag gebruikt?
 
 ## Welke CMS Systemen bestaan er?
 
 # Hoe installeer je een Wordpress?
+Gezien we Wordpress gaan installeren op Docker hebben alleerst een DockerFile nodig.
+Meer informatie over de Dockerfile kan je vinden op [Docker](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
 
 # Tutorial hoe maak je CV pagina in Wordpress
 
