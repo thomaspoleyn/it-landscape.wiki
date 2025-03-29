@@ -81,7 +81,7 @@ Maak nu een `docker-compose.yml` file aan.
 
 _(**Zie onderstaande screenshot**)_
 
-<img src="https://github.com/user-attachments/assets/47e38e29-3f83-4a34-a92c-ad716175c5cf" width="850">
+<img src="https://github.com/user-attachments/assets/47e38e29-3f83-4a34-a92c-ad716175c5cf" width="650">
 
 ## Stap 3: Docker Compose File Configueren
 De volgende stap is om aangemaakte `docker-compose.yml` bestand te openen in de code editor. 
@@ -148,13 +148,27 @@ Wanneer je het `docker ps` commando uitvoert in de **terminal** zie je dat er tw
 > Meer informatie over de Docker Compose File kan je terug vinden op mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
 
 ## Stap 5: WordPress Installeren
-Nu dat dat onze containers zijn aangemaakt en zijn opgestart kunnen nu aan de volgende stap beginnen de installatie van **WordPress**.
+Nu dat dat onze **Docker** containers zijn aangemaakt en zijn opgestart zijn, kunnen nu aan de volgende stap beginnen de installatie van **WordPress**.
 
 1. **Open de webbrowser** en ga naar de volgende URL:
     [**http://localhost:8080/**](http://localhost:8080/)
 
-2. 
+2. Er wordt een WordPress-installatiewizard weergeven. Volg de instructies om de website in stellen:
+* Kies de gewenste **taal**
+* Vul een sitenaam en titel in
+* Maak een gebruikersaccount aan met een gebruikersnaam en wachtwoord.
 
+_(**Zie onderstaande screenshots**)_
+
+<img src="https://github.com/user-attachments/assets/4725c119-7e57-4ec2-850d-28df9984afeb" width="650">
+
+<img src="https://github.com/user-attachments/assets/c892a5db-eac0-4480-992d-86dc6b99f4f8" width="650">
+
+
+
+> [!WARNING]
+> **Let op!** Hou rekening mee dat je checkbox voor Blokkeer zoekmachines deze website te indexeren aan gevinkd staat!
+> Gezien we nog start zitten van website wil nog niet dat de Zoekmachine de website al meteen zichtbaarheid stelt.
 
 # Tutorial: hoe maak je CV pagina in Wordpress 
 
