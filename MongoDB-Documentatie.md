@@ -4,11 +4,11 @@
 
 # Voordelen van een NoSQL Database
 
-# Hoe installeer je MongoDB
+# Tutorial: Hoe installeer je MongoDB in Docker :whale:
 
 # Bronnen
 
-olg voor deze opdracht de volgende stappen:
+volg voor deze opdracht de volgende stappen:
 
     Zoek op hoe je via DockerCompose een MongoDB kan opzetten
     Start de MongoDB via docker
