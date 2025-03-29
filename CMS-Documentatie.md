@@ -48,8 +48,8 @@ Bekende websites die draaien op **WordPress** CMS:
 
 > [!TIP] 
 > Om na te kijken welke website juist welke CMS syteem gebruik kan je doen hiervoor te maken van [**Wappalyzer**](https://www.wappalyzer.com/). 
-> Je kan ook de [**Wappalyzer**](https://www.wappalyzer.com/) webbrowser extensie downloaden op deze [**link**](https://chromewebstore.google.com/detail/
-> wappalyzer-technology-pro/gppongmhjkpfnbhagpmjfkannfbllamg?hl=en&pli=1).
+> Je kan ook de [**Wappalyzer**](https://www.wappalyzer.com/) webbrowser extensie downloaden op deze 
+> [**link**](https://chromewebstore.google.com/detail/wappalyzer-technology-pro/gppongmhjkpfnbhagpmjfkannfbllamg?hl=en&pli=1).
 
 # Tutorial: CMS systeem installeren in Docker 🐳 
 In deze tutorial heb ik gekozen om WordPress als voorbeeld te nemen.
@@ -71,7 +71,7 @@ Maak nu een `docker-compose.yml` file aan.
 
 _(**Zie onderstaande screenshot**)_
 
-<img src="https://github.com/user-attachments/assets/47e38e29-3f83-4a34-a92c-ad716175c5cf" width="450">
+<img src="https://github.com/user-attachments/assets/47e38e29-3f83-4a34-a92c-ad716175c5cf" width="850">
 
 ## Stap 3: Docker Compose File Configueren
 De volgende stap is om aangemaakte `docker-compose.yml` bestand te openen in de code editor. 
