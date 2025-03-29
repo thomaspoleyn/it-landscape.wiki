@@ -52,7 +52,7 @@ Je kan ook de [**Wappalyzer**](https://www.wappalyzer.com/) webbrowser extensie 
 # Tutorial: CMS systeem installeren in Docker 🐳 
 In deze tutorial heb ik gekozen om Wordpress als voorbeeld te nemen.
 
-## Stap 1: Docker initialiseren 
+## Stap 1: Nieuwe Folder aanmaken
 Begin met aanmaken van een nieuwe `folder` op je computer. 
 In deze tutorial maak ik een map aan in de documents **folder** en heb ik deze `docker-local-website` genoemd.
 
@@ -71,8 +71,52 @@ _(**Zie onderstaande screenshot**)_
 
 <img src="https://github.com/user-attachments/assets/47e38e29-3f83-4a34-a92c-ad716175c5cf" width="450">
 
+## Stap 3: Docker Compose File Configueren
+De volgende stap is om aangemaakte `docker-compose.yml` bestand te openen in de code editor. 
+Hier gaan we volgende configuratie instellingen instellen zodat we straks onze docker container kunnen builden.
 
-## Stap 3: Docker Compose uitvoeren
+```docker
+services:
+  wordpress:
+    image: wordpress
+    restart: always
+    ports:
+      - 8080:80
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: exampleuser
+      WORDPRESS_DB_PASSWORD: examplepass
+      WORDPRESS_DB_NAME: exampledb
+    volumes:
+      - wordpress:/var/www/html
+
+  db:
+    image: mysql:8.0
+    restart: always
+    environment:
+      MYSQL_DATABASE: exampledb
+      MYSQL_USER: exampleuser
+      MYSQL_PASSWORD: examplepass
+      MYSQL_RANDOM_ROOT_PASSWORD: '1'
+    volumes:
+      - db:/var/lib/mysql
+
+volumes:
+  wordpress:
+  db:
+```
+
+## Stap 4: Docker Container builden
+Open de terminal
+```docker
+docker-compose up -d
+```
+
+_(**Zie onderstaande screenshot**)_
+
+<img src="https://github.com/user-attachments/assets/c81ba993-eb63-4434-b1a2-6322f04f05f6" width="650">
+
+
 
 Gezien we Wordpress gaan installeren op Docker hebben alleerst een DockerFile nodig.
 Meer informatie over de Dockerfile kan je terug vinden op [Docker](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
