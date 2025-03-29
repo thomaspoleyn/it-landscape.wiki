@@ -158,17 +158,37 @@ Nu dat dat onze **Docker** containers zijn aangemaakt en zijn opgestart zijn, ku
 * Vul een sitenaam en titel in
 * Maak een gebruikersaccount aan met een gebruikersnaam en wachtwoord.
 
+> [!WARNING]
+> **Let op!** Hou rekening mee dat je checkbox voor Blokkeer zoekmachines deze website te indexeren aan gevinkd staat!
+> Gezien we nog start zitten van website wil nog niet dat de Zoekmachine de website al meteen zichtbaarheid stelt.
+
 _(**Zie onderstaande screenshots**)_
 
 <img src="https://github.com/user-attachments/assets/4725c119-7e57-4ec2-850d-28df9984afeb" width="650">
 
 <img src="https://github.com/user-attachments/assets/c892a5db-eac0-4480-992d-86dc6b99f4f8" width="650">
 
+## Stap 7 WordPress installatie afgeronden
+Als alles goed is verlopen zie je normaal een succesbericht dat WordPress succesvol geïnstalleerd is!.
 
+_(**Zie onderstaande screenshot**)_
 
-> [!WARNING]
-> **Let op!** Hou rekening mee dat je checkbox voor Blokkeer zoekmachines deze website te indexeren aan gevinkd staat!
-> Gezien we nog start zitten van website wil nog niet dat de Zoekmachine de website al meteen zichtbaarheid stelt.
+<img src="https://github.com/user-attachments/assets/1ef432bc-0fd0-49f6-8ff6-0748b448720d" width="650">
+
+Nu de installie is voldooid, kun je nu inloggen met inloggegevens die je tijdens de setup hebt aangemaakt.
+
+_(**Zie onderstaande screenshot**)_
+
+<img src="https://github.com/user-attachments/assets/303ea2d4-ac21-4dea-8b7d-74093b9c486c" width="650">
+
+Wanneer je op de knop "aanmelden" klikt kom je terecht in het WordPress dashboard. 
+Dit is de centrale hub waar de website beheert wordt waar je pagina's, rollen, berichten, thema's en plugins instelt.
+
+_(**Zie onderstaande screenshot**)_
+
+<img src="https://github.com/user-attachments/assets/8418c794-41a0-4989-9c86-bb8d238133c0" width="650">
+
+**Conclusie:** We hebben nu stapsgwijs WordPress geïnstalleerd binnen een **Docker** container.
 
 # Tutorial: hoe maak je CV pagina in Wordpress 
 
