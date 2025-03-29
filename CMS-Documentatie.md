@@ -36,7 +36,7 @@ Een **CMS** bestaat bestaal uit verschillende componenten, waaronder een **datab
 De meeste populaire CMS-systemen zoals **WordPress**, **Drupal** en **Joomla**... zijn open-source en draaien grotendeels op `PHP`. Dit betekent dat ze vrij te gebruiken en aanpasbaar zijn. 
 
 ## Belangrijkste concepten en onderdelen in een CMS?
-* **Editors:** De tools waarmee je gemakkelijk content kunt toevoegen, bewerken en publiceren.
+* **Editors:** De tools soms waarmee je gemakkelijk content kunt toevoegen, bewerken en publiceren.
 * **Templates en thema's:** Voorgestructureerde ontwerpen die bepalen hoe je website eruitziet. 
 * **Plugins:** Extensies die extra functionaliteiten aan je website toevoegen.
 * **Dashboard:** De centrale controlpanel van je CMS, waar je een overzicht van alle aspecten van de website.
@@ -85,47 +85,47 @@ _(**Zie onderstaande screenshot**)_
 
 ## Stap 3: Docker Compose File Configueren
 De volgende stap is om aangemaakte `docker-compose.yml` bestand te openen in de code editor. 
-Hier gaan we volgende configuratie instellingen instellen zodat we straks onze docker container kunnen builden.
+Hier gaan we volgende configuratie instellingen instellen zodat we straks onze docker container kunnen builden en opstarten.
+
+Kopiëer onderstaand script en dit plak dit in het  `docker-compose.yml` bestand. 
+Dit script zal de services voor WordPress en de database instellen.
 
 ```docker
 services:
-  # Database
+
+  wordpress:
+    image: wordpress
+    restart: always
+    ports:
+      - 8080:80
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: exampleuser
+      WORDPRESS_DB_PASSWORD: examplepass
+      WORDPRESS_DB_NAME: exampledb
+    volumes:
+      - wordpress:/var/www/html
+
   db:
     image: mysql:8.0
-    container_name: mysql
     restart: always
     environment:
-      MYSQL_ROOT_PASSWORD: root_password
-      MYSQL_DATABASE: my_database
-      MYSQL_USER: user
-      MYSQL_PASSWORD: user_password
-    ports:
-      - "3306:3306"
+      MYSQL_DATABASE: exampledb
+      MYSQL_USER: exampleuser
+      MYSQL_PASSWORD: examplepass
+      MYSQL_RANDOM_ROOT_PASSWORD: '1'
     volumes:
-      - db_data:/var/lib/mysql
-    networks:
-      - wpsite
-  wordpress:
-    depends_on:
-      - db
-    image: wordpress:latest
-    container_name: wordpress
-    restart: always
-    environment:
-      WORDPRESS_DB_HOST: db:3306
-      WORDPRESS_DB_USER: user
-      WORDPRESS_DB_PASSWORD: user_password
-      WORDPRESS_DB_NAME: my_database
-    ports:
-      - "8080:80"
-    volumes: ['./:/var/www/html']
-    networks:
-      - wpsite
-networks:
-  wpsite:
+      - db:/var/lib/mysql
+
 volumes:
-  db_data:
+  wordpress:
+  db:
 ```
+
+_(**Zie onderstaande screenshot**)_
+
+<img src="https://github.com/user-attachments/assets/f091f08a-cea2-4750-8784-90b8a6f87789" width="650">
+
 
 ## Stap 4: Docker Container builden
 Open de **terminal** en voer het `docker-compose up -d` commando uit om de **containers** te starten en de **images** te builden.
