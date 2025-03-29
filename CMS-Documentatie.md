@@ -52,7 +52,18 @@ Je kan ook de [**Wappalyzer**](https://www.wappalyzer.com/) webbrowser extensie 
 # Tutorial: CMS systeem installeren in Docker 🐳 
 In deze tutorial heb ik gekozen om Wordpress als voorbeeld te nemen.
 
-## Stap 1
+## Stap 1: Docker initialiseren 
+Begin met aanmaken van een nieuwe `folder` op je computer. 
+In deze tutorial maak ik een map aan in de documents **folder** en heb ik deze `docker-local-website` genoemd.
+
+<img src="https://github.com/user-attachments/assets/355d0172-2c8b-41ce-b509-1444e72e5034" width="650">
+
+
+In deze map gaan we een `docker-compose.yml` bestand aanmaken, waarin we de configuratie voor onze **Docker** Containers gaan instellen.
+
+## Stap 2: Docker Compose bestand aanmaken
+
+## Stap 3: Docker Compose uitvoeren
 
 Gezien we Wordpress gaan installeren op Docker hebben alleerst een DockerFile nodig.
 Meer informatie over de Dockerfile kan je terug vinden op [Docker](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
@@ -66,6 +77,7 @@ Meer informatie over de Dockerfile kan je terug vinden op [Docker](https://githu
 * [15+ Best CMS Platforms for Websites in 2025](https://www.cloudways.com/blog/best-cms-platforms/)
 * [Quick Wordpress Setup With Docker](https://www.youtube.com/watch?v=pYhLEV-sRpY&ab_channel=TraversyMedia)
 * [wappalyzer.com](https://www.wappalyzer.com/)
+* [DockerHub Wordpress Image](https://hub.docker.com/_/wordpress)
 
 Je documenteert dus jouw opdracht op jouw Github wiki:
 
