@@ -24,13 +24,23 @@ Er zijn veel verschillende CMS-systemen, maar de meest bekende en gebruikte zijn
 Met een CMS hoef je geen webdeveloper te zijn om je website bij te houden. Dus of je nu taarten bakt, blogs schrijft of een webshop runt, met een CMS heb jij de controle! (Mits je over de admin rechten beschikt :wink:).
 
 ## Maar hoe werkt CMS dan achterliggend?
-Nu dat we weten wat is CMS is en wat het inhoud maar hoe werkt dat nu eigenlijk? Hoe zorgt ervoor dat Bakker als Bart geen code hoeft te schrijven?
+Nu dat we weten wat is **CMS** is en wat het inhoud maar hoe werkt dat nu eigenlijk? Hoe zorgt ervoor dat Bakker als Bart geen code hoeft te schrijven?
+Een **CMS** bestaat bestaal uit verschillende componenten, waaronder een **database**, een **back-end** en een **frontend interface**. 
+
+* **Database:** Hierin worden alle data van de website in opgeslagen, denk aan de pagina-content, metadata, gebruikersinformatie en inhoud van formulieren. De meeste CMS systemen werken meestal met MySQL maar dan is afhankelijk van CMS tot CMS. 
+
+* **Back-end**: Om te kunnen communiceren tussen de website en de database wordt er `PHP` gebruikt. `PHP` staat voor Hyper Preprocessor en is een servide scripting programmeertaal dat ervoor zorgt dat content dynamisch uit de database wordt ingeladen in plaats van dat statisch op website staat.
+
+* **Front-end**: Dit is wat de bezoeker van de website ziet. Via een gekozen thema template wordt de content van de site hierop weergegeven.
+
+De meeste populaire CMS-systemen zoals **WordPress**, **Drupal** en **Joomla**... zijn open-source en draaien grotendeels op `PHP`. Dit betekent dat ze vrij te gebruiken en aanpasbaar zijn. 
 
 ## Belangrijkste concepten en onderdelen in een CMS?
 * **Editors:** De tools waarmee je gemakkelijk content kunt toevoegen, bewerken en publiceren.
 * **Templates en thema's:** Voorgestructureerde ontwerpen die bepalen hoe je website eruitziet. 
 * **Plugins:** Extensies die extra functionaliteiten aan je website toevoegen.
 * **Dashboard:** De centrale controlpanel van je CMS, waar je een overzicht van alle aspecten van de website.
+* **Roles:** Met een CMS kun je verschillende gebruikersrollen instellen om te bepalen wie wat mag doen op de website.
 
 ## Populaire websites die het CMS gebruiken
 Het is tegenwoordig bijna een **must** voor **grote bedrijven** om een **CMS** te gebruiken voor het beheren van hun **website**. 
