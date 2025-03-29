@@ -135,7 +135,7 @@ Wanneer je het `docker ps` commando uitvoert in de **terminal** zie je dat er tw
 <img src="https://github.com/user-attachments/assets/7c9792ea-5a8b-43a1-acb1-cb8d22dda5bb" width="850">
 
 > [!NOTE]
-> Meer informatie over de Dockerfile kan je terug vinden op [Docker](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
+> Meer informatie over de Docker Compose File kan je terug vinden op [Docker](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
 
 ## Stap 5: WordPress Installeren
 Nu dat dat onze containers zijn aangemaakt en zijn opgestart kunnen nu aan de volgende stap beginnen de installatie van **WordPress**.
