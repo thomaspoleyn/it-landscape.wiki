@@ -77,49 +77,60 @@ Hier gaan we volgende configuratie instellingen instellen zodat we straks onze d
 
 ```docker
 services:
-  wordpress:
-    image: wordpress
-    restart: always
-    ports:
-      - 8080:80
-    environment:
-      WORDPRESS_DB_HOST: db
-      WORDPRESS_DB_USER: exampleuser
-      WORDPRESS_DB_PASSWORD: examplepass
-      WORDPRESS_DB_NAME: exampledb
-    volumes:
-      - wordpress:/var/www/html
-
+  # Database
   db:
     image: mysql:8.0
+    container_name: mysql
     restart: always
     environment:
-      MYSQL_DATABASE: exampledb
-      MYSQL_USER: exampleuser
-      MYSQL_PASSWORD: examplepass
-      MYSQL_RANDOM_ROOT_PASSWORD: '1'
+      MYSQL_ROOT_PASSWORD: root_password
+      MYSQL_DATABASE: my_database
+      MYSQL_USER: user
+      MYSQL_PASSWORD: user_password
+    ports:
+      - "3306:3306"
     volumes:
-      - db:/var/lib/mysql
-
-volumes:
+      - db_data:/var/lib/mysql
+    networks:
+      - wpsite
   wordpress:
-  db:
+    depends_on:
+      - db
+    image: wordpress:latest
+    container_name: wordpress
+    restart: always
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_USER: user
+      WORDPRESS_DB_PASSWORD: user_password
+      WORDPRESS_DB_NAME: my_database
+    ports:
+      - "8080:80"
+    volumes: ['./:/var/www/html']
+    networks:
+      - wpsite
+networks:
+  wpsite:
+volumes:
+  db_data:
 ```
 
 ## Stap 4: Docker Container builden
-Open de terminal en voor het `docker-compose up -d` uit om de image te builden.
+Open de **terminal** en voer het `docker-compose up -d` commando uit om de **containers** te starten en de **images** te builden.
 
 ```docker
 docker-compose up -d
 ```
+Dit commando zal de WordPress- en MySQL-containers in de achtergrond opstarten door hulp van `-d` flag voor in detach mode draaien. 
+Het kan enkele minuten duren voordat alles is opgezet.
 
 _(**Zie onderstaande screenshot**)_
 
 <img src="https://github.com/user-attachments/assets/c81ba993-eb63-4434-b1a2-6322f04f05f6" width="650">
 
-Wanneer je het `docker ps` commando uitvoert in de **Terminal** zal je zien dat er twee nieuwe **Docker **containers zijn aangemaakt.
+Wanneer je het `docker ps` commando uitvoert in de **terminal** zie je dat er twee nieuwe **Docker** containers zijn aangemaakt.
 
-<img src="https://github.com/user-attachments/assets/7c9792ea-5a8b-43a1-acb1-cb8d22dda5bb" width="650")
+<img src="https://github.com/user-attachments/assets/7c9792ea-5a8b-43a1-acb1-cb8d22dda5bb" width="650">
 
 > [!NOTE]
 > Meer informatie over de Dockerfile kan je terug vinden op [Docker](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
