@@ -6,7 +6,7 @@ Stel je voor: je bent Bakker Bart, de koning van lekkerste stokbroden en chocola
 **Eén probleem:** je hebt geen idee hoe je dat doet! Gelukkig heeft Thomas een CMS gebruikt, waardoor jij geen technische nerd hoeft te zijn om je website up-to-date te houden.
 
 ## De oplossing CMS 🌐
-**CMS** is de afkorting van **Contentmanagementsysteem**, dit is softwaretoepassing waarmee je eenvoduig aanpassingen aan je website kan maken, zonder dat je code hoeft te schrijven. Met een CMS kun je teksten aanpassen, nieuwe producten toevoegen en afbeeldingen uploaden – allemaal zonder dat je technische kennis nodig hebt. Zo kan Bakker Bart zelf zijn heerlijke appeltaarten online zetten, zonder Thomas steeds lastig te vallen.
+**CMS** is de afkorting van **Contentmanagementsysteem**, dit is softwaretoepassing waarmee je eenvoduig aanpassingen aan je website kan maken, zonder dat je code hoeft te schrijven. Met een CMS kun je teksten aanpassen, nieuwe producten toevoegen en afbeeldingen uploaden, allemaal zonder dat je technische kennis nodig hebt. Zo kan Bakker Bart zelf zijn heerlijke appeltaarten online zetten, zonder Thomas steeds lastig te vallen.
 
 ## Waarom wordt CMS tot de dag vandaag gebruikt?
 CMS-systemen zijn niet alleen handig voor bakkers, maar voor iedereen die een website heeft. Ze maken het beheren van content makkelijk en snel, zonder gedoe met programmeercode.
@@ -14,12 +14,12 @@ CMS-systemen zijn niet alleen handig voor bakkers, maar voor iedereen die een we
 ## Welke CMS Systemen bestaan er?
 Er zijn veel verschillende CMS-systemen, maar de meest bekende en gebruikte zijn:
 
-* Drupal
-* Wordpress
-* Webflow
-* Joomla
-* Wix
-* Squarespace
+* [Drupal](https://new.drupal.org/home)
+* [Wordpress](https://wordpress.com/)
+* [Webflow](https://webflow.com/)
+* [Joomla](https://www.joomla.org/)
+* [Wix](https://www.wix.com/)
+* [Squarespace](https://www.squarespace.com/)
 
 Met een CMS hoef je geen webdeveloper te zijn om je website bij te houden. Dus of je nu taarten bakt, blogs schrijft of een webshop runt, met een CMS heb jij de controle!
 
@@ -33,6 +33,7 @@ Meer informatie over de Dockerfile kan je terug vinden op [Docker](https://githu
 # Bronnen
 * [Wat is een CMS?](https://www.forresult.nl/i/wat-is-een-cms)
 * [Contentmanagementsysteem](https://nl.wikipedia.org/wiki/Contentmanagementsysteem)
+* [15+ Best CMS Platforms for Websites in 2025](https://www.cloudways.com/blog/best-cms-platforms/)
 * [Quick Wordpress Setup With Docker](https://www.youtube.com/watch?v=pYhLEV-sRpY&ab_channel=TraversyMedia)
 
 Je documenteert dus jouw opdracht op jouw Github wiki:
