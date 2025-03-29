@@ -36,7 +36,7 @@ In deze tutorial heb ik gekozen om Wordpress als voorbeeld te nemen.
 Gezien we Wordpress gaan installeren op Docker hebben alleerst een DockerFile nodig.
 Meer informatie over de Dockerfile kan je terug vinden op [Docker](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
 
-# Tutorial hoe maak je CV pagina in Wordpress
+# Tutorial: hoe maak je CV pagina in Wordpress
 
 # Bronnen
 * [Wat is een CMS?](https://www.forresult.nl/i/wat-is-een-cms)
