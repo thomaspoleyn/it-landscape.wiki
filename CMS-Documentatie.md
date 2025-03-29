@@ -107,7 +107,8 @@ volumes:
 ```
 
 ## Stap 4: Docker Container builden
-Open de terminal
+Open de terminal en voor het `docker-compose up -d` uit om de image te builden.
+
 ```docker
 docker-compose up -d
 ```
@@ -116,10 +117,14 @@ _(**Zie onderstaande screenshot**)_
 
 <img src="https://github.com/user-attachments/assets/c81ba993-eb63-4434-b1a2-6322f04f05f6" width="650">
 
+Wanneer je het `docker ps` commando uitvoert in de **Terminal** zal je zien dat er twee nieuwe **Docker **containers zijn aangemaakt.
 
+<img src="https://github.com/user-attachments/assets/7c9792ea-5a8b-43a1-acb1-cb8d22dda5bb" width="650")
 
-Gezien we Wordpress gaan installeren op Docker hebben alleerst een DockerFile nodig.
-Meer informatie over de Dockerfile kan je terug vinden op [Docker](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
+> [!NOTE]
+> Meer informatie over de Dockerfile kan je terug vinden op [Docker](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
+
+## Stap 5:
 
 # Tutorial: hoe maak je CV pagina in Wordpress 
 
