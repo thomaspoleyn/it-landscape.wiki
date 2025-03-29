@@ -159,7 +159,7 @@ Nu dat dat onze **Docker** containers zijn aangemaakt en zijn opgestart zijn, ku
 * Maak een gebruikersaccount aan met een gebruikersnaam en wachtwoord.
 
 > [!WARNING]
-> **Let op!** Hou rekening mee dat je checkbox voor Blokkeer zoekmachines deze website te indexeren aan gevinkd staat!
+> **Let op!** Hou rekening mee dat je checkbox voor Blokkeer zoekmachines deze website te indexeren aan gevinkt staat!
 > Gezien we nog start zitten van website wil nog niet dat de Zoekmachine de website al meteen zichtbaarheid stelt.
 
 _(**Zie onderstaande screenshots**)_
