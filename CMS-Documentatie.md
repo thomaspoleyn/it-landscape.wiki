@@ -50,6 +50,7 @@ Meer informatie over de Dockerfile kan je terug vinden op [Docker](https://githu
 # Bronnen
 * [Wat is een CMS?](https://www.forresult.nl/i/wat-is-een-cms)
 * [Contentmanagementsysteem](https://nl.wikipedia.org/wiki/Contentmanagementsysteem)
+* [Wat is een content management systeem (CMS)?](https://www.code14.nl/kennisbank/cms-content-management-systeem)
 * [15+ Best CMS Platforms for Websites in 2025](https://www.cloudways.com/blog/best-cms-platforms/)
 * [Quick Wordpress Setup With Docker](https://www.youtube.com/watch?v=pYhLEV-sRpY&ab_channel=TraversyMedia)
 * [wappalyzer.com](https://www.wappalyzer.com/)
