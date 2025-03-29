@@ -32,18 +32,23 @@ Nu dat we weten wat is CMS is en wat het inhoud maar hoe werkt dat nu eigenlijk?
 * **Plugins:**
 * **Dashboard:**
 
+## Populaire websites die het CMS gebruiken
+Om na te kijken welke website juist welke CMS syteem gebruik kan je doen hiervoor te maken van [**Wappalyzer**](https://www.wappalyzer.com/). 
+Je kan ook de [**Wappalyzer**](https://www.wappalyzer.com/). extentsie downloaden op deze [**link**](https://chromewebstore.google.com/detail/wappalyzer-technology-pro/gppongmhjkpfnbhagpmjfkannfbllamg?hl=en&pli=1).
+
 # Tutorial: CMS systeem installeren in Docker 🐳 
 In deze tutorial heb ik gekozen om Wordpress als voorbeeld te nemen.
 Gezien we Wordpress gaan installeren op Docker hebben alleerst een DockerFile nodig.
 Meer informatie over de Dockerfile kan je terug vinden op [Docker](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
 
-# Tutorial: hoe maak je CV pagina in Wordpress 🌐 
+# Tutorial: hoe maak je CV pagina in Wordpress 
 
 # Bronnen
 * [Wat is een CMS?](https://www.forresult.nl/i/wat-is-een-cms)
 * [Contentmanagementsysteem](https://nl.wikipedia.org/wiki/Contentmanagementsysteem)
 * [15+ Best CMS Platforms for Websites in 2025](https://www.cloudways.com/blog/best-cms-platforms/)
 * [Quick Wordpress Setup With Docker](https://www.youtube.com/watch?v=pYhLEV-sRpY&ab_channel=TraversyMedia)
+* [wappalyzer.com](https://www.wappalyzer.com/)
 
 Je documenteert dus jouw opdracht op jouw Github wiki:
 
