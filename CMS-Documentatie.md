@@ -169,13 +169,13 @@ _(**Zie onderstaande screenshots**)_
 <img src="https://github.com/user-attachments/assets/c892a5db-eac0-4480-992d-86dc6b99f4f8" width="650">
 
 ## Stap 7 WordPress installatie afgeronden
-Als alles goed is verlopen zie je normaal een succesbericht dat WordPress succesvol geïnstalleerd is!.
+Als alles goed is verlopen zie je normaal een succesbericht dat WordPress succesvol geïnstalleerd is!
 
 _(**Zie onderstaande screenshot**)_
 
 <img src="https://github.com/user-attachments/assets/1ef432bc-0fd0-49f6-8ff6-0748b448720d" width="650">
 
-Nu de installie is voldooid, kun je nu inloggen met inloggegevens die je tijdens de setup hebt aangemaakt.
+Nu de installatie voldooid is, kun je nu inloggen met inloggegevens die je tijdens de setup hebt aangemaakt.
 
 _(**Zie onderstaande screenshot**)_
 
