@@ -33,9 +33,14 @@ Nu dat we weten wat is CMS is en wat het inhoud maar hoe werkt dat nu eigenlijk?
 * **Dashboard:**
 
 ## Populaire websites die het CMS gebruiken
-Bekende websites die gebruiken van een Drupal CMS: [**AB InBev**](https://ab-inbev.be/), [**Tesla**](https://www.tesla.com/), [**Hogeschool UCLL**](https://www.ucll.be/nl)
+Het is tegenwoordig bijna een **must** voor **grote bedrijven** om een **CMS** te gebruiken voor het beheren van hun **website**. 
+Hieronder vind je een lijst van bekende bedrijven die een CMS-systeem gebruiken:
+
+Bekende websites die draaien op **Drupal** CMS: 
+[**AB InBev**](https://ab-inbev.be/), [**Tesla**](https://www.tesla.com/), [**Hogeschool UCLL**](https://www.ucll.be/nl)
  
-Bekende websites die gebruiken van een Wordpress CMS: [**Nasa**](https://www.nasa.gov/), [**The White House**](https://www.whitehouse.gov/), []
+Bekende websites die draaien op **Wordpress** CMS: 
+[**Nasa**](https://www.nasa.gov/), [**The White House**](https://www.whitehouse.gov/), [**Angry Birds**](https://www.angrybirds.com/)
 
 Om na te kijken welke website juist welke CMS syteem gebruik kan je doen hiervoor te maken van [**Wappalyzer**](https://www.wappalyzer.com/). 
 Je kan ook de [**Wappalyzer**](https://www.wappalyzer.com/) webbrowser extensie downloaden op deze [**link**](https://chromewebstore.google.com/detail/wappalyzer-technology-pro/gppongmhjkpfnbhagpmjfkannfbllamg?hl=en&pli=1).
