@@ -46,8 +46,10 @@ Bekende websites die draaien op **Wordpress** CMS:
 * [**The White House**](https://www.whitehouse.gov/)
 * [**Angry Birds**](https://www.angrybirds.com/)
 
-Om na te kijken welke website juist welke CMS syteem gebruik kan je doen hiervoor te maken van [**Wappalyzer**](https://www.wappalyzer.com/). 
-Je kan ook de [**Wappalyzer**](https://www.wappalyzer.com/) webbrowser extensie downloaden op deze [**link**](https://chromewebstore.google.com/detail/wappalyzer-technology-pro/gppongmhjkpfnbhagpmjfkannfbllamg?hl=en&pli=1).
+> [!TIP] 
+> Om na te kijken welke website juist welke CMS syteem gebruik kan je doen hiervoor te maken van [**Wappalyzer**](https://www.wappalyzer.com/). 
+> Je kan ook de [**Wappalyzer**](https://www.wappalyzer.com/) webbrowser extensie downloaden op deze [**link**](https://chromewebstore.google.com/detail/
+> wappalyzer-technology-pro/gppongmhjkpfnbhagpmjfkannfbllamg?hl=en&pli=1).
 
 # Tutorial: CMS systeem installeren in Docker 🐳 
 In deze tutorial heb ik gekozen om Wordpress als voorbeeld te nemen.
@@ -132,7 +134,6 @@ Wanneer je het `docker ps` commando uitvoert in de **terminal** zie je dat er tw
 
 <img src="https://github.com/user-attachments/assets/7c9792ea-5a8b-43a1-acb1-cb8d22dda5bb" width="850">
 
-
 > [!NOTE]
 > Meer informatie over de Dockerfile kan je terug vinden op [Docker](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
 
@@ -140,6 +141,7 @@ Wanneer je het `docker ps` commando uitvoert in de **terminal** zie je dat er tw
 Nu dat dat onze containers zijn aangemaakt en zijn opgestart kunnen nu aan de volgende stap beginnen de installatie van **WordPress**.
 
 1. **Open de webbrowser** en ga naar de volgende URL:
+
 [**http://localhost:8080/**](http://localhost:8080/)
 
 2. 
