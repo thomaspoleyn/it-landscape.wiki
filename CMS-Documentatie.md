@@ -126,16 +126,24 @@ Het kan enkele minuten duren voordat alles is opgezet.
 
 _(**Zie onderstaande screenshot**)_
 
-<img src="https://github.com/user-attachments/assets/c81ba993-eb63-4434-b1a2-6322f04f05f6" width="650">
+<img src="https://github.com/user-attachments/assets/c81ba993-eb63-4434-b1a2-6322f04f05f6" width="850">
 
 Wanneer je het `docker ps` commando uitvoert in de **terminal** zie je dat er twee nieuwe **Docker** containers zijn aangemaakt.
 
-<img src="https://github.com/user-attachments/assets/7c9792ea-5a8b-43a1-acb1-cb8d22dda5bb" width="650">
+<img src="https://github.com/user-attachments/assets/7c9792ea-5a8b-43a1-acb1-cb8d22dda5bb" width="850">
+
 
 > [!NOTE]
 > Meer informatie over de Dockerfile kan je terug vinden op [Docker](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
 
-## Stap 5:
+## Stap 5: WordPress Installeren
+Nu dat dat onze containers zijn aangemaakt en zijn opgestart kunnen nu aan de volgende stap beginnen de installatie van **WordPress**.
+
+1. **Open de webbrowser** en ga naar de volgende URL:
+[**http://localhost:8080/**](http://localhost:8080/)
+
+2. 
+
 
 # Tutorial: hoe maak je CV pagina in Wordpress 
 
