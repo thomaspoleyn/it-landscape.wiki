@@ -168,7 +168,7 @@ _(**Zie onderstaande screenshots**)_
 
 <img src="https://github.com/user-attachments/assets/c892a5db-eac0-4480-992d-86dc6b99f4f8" width="650">
 
-## Stap 7 WordPress installatie afgeronden
+## Stap 6: WordPress installatie afgeronden
 Als alles goed is verlopen zie je normaal een succesbericht dat WordPress succesvol geïnstalleerd is!
 
 _(**Zie onderstaande screenshot**)_
@@ -191,6 +191,11 @@ _(**Zie onderstaande screenshot**)_
 **Conclusie:** We hebben nu stapsgwijs WordPress geïnstalleerd binnen een **Docker** container.
 
 # Tutorial: hoe maak je CV pagina in Wordpress 
+
+
+
+
+
 
 # Bronnen
 * [Wat is een CMS?](https://www.forresult.nl/i/wat-is-een-cms)
