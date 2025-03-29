@@ -27,10 +27,10 @@ Met een CMS hoef je geen webdeveloper te zijn om je website bij te houden. Dus o
 Nu dat we weten wat is CMS is en wat het inhoud maar hoe werkt dat nu eigenlijk? Hoe zorgt ervoor dat Bakker als Bart geen code hoeft te schrijven?
 
 ## Belangrijkste concepten en onderdelen in een CMS?
-* **Editors:**
-* **Templates en thema's:**
-* **Plugins:**
-* **Dashboard:**
+* **Editors:** De tools waarmee je gemakkelijk content kunt toevoegen, bewerken en publiceren.
+* **Templates en thema's:** Voorgestructureerde ontwerpen die bepalen hoe je website eruitziet. 
+* **Plugins:** Extensies die extra functionaliteiten aan je website toevoegen.
+* **Dashboard:** De centrale controlpanel van je CMS, waar je een overzicht van alle aspecten van de website.
 
 ## Populaire websites die het CMS gebruiken
 Het is tegenwoordig bijna een **must** voor **grote bedrijven** om een **CMS** te gebruiken voor het beheren van hun **website**. 
