@@ -2,19 +2,25 @@
 
 # Wat is CMS?
 
-CMS
+CMS is de afkorting van Contentmanagementsysteem, dit is softwaretoepassing waar mensen zoals de Bakker bijvoorbeeld eenvoudig aanpassingen kan wijzigen zonder hiervoor enige technische kennis voor te hebben. CMS is specifiek gemaakt voor die doelgroep maar dit helpt ook bij het beheren van grote websites denk maar als je nieuwswebsite hebt 
+
+
 
 ## Waarom wordt CMS tot de dag vandaag gebruikt?
 
 ## Welke CMS Systemen bestaan er?
 
-# Hoe installeer je een Wordpress?
+# CMS systeem installeren op Docker
+In deze tutorial heb ik gekozen om Wordpress als voorbeeld te nemen.
 Gezien we Wordpress gaan installeren op Docker hebben alleerst een DockerFile nodig.
 Meer informatie over de Dockerfile kan je vinden op [Docker](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
 
 # Tutorial hoe maak je CV pagina in Wordpress
 
 # Bronnen
+* [Wat is een CMS?](https://www.forresult.nl/i/wat-is-een-cms)
+* [Contentmanagementsysteem](https://nl.wikipedia.org/wiki/Contentmanagementsysteem)
+* [Quick Wordpress Setup With Docker](https://www.youtube.com/watch?v=pYhLEV-sRpY&ab_channel=TraversyMedia)
 
 Je documenteert dus jouw opdracht op jouw Github wiki:
 
