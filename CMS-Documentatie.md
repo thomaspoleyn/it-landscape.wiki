@@ -62,6 +62,15 @@ In deze tutorial maak ik een map aan in de documents **folder** en heb ik deze `
 In deze map gaan we een `docker-compose.yml` bestand aanmaken, waarin we de configuratie voor onze **Docker** Containers gaan instellen.
 
 ## Stap 2: Docker Compose bestand aanmaken
+Open de nieuwe aangemaakt folder in code editor. 
+
+In tutorial maak ik gebruik van [**Visual Studio Code**](https://code.visualstudio.com/)
+Maak nu een `docker-compose.yml` file aan. 
+
+_(**Zie onderstaande screenshot**)_
+
+<img src="https://github.com/user-attachments/assets/47e38e29-3f83-4a34-a92c-ad716175c5cf" width="450">
+
 
 ## Stap 3: Docker Compose uitvoeren
 
