@@ -1,9 +1,9 @@
 ![itl-wordpress-banner](https://github.com/user-attachments/assets/406e8e6a-cfe7-42a3-b84f-76777eee0a3c)
 
 # Wat is CMS?
-Stel je voor: je bent Bakker Bart, de koning van lekkerste stokbroden en chocoladebroodjes. Je wilt je producten niet alleen in de winkel verkopen, maar ook online. Dus huur je een slimme webdeveloper, Thomas, in om een mooie bakkerswebsite te maken. Alles gaat goed, maar dan... je hebt een nieuw assortiment aan appeltaarten gebakken en wilt ze op de website zetten. 
+Stel je voor: je bent Bakker Bart, de koning van de lekkerste stokbroden en chocoladebroodjes. Je wilt je producten niet alleen in de winkel verkopen, maar ook online. Dus huur je een slimme webdeveloper, Thomas, in om een mooie bakkerswebsite te maken. Alles gaat goed, maar dan... je hebt een nieuw assortiment aan appeltaarten gebakken en wilt ze op de website zetten. 
 
-**Eén probleem:** je hebt geen idee hoe je dat doet! Gelukkig heeft Thomas een CMS gebruikt, waardoor jij geen technische aangelegt hoeft te zijn om je website up-to-date te houden.
+**Eén probleem:** je hebt geen idee hoe je dat doet! Gelukkig heeft Thomas een CMS gebruikt, waardoor Bakker Bart niet technisch aangelegd hoeft te zijn om de website up-to-date te houden.
 
 ## De oplossing CMS 🌐
 **CMS** is de afkorting van **Contentmanagementsysteem**, dit is softwaretoepassing waarmee je eenvoduig aanpassingen aan je website kan maken, zonder dat je code hoeft te schrijven. Met een CMS kun je teksten aanpassen, nieuwe producten toevoegen en afbeeldingen uploaden, allemaal zonder dat je technische kennis nodig hebt. Zo kan Bakker Bart zelf zijn heerlijke appeltaarten online zetten, zonder Thomas steeds lastig te vallen.
