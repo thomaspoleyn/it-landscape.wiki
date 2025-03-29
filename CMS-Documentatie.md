@@ -3,13 +3,13 @@
 # Wat is CMS?
 Stel je voor: je bent Bakker Bart, de koning van de lekkerste stokbroden en chocoladebroodjes. Je wilt je producten niet alleen in de winkel verkopen, maar ook online. Dus huur je een slimme webdeveloper, Thomas, in om een mooie bakkerswebsite te maken. Alles gaat goed, maar dan... je hebt een nieuw assortiment aan appeltaarten gebakken en wilt ze op de website zetten. 
 
-**Eén probleem:** je hebt geen idee hoe je dat doet! Gelukkig heeft Thomas een CMS gebruikt, waardoor Bakker Bart niet technisch aangelegd hoeft te zijn om de website up-to-date te houden.
+**Eén probleem:** je hebt geen idee hoe je dat doet! Gelukkig heeft Thomas een CMS gebruikt, waardoor Bakker Bart niet technisch aangelegd hoeft te zijn om de website up-to-date te houden.  
 
 ## De oplossing CMS 🌐
-**CMS** is de afkorting van **Contentmanagementsysteem**, dit is softwaretoepassing waarmee je eenvoduig aanpassingen aan je website kan maken, zonder dat je code hoeft te schrijven. Met een CMS kun je teksten aanpassen, nieuwe producten toevoegen en afbeeldingen uploaden, allemaal zonder dat je technische kennis nodig hebt. Zo kan Bakker Bart zelf zijn heerlijke appeltaarten online zetten, zonder Thomas steeds lastig te vallen.
+**CMS** is de afkorting van **Contentmanagementsysteem**, dit is softwaretoepassing waarmee je eenvoduig aanpassingen aan je website kan maken, zonder dat je code hoeft te schrijven. Met een CMS kun je teksten aanpassen, nieuwe producten toevoegen en afbeeldingen uploaden, allemaal zonder dat je technische kennis nodig hebt. Je hoeft dus niet te werken met programmeertaal als `html`, `css` en `php`. Zo kan Bakker Bart zelf zijn heerlijke appeltaarten online zetten, zonder Thomas steeds lastig te vallen.
 
 ## Waarom wordt CMS tot de dag vandaag gebruikt?
-CMS-systemen zijn niet alleen handig voor bakkers, maar voor iedereen die een website heeft. Ze maken het beheren van content makkelijk en snel, zonder gedoe met programmeercode.
+CMS-systemen zijn niet alleen handig voor bakkers, maar voor iedereen die een website heeft. Ze maken het beheren van content makkelijk, overzichtelijk en snel, zonder gedoe met programmeercode. Dit bespaart ook developers veel tijd, omdat ze niet telkens een compleet nieuwe dynamische website hoeven te programmeren. Daarom kiezen ze vaak voor een bestaand CMS-platform om websites op te zetten.
 
 ## Welke CMS Systemen bestaan er?
 Er zijn veel verschillende CMS-systemen, maar de meest bekende en gebruikte zijn:
@@ -21,9 +21,10 @@ Er zijn veel verschillende CMS-systemen, maar de meest bekende en gebruikte zijn
 * [Wix](https://www.wix.com/)
 * [Squarespace](https://www.squarespace.com/)
 
-Met een CMS hoef je geen webdeveloper te zijn om je website bij te houden. Dus of je nu taarten bakt, blogs schrijft of een webshop runt, met een CMS heb jij de controle!
+Met een CMS hoef je geen webdeveloper te zijn om je website bij te houden. Dus of je nu taarten bakt, blogs schrijft of een webshop runt, met een CMS heb jij de controle! (Mits je de admin rechten hebt :wink:).
 
 ## Maar hoe werkt CMS dan achterliggend?
+Nu dat we weten wat is CMS is en wat het inhoud maar hoe werkt dat nu eigenlijk? Hoe zorgt ervoor dat Bakker als Bart geen code hoeft te schrijven?
 
 ## Belangrijkste concepten en onderdelen in een CMS?
 * **Editors:**
