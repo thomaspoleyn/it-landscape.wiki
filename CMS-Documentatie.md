@@ -33,8 +33,11 @@ Nu dat we weten wat is CMS is en wat het inhoud maar hoe werkt dat nu eigenlijk?
 * **Dashboard:**
 
 ## Populaire websites die het CMS gebruiken
+Bekende websites die gebruiken van een Drupal CMS: [**AB InBev**](https://ab-inbev.be/), 
+Bekende websites die gebruiken van een Wordpress CMS: [**Nasa**](https://www.nasa.gov/), [**The White House**](https://www.whitehouse.gov/), []
+
 Om na te kijken welke website juist welke CMS syteem gebruik kan je doen hiervoor te maken van [**Wappalyzer**](https://www.wappalyzer.com/). 
-Je kan ook de [**Wappalyzer**](https://www.wappalyzer.com/). extentsie downloaden op deze [**link**](https://chromewebstore.google.com/detail/wappalyzer-technology-pro/gppongmhjkpfnbhagpmjfkannfbllamg?hl=en&pli=1).
+Je kan ook de [**Wappalyzer**](https://www.wappalyzer.com/) extentsie downloaden op deze [**link**](https://chromewebstore.google.com/detail/wappalyzer-technology-pro/gppongmhjkpfnbhagpmjfkannfbllamg?hl=en&pli=1).
 
 # Tutorial: CMS systeem installeren in Docker 🐳 
 In deze tutorial heb ik gekozen om Wordpress als voorbeeld te nemen.
