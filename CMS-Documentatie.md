@@ -15,7 +15,7 @@ CMS-systemen zijn niet alleen handig voor bakkers, maar voor iedereen die een we
 Er zijn veel verschillende CMS-systemen, maar de meest bekende en gebruikte zijn:
 
 * [Drupal](https://new.drupal.org/home)
-* [Wordpress](https://wordpress.com/)
+* [WordPress](https://wordpress.com/)
 * [Webflow](https://webflow.com/)
 * [Joomla](https://www.joomla.org/)
 * [Wix](https://www.wix.com/)
@@ -41,7 +41,7 @@ Bekende websites die draaien op **Drupal** CMS:
 * [**Tesla**](https://www.tesla.com/) 
 * [**Hogeschool UCLL**](https://www.ucll.be/nl)
  
-Bekende websites die draaien op **Wordpress** CMS: 
+Bekende websites die draaien op **WordPress** CMS: 
 * [**Nasa**](https://www.nasa.gov/) 
 * [**The White House**](https://www.whitehouse.gov/)
 * [**Angry Birds**](https://www.angrybirds.com/)
@@ -52,7 +52,7 @@ Bekende websites die draaien op **Wordpress** CMS:
 > wappalyzer-technology-pro/gppongmhjkpfnbhagpmjfkannfbllamg?hl=en&pli=1).
 
 # Tutorial: CMS systeem installeren in Docker 🐳 
-In deze tutorial heb ik gekozen om Wordpress als voorbeeld te nemen.
+In deze tutorial heb ik gekozen om WordPress als voorbeeld te nemen.
 
 ## Stap 1: Nieuwe Folder aanmaken
 Begin met aanmaken van een nieuwe `folder` op je computer. 
