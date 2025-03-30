@@ -199,10 +199,10 @@ De website wordt ontwikkeld in WordPress.
 > Meer informatie over Docker kan je terug vinden op mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
 
 ## Stap 1: Een thema kiezen
-Om je CV-website een professionele uitstraling te geven, begin je met het kiezen van een thema.
+Om je CV-website een unieke styling te geven, begin je met het kiezen van een thema.
 1. **Log in** op je WordPress website.
-2. Ga naar het WordPress Dashboard.
-3. Klik op de menu op Weergave/Appearance en kies dan de optie Thema's/Themes
+2. Ga naar het **WordPress Dashboard**.
+3. Klik op de menu op `Weergave`/`Appearance` en kies dan de optie `Thema's`/`Themes`
 4. Scroll naar onder waar je  onderdaan de optie op `Nieuw thema toevoegen`/`Add new` vindt en klik op de knop.
 5. Vul in zoekmachine het thema `Darken` maar voel zeker vrij om een ander thema te kiezen.
 6. Klik op knop installeren/install en dan activeren/activate.
@@ -241,7 +241,7 @@ _(**Zie onderstaande screenshot**)_
 
 <img src="https://github.com/user-attachments/assets/08349123-b8f2-4290-9067-558f5152166a" width="650">
 
-## Thema
+## Stap 3: ?
 
 ## Eindresultaat
 
