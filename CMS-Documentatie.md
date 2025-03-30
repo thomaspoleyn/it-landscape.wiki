@@ -194,7 +194,7 @@ _(**Zie onderstaande screenshot**)_
 In deze tutorial ga ik je uitleggen hoe je een CV/Curriculum Vitae website kan bouwen.
 De website wordt ontwikkeld in WordPress.
 
-> [!NOTE]
+> [!IMPORTANT]
 > Vergeet zeker niet dat de Docker container opgestart is voordat je begint!
 > Meer informatie over Docker kan je terug vinden op mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
 
@@ -203,14 +203,20 @@ Om je CV-website een professionele uitstraling te geven, begin je met het kiezen
 1. **Log in** op je WordPress website.
 2. Ga naar het WordPress Dashboard.
 3. Klik op de menu op Weergave/Appearance en kies dan de optie Thema's/Themes
-4. Kies een thema die je wilt gebruiken in de 
+4. Scroll naar onder waar je  onderdaan de optie op `Nieuw thema toevoegen`/`Add new` vindt en klik op de knop.
+5. 
 
-> [!IMPORTANT]
+> [!NOTE]
 > Wil je weer opnieuw inloggen op de WordPress Dashboard, voeg dan `wp-admin` toe aan je URL. 
 > Bijvoorbeeld: `localhost:8080/wp-admin/`
 
 _(**Zie onderstaande screenshots**)_
 
+<img src="https://github.com/user-attachments/assets/177ccb39-bdbc-419a-b66f-d71ae61ec49b" width="650">
+
+<img src="https://github.com/user-attachments/assets/956b34cf-0382-4cd9-b2d3-9f282da810f3" width="650">
+
+<img src="https://github.com/user-attachments/assets/58321ae4-56da-4bd5-92e0-8a31f90719ee" width="650">
 
 
 
@@ -218,7 +224,10 @@ _(**Zie onderstaande screenshots**)_
 
 
 
-# Bronnen
+
+
+
+# Bronnen:
 * [Wat is een CMS?](https://www.forresult.nl/i/wat-is-een-cms)
 * [Contentmanagementsysteem](https://nl.wikipedia.org/wiki/Contentmanagementsysteem)
 * [Wat is een content management systeem (CMS)?](https://www.code14.nl/kennisbank/cms-content-management-systeem)
