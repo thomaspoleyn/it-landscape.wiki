@@ -190,7 +190,28 @@ _(**Zie onderstaande screenshot**)_
 
 **Conclusie:** We hebben nu stapsgwijs WordPress geïnstalleerd binnen een **Docker** container.
 
-# Tutorial: hoe maak je CV pagina in Wordpress 
+# Tutorial: hoe maak je CV pagina in WordPress 
+In deze tutorial ga ik je uitleggen hoe je een CV/Curriculum Vitae website kan bouwen.
+De website wordt ontwikkeld in WordPress.
+
+> [!NOTE]
+> Vergeet zeker niet dat de Docker container opgestart is voordat je begint!
+> Meer informatie over Docker kan je terug vinden op mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
+
+## Stap 1: Een thema kiezen
+Om je CV-website een professionele uitstraling te geven, begin je met het kiezen van een thema.
+1. **Log in** op je WordPress website.
+2. Ga naar het WordPress Dashboard.
+3. Klik op de menu op Weergave/Appearance en kies dan de optie Thema's/Themes
+4. Kies een thema die je wilt gebruiken in de 
+
+> [!IMPORTANT]
+> Wil je weer opnieuw inloggen op de WordPress Dashboard, voeg dan `wp-admin` toe aan je URL. 
+> Bijvoorbeeld: `localhost:8080/wp-admin/`
+
+_(**Zie onderstaande screenshots**)_
+
+
 
 
 
