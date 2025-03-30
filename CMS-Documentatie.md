@@ -204,7 +204,9 @@ Om je CV-website een professionele uitstraling te geven, begin je met het kiezen
 2. Ga naar het WordPress Dashboard.
 3. Klik op de menu op Weergave/Appearance en kies dan de optie Thema's/Themes
 4. Scroll naar onder waar je  onderdaan de optie op `Nieuw thema toevoegen`/`Add new` vindt en klik op de knop.
-5. 
+5. Vul in zoekmachine het thema `Darken` maar voel zeker vrij om een ander thema te kiezen.
+6. Klik op knop installeren/install en dan activeren/activate.
+6. Nu zie dat het thema/theme is toevoegd aan de website.
 
 > [!NOTE]
 > Wil je weer opnieuw inloggen op de WordPress Dashboard, voeg dan `wp-admin` toe aan je URL. 
@@ -218,14 +220,19 @@ _(**Zie onderstaande screenshots**)_
 
 <img src="https://github.com/user-attachments/assets/58321ae4-56da-4bd5-92e0-8a31f90719ee" width="650">
 
+<img src="https://github.com/user-attachments/assets/952a2908-0927-4f35-b0d8-d8186f2c528a" width="650">
 
+## Stap 2: Thema Customizieren 
+De volgende stap is nu op het thema aanpassen naar ons gewenster resultaat om een CV website van te maken.
+Klik op de knop `Customizer`
 
+_(**Zie onderstaande screenshot**)_
+<img src="https://github.com/user-attachments/assets/c2a9ad1d-dc6e-4b2b-b479-67ae67d93c17" width="650">
 
+Nu zie je nieuwe interface waar je met behulp van editors aanpassingen kan maken.
+<img src="https://github.com/user-attachments/assets/08349123-b8f2-4290-9067-558f5152166a" width="650">
 
-
-
-
-
+## Eindresultaat
 
 # Bronnen:
 * [Wat is een CMS?](https://www.forresult.nl/i/wat-is-een-cms)
