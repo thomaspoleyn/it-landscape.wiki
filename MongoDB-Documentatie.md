@@ -4,9 +4,12 @@
 
 # Voordelen van een NoSQL Database
 
+# Praktische toepassingen van MongoDB
+
 # Tutorial: Hoe installeer je MongoDB in Docker :whale:
 
-# Bronnen
+# Bronnen:
+* 
 
 volg voor deze opdracht de volgende stappen:
 
