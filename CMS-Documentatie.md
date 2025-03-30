@@ -222,15 +222,26 @@ _(**Zie onderstaande screenshots**)_
 
 <img src="https://github.com/user-attachments/assets/952a2908-0927-4f35-b0d8-d8186f2c528a" width="650">
 
-## Stap 2: Thema Customizieren 
-De volgende stap is nu op het thema aanpassen naar ons gewenster resultaat om een CV website van te maken.
-Klik op de knop `Customizer`
+## Stap 2: Thema Customizen
+Nu het thema gekozen is, volgt de volgende stap om het aan te passen zodat aansluit om jouw CV-website.
+Klik op de knop `Customizer` om de instellingen te openen.
 
 _(**Zie onderstaande screenshot**)_
+
 <img src="https://github.com/user-attachments/assets/c2a9ad1d-dc6e-4b2b-b479-67ae67d93c17" width="650">
 
-Nu zie je nieuwe interface waar je met behulp van editors aanpassingen kan maken.
+Je ziet nu de WordPress Customizer, waarmee je verschillende onderdelen van je website kunt wijzigen, zoals:
+* Navigatie
+* Stijlen
+* Pagina's
+* Templates
+* Patronen
+
+_(**Zie onderstaande screenshot**)_
+
 <img src="https://github.com/user-attachments/assets/08349123-b8f2-4290-9067-558f5152166a" width="650">
+
+## Thema
 
 ## Eindresultaat
 
