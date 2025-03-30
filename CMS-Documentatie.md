@@ -252,8 +252,13 @@ Wanneer je tevreden bent met de aanpassingen vergeet dan zeker niet om rechtsbov
 Na het doorlopen van alle stappen heb je een professionele CV-website in WordPress. 
 Dit is een voorbeeld van hoe het eruit kan zien:
 
+_(**Zie onderstaande screenshots**)_
 
-_(**Zie onderstaande screenshot**)_
+<img src="https://github.com/user-attachments/assets/40900a87-44a7-43ec-bf6d-a76b40983194" width="650">
+
+<img src="https://github.com/user-attachments/assets/5b610d68-7d18-472d-a7dc-d8bd0f68e22d" width="650">
+
+<img src="https://github.com/user-attachments/assets/0a2c34ae-79c9-451b-84a6-d3813eaed220" width="650">
 
 
 # Bronnen:
