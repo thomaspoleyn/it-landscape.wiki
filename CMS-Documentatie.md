@@ -241,9 +241,20 @@ _(**Zie onderstaande screenshot**)_
 
 <img src="https://github.com/user-attachments/assets/08349123-b8f2-4290-9067-558f5152166a" width="650">
 
-## Stap 3: ?
+## Stap 3: Content toevoegen/aanpassen
+Nu je in code-editor bent, kun je beginnen met het toevoegen van content aan je CV-website.
+Onder de rubiek pagina's kun je nieuwe pagina toevoegen en bewerken. 
+Voor het toevoegen van content wordt standaard de Gutenberg-editor gebruikt, maar er zijn ook andere editors beschikbaar, zoals Elementor.
+
+Wanneer je tevreden bent met de aanpassingen vergeet dan zeker niet om rechtsbovenaan op `publiceren` / `publish` te klikken om de wijzingen op te slaan.
 
 ## Eindresultaat
+Na het doorlopen van alle stappen heb je een professionele CV-website in WordPress. 
+Dit is een voorbeeld van hoe het eruit kan zien:
+
+
+_(**Zie onderstaande screenshot**)_
+
 
 # Bronnen:
 * [Wat is een CMS?](https://www.forresult.nl/i/wat-is-een-cms)
