@@ -157,7 +157,8 @@ Dat is omdat docker er zijn voor indivuele compenenten
 Om gemakkelijker compisitions te behren wordt er gebruikt van de Docker Compose tool.
 
 ### Hoe maak je een Docker Compose file aan?
-Een Docker compose File 
+Een **Docker** Compose-bestand stelt je in staat om de configuratie van je applicatie in één **YAML** bestand te beschrijven. 
+Hiermee kun je meerdere containers eenvoudig opstarten, configureren en beheren met één enkele opdracht.
 
 ### Voorbeeld van een Docker Compose bestand
 _**(Bekijk onderstaande screenshot)**_
