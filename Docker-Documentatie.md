@@ -47,7 +47,7 @@ Zodra **Docker is geïnstalleerd,** kun je in de **Terminal** het commando `dock
 ```
 docker version
 ```
-_(Bekijk onderstaande screenshot)_
+_(*Bekijk onderstaande screenshot*)_
 
 <img src="https://github.com/user-attachments/assets/47117f1e-f8d0-4444-811f-33688f76e652" width="450">
 
@@ -57,7 +57,7 @@ _(Bekijk onderstaande screenshot)_
 ```
 docker ps
 ```
-_(Bekijk onderstaande screenshot)_
+_(*Bekijk onderstaande screenshot*)_
 
 ![image](https://github.com/user-attachments/assets/ad6c8549-5d7a-4ea5-98a3-24196fe0d30c)
 
@@ -66,7 +66,7 @@ _(Bekijk onderstaande screenshot)_
 ```
 docker ps --all
 ```
-_(Bekijk onderstaande screenshot)_
+_(*Bekijk onderstaande screenshot*)_
 
 ![image](https://github.com/user-attachments/assets/c4c03794-64b7-43b3-ad9a-7d6cb43c107e)
 
@@ -80,7 +80,7 @@ docker images
 ```
 docker stop <container_id>
 ```
-_(Bekijk onderstaande screenshot)_
+_(*Bekijk onderstaande screenshot*)_
 
 ![image](https://github.com/user-attachments/assets/d355c757-521e-4c4d-b26a-72f637bf49b7)
 
@@ -88,7 +88,7 @@ _(Bekijk onderstaande screenshot)_
 ```
 docker rm <container_id>
 ```
-_(Bekijk onderstaande screenshot)_
+_(*Bekijk onderstaande screenshot*)_
 
 ![image](https://github.com/user-attachments/assets/dbc5eaf9-eb70-4a3a-8008-880f673ae148)
 
@@ -96,7 +96,7 @@ _(Bekijk onderstaande screenshot)_
 ```
 docker rm –f <container_id>
 ```
-_(Bekijk onderstaande screenshot)_
+_(*Bekijk onderstaande screenshot*)_
 
 ![image](https://github.com/user-attachments/assets/95520e02-ed67-4b68-8b75-9fdfa39d9667)
 
@@ -126,7 +126,7 @@ Screenshot waar de **Dockerfile** wordt geplaats
 
 ### Wat bestaat een Dockerfile uit?
 
-_Bekijk onderstaande screenshot_
+_(*Bekijk onderstaande screenshot*)_
 
 ![image](https://github.com/user-attachments/assets/4f07a437-401f-4cab-a277-b55ff43a179b)
 
@@ -160,7 +160,7 @@ Om gemakkelijker compisitions te behren wordt er gebruikt van de Docker Compose 
 Een Docker compose File 
 
 ### Voorbeeld van een Docker Compose bestand
-_Bekijk onderstaande screenshot_
+_(*Bekijk onderstaande screenshot*)_
 
 <img src="https://github.com/user-attachments/assets/e943a9f5-7f73-4655-9363-e7061a7f8874" width="450">
 
