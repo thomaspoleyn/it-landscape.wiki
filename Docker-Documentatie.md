@@ -58,6 +58,7 @@ Nadat het geinstalleeërd is, is het aangeraden om nog eens je computer opnieuw 
 <img src="https://github.com/user-attachments/assets/80972b5f-d95a-499b-b0b2-f860a3c59d5b" width="450">
 
 ### Docker-versie weergeven
+Zodra **Docker is geïnstalleerd,** kun je in de **Terminal** het commando `docker version` **uitvoeren** om te controleren of de **installatie** **geslaagd** is en om te zien welke **versie** van **Docker** je hebt.
 
 ```
 docker version
@@ -66,18 +67,20 @@ _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/47117f1e-f8d0-4444-811f-33688f76e652" width="450">
 
-Zodra **Docker is geïnstalleerd,** kun je in de **Terminal** het commando `docker version` **uitvoeren** om te controleren of de **installatie** **geslaagd** is en om te zien welke **versie** van **Docker** je hebt.
-
 ## Wat is Docker Desktop?
 Na een succesvolle installatie zul je merken dat er een nieuw programma op je computer is geïnstalleerd: **Docker Desktop**. 
 Dit biedt een gebruiksvriendelijke grafische interface (GUI) waarmee je containers, images, volumes en builds eenvoudig kunt beheren.
 
-<img src="https://github.com/user-attachments/assets/166653ad-a470-4fd0-9f6c-95592d5ab137" width="450">
+_**(Bekijk onderstaande screenshot)**_
+
+<img src="https://github.com/user-attachments/assets/166653ad-a470-4fd0-9f6c-95592d5ab137" width="650">
 
 ### Wat is het nut van Docker Desktop?
 Met Docker Desktop hoef je de commandoregel niet te gebruiken om essentiële taken uit te voeren.
 Het komt ook met een ingebouwde Extensions Marketplace die het gemakkelijk maakt om te beginnen met het gebruik van externe ontwikkelaarstools.
 Bovendien is Docker Desktop gratis voor persoonlijk en klein zakelijk gebruik. 
+
+### Wat is Docker Hub?
 
 
 # Basiscommando's Docker
