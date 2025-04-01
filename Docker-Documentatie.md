@@ -55,7 +55,7 @@ Nadat het geinstalleeërd is, is het aangeraden om nog eens je computer opnieuw 
 > [!Important] 
 > Zorg dat je de correcte versie kiest die overeenkomt met jouw besturingssysteem.
 
-<img src="https://github.com/user-attachments/assets/80972b5f-d95a-499b-b0b2-f860a3c59d5b" width="450">
+<img src="https://github.com/user-attachments/assets/80972b5f-d95a-499b-b0b2-f860a3c59d5b" width="650">
 
 ### Docker-versie weergeven
 Zodra **Docker is geïnstalleerd,** kun je in de **terminal** het commando `docker version` **uitvoeren** om te controleren of de **installatie** **geslaagd** is en om te zien welke **versie** van **Docker** je hebt.
@@ -65,7 +65,8 @@ docker version
 ```
 _**(Bekijk onderstaande screenshot)**_
 
-<img src="https://github.com/user-attachments/assets/47117f1e-f8d0-4444-811f-33688f76e652" width="450">
+<img src="https://github.com/user-attachments/assets/dc90e103-be74-4def-8a00-0f0e010d3eab" width="850">
+
 
 ## Wat is Docker Desktop?
 Na een succesvolle installatie zul je merken dat er een nieuw programma op je computer is geïnstalleerd: **Docker Desktop**. 
