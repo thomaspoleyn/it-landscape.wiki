@@ -193,9 +193,9 @@ Dit commando gaat alle nodige production-dependencies voor het project installer
 Dit bepaalt het standaardcommando dat wordt uitgevoerd wanneer de container start.
 
 ## Hoe kan je een Docker-image builden vanuit een Dockerfile naar een container?
-Hiervoor moeten een commando voor gebruiken in de **terminal**.
+Om een **Docker Image** te builden vanuit een dockerfile, hebben we een specifiek commando nodig die we moeten uitvoeren in de **terminal**.
 
-### Hiermee kun je een Docker-image bouwen van een Dockerfile.
+### Met dit commando kun je een Docker-image bouwen vanuit een Dockerfile.
 ```
 docker build -t mijn-applicatie .
 ```
