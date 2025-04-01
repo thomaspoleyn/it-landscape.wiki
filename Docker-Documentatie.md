@@ -80,7 +80,7 @@ Met Docker Desktop hoef je de commandoregel niet te gebruiken om essentiële tak
 Het komt ook met een ingebouwde Extensions Marketplace die het gemakkelijk maakt om te beginnen met het gebruik van externe ontwikkelaarstools.
 Bovendien is Docker Desktop gratis voor persoonlijk en klein zakelijk gebruik. 
 
-### Wat is Docker Hub?
+## Wat is Docker Hub?
 **Docker Hub** dit is een online platform waar je Docker Images kunt vinden en delen.
 Het is een enorme bibliotheek waar software ontwikkelaars Images kunnen pushen en pullen voor hun repositories.
 Docker Hub biedt zowel community-gedragen als officiële images van populaire software, zoals WordPress, Node.js en nog veel meer.
@@ -88,7 +88,10 @@ Docker Hub biedt zowel community-gedragen als officiële images van populaire so
 >[!IMPORTANT]
 > Om gebruik te kunnen maken van **Docker Hub**, moet je eerst een repository hiervoor aanmaken.
 
+_**(Bekijk onderstaande screenshot)**_
+
 <img src="https://github.com/user-attachments/assets/0d18b5f0-c4a1-4a41-8657-33be21aa31c6" width="850">
+
 
 # Basiscommando's Docker
 ## Lijst van alle actieve containers
