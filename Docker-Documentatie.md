@@ -58,7 +58,7 @@ Nadat het geinstalleeërd is, is het aangeraden om nog eens je computer opnieuw 
 <img src="https://github.com/user-attachments/assets/80972b5f-d95a-499b-b0b2-f860a3c59d5b" width="450">
 
 ### Docker-versie weergeven
-Zodra **Docker is geïnstalleerd,** kun je in de **Terminal** het commando `docker version` **uitvoeren** om te controleren of de **installatie** **geslaagd** is en om te zien welke **versie** van **Docker** je hebt.
+Zodra **Docker is geïnstalleerd,** kun je in de **terminal** het commando `docker version` **uitvoeren** om te controleren of de **installatie** **geslaagd** is en om te zien welke **versie** van **Docker** je hebt.
 
 ```
 docker version
@@ -210,7 +210,7 @@ _**(Bekijk onderstaande screenshot)**_
 
 
 # Wat doet Docker Compose?
-Nu dat je weet wat Docker is en containers/images kan maken zal je opgemerkt hebben dat het wel best hinderlijk is om veel verschillende containers te zien staan je in dashboard of je terminal. En als je een applicatie maakt weet je dat een applicatie niet uit componenten bestaat, denk aan onze front-end en back-end.
+Nu dat je weet wat Docker is en containers/images kan maken zal je opgemerkt hebben dat het wel best hinderlijk is om veel verschillende containers te zien staan je in dashboard of je **terminal**. En als je een applicatie maakt weet je dat een applicatie niet uit componenten bestaat, denk aan onze front-end en back-end.
 
 Dat is omdat docker er is voor indivuele compenenten.
 
