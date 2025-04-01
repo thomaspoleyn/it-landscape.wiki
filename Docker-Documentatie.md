@@ -230,9 +230,18 @@ _**(Bekijk onderstaande screenshot)**_
 <img src="https://github.com/user-attachments/assets/0b5c913e-5004-4ad4-860b-a3176bf8f80a" width="850">
 
 Nu onze image is gemaakt in Docker, is het tijd om het als Docker Container op te starten.
+Dit kan gedaan worden met het volgende commando:
+
+```
+docker run -d --name mijn-container mijn-applicatie
+```
+* `d` Deze flag zorgt ervoor dat de container in de achtergrond draait (detached mode).
+* `--name mijn-container` Hiermee geef je je container een naam. Je kunt dit aanpassen naar wat je wilt.
+* `mijn-applicatie` Dit is de naam van de image die we net hebben gebuild.
 
 _**(Bekijk onderstaande screenshot)**_
 
+<img src="https://github.com/user-attachments/assets/60a5f4ad-db21-4733-8bab-9b5d7c786ee9" width="850">
 
 # Wat doet Docker Compose?
 Nu dat je weet wat Docker is en containers/images kan maken zal je opgemerkt hebben dat het wel best hinderlijk is om veel verschillende containers te zien staan je in dashboard of je **terminal**. En als je een applicatie maakt weet je dat een applicatie niet uit componenten bestaat, denk aan onze front-end en back-end.
