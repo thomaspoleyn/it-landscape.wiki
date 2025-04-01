@@ -112,7 +112,7 @@ docker ps --all
 ```
 _**(Bekijk onderstaande screenshot)**_
 
-<img src="https://github.com/user-attachments/assets/84c9ba9a-a55a-4ce9-8cda-1a288d2062f9" width="850">
+<img src="https://github.com/user-attachments/assets/7f28bf95-979d-4564-b1e7-028e8682a0fe" width="850">
 
 ## Toon alle locale Docker Images
 ```
@@ -122,13 +122,21 @@ _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/9db3eb6c-2820-4808-a5dc-9140ca2dcd59" width="850">
 
+## Een container starten
+```
+docker start <container_id>
+```
+_**(Bekijk onderstaande screenshot)**_
+
+<img src="https://github.com/user-attachments/assets/d90518c2-2881-48d7-980b-2203913ba7b6" width="850">
+
 ## Stoppen van een container
 ```
 docker stop <container_id>
 ```
 _**(Bekijk onderstaande screenshot)**_
 
-![image](https://github.com/user-attachments/assets/d355c757-521e-4c4d-b26a-72f637bf49b7)
+<img src="https://github.com/user-attachments/assets/64131a06-cda0-4bd8-9307-eadaa44c0ac0" width="850">
 
 ## Container verwijderen
 ```
@@ -136,7 +144,7 @@ docker rm <container_id>
 ```
 _**(Bekijk onderstaande screenshot)**_
 
-![image](https://github.com/user-attachments/assets/dbc5eaf9-eb70-4a3a-8008-880f673ae148)
+<img src="https://github.com/user-attachments/assets/2859a97f-eca8-4082-94a5-7f2da248a229" width="850">
 
 ## Container stoppen en verwijderen
 ```
@@ -145,6 +153,7 @@ docker rm –f <container_id>
 _**(Bekijk onderstaande screenshot)**_
 
 ![image](https://github.com/user-attachments/assets/95520e02-ed67-4b68-8b75-9fdfa39d9667)
+
 
 >[!NOTE]
 > Gelieve op de plaats <container_id> wel de container ID te plaatsen bv. docker start f7a6fce88905
