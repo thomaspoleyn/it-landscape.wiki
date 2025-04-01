@@ -116,6 +116,8 @@ _**(Bekijk onderstaande screenshot)**_
 ```
 docker images
 ```
+_**(Bekijk onderstaande screenshot)**_
+
 ![image](https://github.com/user-attachments/assets/25497fd5-3a7f-4485-938b-777085f1c408)
 
 ## Stoppen van een container
@@ -189,6 +191,12 @@ Dit commando gaat alle nodige production-dependencies voor het project installer
 
 `CMD`
 Dit bepaalt het standaardcommando dat wordt uitgevoerd wanneer de container start.
+
+## Hiermee kun je een Docker-image bouwen van een Dockerfile.
+```
+docker build -t mijn-container .
+```
+_**(Bekijk onderstaande screenshot)**_
 
 
 # Wat doet Docker Compose?
