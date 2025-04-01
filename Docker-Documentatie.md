@@ -221,7 +221,7 @@ Nu we weten hoe structuur werkt, is het tijd om het commando `docker build -t mi
 
 _**(Bekijk onderstaande screenshot)**_
 
-<img src="https://github.com/user-attachments/assets/4b81cafd-f7d0-4391-949e-5fe9f25d5663" width="850">
+<img src="https://github.com/user-attachments/assets/876d888f-8bb5-4b0d-9f98-795343849218" width="850">
 
 Wanneer je in de **terminal** of **Docker Desktop** bij Images gaat kijken, zie je dat de `mijn-applicatie` nu als Docker Image is aangemaakt.
 
