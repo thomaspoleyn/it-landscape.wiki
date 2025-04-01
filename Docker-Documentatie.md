@@ -177,20 +177,30 @@ _**(Bekijk onderstaande screenshot)**_
 Je merkt op dat de file uit verschillende lagen bestaat. 
 Ik licht even kort toe wat ze lijn per lijn daadwerkelijk doen:
 
-`FROM node:18-alpine`
-Definieert de image die zal worden gebruikt in de container.
+```
+FROM node:18-alpine
+```
+`FROM node:18-alpine` Definieert de image die zal worden gebruikt in de container.
 
-`WORKDIR /app`
-Hiermee wordt de working directory in de container ingesteld en zorgt ervoor dat alle volgende commando's in deze directory zullen worden uitgevoerd.
+```
+WORKDIR /app
+```
+`WORKDIR /app` Hiermee wordt de working directory in de container ingesteld en zorgt ervoor dat alle volgende commando's in deze directory zullen worden uitgevoerd.
 
-`COPY..`
-Kopieert alle bestanden uit de huidige directory van je local machine naar de container in de app-directory.
+```
+COPY . .
+```
+`COPY..` Kopieert alle bestanden uit de huidige directory van je local machine naar de container in de app-directory.
 
-`RUN yarn install --production`
-Dit commando gaat alle nodige production-dependencies voor het project installeren. Hier start de Node-js server mee op.
+```
+RUN yarn install --production
+```
+`RUN yarn install --production` Dit commando gaat alle nodige production-dependencies voor het project installeren. Hier start de Node-js server mee op.
 
-`CMD`
-Dit bepaalt het standaardcommando dat wordt uitgevoerd wanneer de container start.
+```
+DMD
+```
+`CMD` Dit bepaalt het standaardcommando dat wordt uitgevoerd wanneer de container start.
 
 ## Hoe kan je een Docker-image builden vanuit een Dockerfile naar een container?
 Om een **Docker Image** te builden vanuit een dockerfile, hebben we een specifiek commando nodig die we moeten uitvoeren in de **terminal**.
