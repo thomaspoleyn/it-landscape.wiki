@@ -100,6 +100,8 @@ _**(Bekijk onderstaande screenshot)**_
 ```
 docker ps
 ```
+Dit basiscommando toont enkel alle containers die op actief staan.
+
 _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/81902673-8c10-4feb-be25-be0762c2407a" width="850">
@@ -110,6 +112,8 @@ _**(Bekijk onderstaande screenshot)**_
 ```
 docker ps --all
 ```
+Dit basiscommando kun je alle containers bekijken, zowel de actieve als gestopte containers.
+
 _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/7f28bf95-979d-4564-b1e7-028e8682a0fe" width="850">
@@ -118,6 +122,8 @@ _**(Bekijk onderstaande screenshot)**_
 ```
 docker images
 ```
+Dit basiscommando toont in de **terminal** alle lokaal opgeslagen images.
+
 _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/9db3eb6c-2820-4808-a5dc-9140ca2dcd59" width="850">
@@ -126,6 +132,8 @@ _**(Bekijk onderstaande screenshot)**_
 ```
 docker start <container_id>
 ```
+Dit basiscommando start een niet actieve container op en zal de container op actief staan.
+
 _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/d90518c2-2881-48d7-980b-2203913ba7b6" width="850">
@@ -134,6 +142,8 @@ _**(Bekijk onderstaande screenshot)**_
 ```
 docker stop <container_id>
 ```
+Dit basiscommando gaat simpelweg de container die op actief staat stoppen.
+
 _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/64131a06-cda0-4bd8-9307-eadaa44c0ac0" width="850">
@@ -142,6 +152,8 @@ _**(Bekijk onderstaande screenshot)**_
 ```
 docker rm <container_id>
 ```
+Dit basiscommando verwijdert een niet actieve container. Het is belangrijk dat de container niet op actief voordat het verwijdert kan worden.
+
 _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/2859a97f-eca8-4082-94a5-7f2da248a229" width="850">
@@ -151,6 +163,7 @@ _**(Bekijk onderstaande screenshot)**_
 docker rm –f <container_id>
 ```
 Dit basiscommando stopt en verwijdert de container tegelijk. De `-f` flag dwingt Docker om de container geforceerd te stoppen.
+
 _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/0676b100-f654-4628-946e-635a53745787" width="850">
