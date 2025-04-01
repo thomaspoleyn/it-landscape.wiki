@@ -174,33 +174,34 @@ _**(Bekijk onderstaande screenshot)**_
 
 ![image](https://github.com/user-attachments/assets/4f07a437-401f-4cab-a277-b55ff43a179b)
 
-Je merkt op dat de file uit verschillende lagen bestaat. 
-Ik licht even kort toe wat ze lijn per lijn daadwerkelijk doen:
+Je merkt op dat de **Dockerfile** uit verschillende lagen bestaat. 
+Hieronder licht ik even kort toe wat ze lijn per lijn daadwerkelijk doen:
 
 ```
 FROM node:18-alpine
 ```
-`FROM node:18-alpine` Definieert de image die zal worden gebruikt in de container.
+Dit Definieert de image die zal worden gebruikt in de container. `node:18-alpine` is de officiële image en is afkomstig van **Docker Hub**.
 
 ```
 WORKDIR /app
 ```
-`WORKDIR /app` Hiermee wordt de working directory in de container ingesteld en zorgt ervoor dat alle volgende commando's in deze directory zullen worden uitgevoerd.
+Hiermee wordt de werkdirectory in de container ingesteld op `/app`, waardoor alle volgende commando's in deze directory uitgevoerd zullen worden.
 
 ```
 COPY . .
 ```
-`COPY..` Kopieert alle bestanden uit de huidige directory van je local machine naar de container in de app-directory.
+Kopieert alle bestanden uit de huidige directory van je local machine naar de container in de app-directory. Dit zorgt ervoor dat je de benodigde bestanden voor je applicatie hebt in de container.
 
 ```
 RUN yarn install --production
 ```
-`RUN yarn install --production` Dit commando gaat alle nodige production-dependencies voor het project installeren. Hier start de Node-js server mee op.
+Dit commando gaat alle nodige production-dependencies voor het project installeren. Hier start de Node-js server mee op.
+In dit geval zal alleen production-dependencies met `yarn` installeren. De `--production` flag zorgt ervoor zorgt ervoor dat alleen de dependencies voor productie worden geïnstalleerd, waardoor de image effiëcenter en kleiner te maken.
 
 ```
-DMD
+CMD ["echo", "Docker is easy 🐳"]
 ```
-`CMD` Dit bepaalt het standaardcommando dat wordt uitgevoerd wanneer de container start.
+`CMD` Dit bepaalt het standaardcommando dat wordt uitgevoerd wanneer de container start. In dit geval wordt het bericht "Docker is easy 🐳" getoond in de terminal bij het opstarten van de container.
 
 ## Hoe kan je een Docker-image builden vanuit een Dockerfile naar een container?
 Om een **Docker Image** te builden vanuit een dockerfile, hebben we een specifiek commando nodig die we moeten uitvoeren in de **terminal**.
@@ -215,6 +216,17 @@ docker build -t mijn-applicatie .
 >[!IMPORTANT]
 > **Let op!** Zorg ervoor dat je je in de `directory` van Dockerfile bevindt.
 > Anders kan Docker de Dockerfile niet vinden en zal het builden mislukken.
+
+_**(Bekijk onderstaande screenshot)**_
+
+<img src="https://github.com/user-attachments/assets/b5c6123b-bc32-40e4-915b-a0553bbb39b3" width="650">
+
+Wanneer je in de **terminal** of **Docker Desktop** bij Images gaat kijken zie je dat nu ook dat de `mijn-applicatie` nu als Docker Image is aangemaakt.
+
+_**(Bekijk onderstaande screenshot)**_
+
+<img src="https://github.com/user-attachments/assets/0b5c913e-5004-4ad4-860b-a3176bf8f80a" width="650">
+
 
 _**(Bekijk onderstaande screenshot)**_
 
