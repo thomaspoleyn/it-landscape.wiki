@@ -10,14 +10,14 @@ Al deze vervelende opgesommede problemen zorgen voor frustatie of dat je applica
 De kern van dit probleem is dat er meer aan de hand is dan je source-code. Je moet ervoor zorgen dat alle juiste versie en dependencies zijn geinstalleerd.
 Dat je besturingssystemen al nodige packages heeft geinstalleerd, config files en dat permissie juist in gesteld enzovoort...
 
-### De oplossing: Docker 🐳
+## De oplossing: Docker 🐳
 
 **Gelukkig is er Docker die met deze problemen kan helpen!**
 Docker is een open-source platform waar software voor het inzetten en uitvoeren van container applicaties.
 Docker lost al deze problemen met het gebruik van containers, die geïsoleerde groepen processen.
 Elke container heeft zijn eigen file-system dat alles heeft om een jouw applicatie van dependencies, packages te kunnen draaien.
 
-### Waarom Docker Gebruiken?
+## Waarom Docker Gebruiken?
 
 - **Geen niet correcte versie conflicten**: Alles wat je applicatie nodig heeft, zit in de container.
 - **Geen problemen door systeemupdates**: De container is geïsoleerd van de host.
@@ -29,18 +29,33 @@ Docker maakt het eenvoudig om applicaties te ontwikkelen, te testen en te distri
 > [!NOTE]
 > Binnen Docker kan je dus geen besturingssysteem installeren zoals een virtuele machine bv.
 
-## Hoe installeer je Docker?
+## Historie van Docker
+Docker is uitgebracht in 2013 door de ontwerper Solomon Hykes opgericht. 
+Het begon als een startup en is uitgegroeid tot een van de belangrijkste tot een van de meest belangrijke en gebruikte technologieën in het IT Landschap. 
+Docker wordt op veel plaatsen toegepast, zowel door individuele software ontwikkelaars als grote bedrijven.
+
+### Belangrijke Toepassingen van Docker:
+1. **Softwareontwikkeling:** ontwikkelaars gebruiken Docker om applicaties te bouwen en te testen in een consistente omgeving.
+2. **Cloudomgevingen:** cloudproviders zoals AWS, Azure en Google Cloud bieden uitgebreide ondersteuning voor Docker.
+3. **Microservices:** Docker is de perfecte partner voor een microservices-architectuur, waarbij elke service in zijn eigen container draait.
+
+**Een voorbeeld uit de praktijk: **
+Een groot e-commercebedrijf gebruikt Docker om een schaalbare infrastructuur te bouwen. 
+Met containers kunnen ze eenvoudig nieuwe functionaliteiten testen zonder risico op storingen in hun productieomgeving.
+
+Daarnaast wordt Docker steeds vaker ingezet in onderwijs en onderzoek. Studenten en onderzoekers kunnen eenvoudig experimenteren met complexe softwareconfiguraties zonder risico op (ver)storingen.
+
+
+# Hoe installeer je Docker?
 
 Docker kan je installeren via de officiële website: [https://www.docker.com/](https://www.docker.com/)
 
-Nadat het programma geinstalleeërd is, is het aangeraden om nog eens je computer opnieuw op te starten zodat Docker correct kan opstarten.
+Nadat het geinstalleeërd is, is het aangeraden om nog eens je computer opnieuw op te starten zodat Docker correct kan opstarten.
 
 > [!Important] 
 > Zorg dat je de correcte versie kiest die overeenkomt met jouw besturingssysteem.
 
 <img src="https://github.com/user-attachments/assets/80972b5f-d95a-499b-b0b2-f860a3c59d5b" width="450">
-
-Zodra **Docker is geïnstalleerd,** kun je in de **Terminal** het commando `docker version` **uitvoeren** om te controleren of de **installatie** **geslaagd** is en om te zien welke **versie** van **Docker** je hebt.
 
 ### Docker-versie weergeven
 
@@ -51,8 +66,22 @@ _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/47117f1e-f8d0-4444-811f-33688f76e652" width="450">
 
+Zodra **Docker is geïnstalleerd,** kun je in de **Terminal** het commando `docker version` **uitvoeren** om te controleren of de **installatie** **geslaagd** is en om te zien welke **versie** van **Docker** je hebt.
+
+## Wat is Docker Desktop?
+Na een succesvolle installatie zul je merken dat er een nieuw programma op je computer is geïnstalleerd: **Docker Desktop**. 
+Dit biedt een gebruiksvriendelijke grafische interface (GUI) waarmee je containers, images, volumes en builds eenvoudig kunt beheren.
+
+<img src="https://github.com/user-attachments/assets/166653ad-a470-4fd0-9f6c-95592d5ab137" width="450">
+
+### Wat is het nut van Docker Desktop?
+Met Docker Desktop hoef je de commandoregel niet te gebruiken om essentiële taken uit te voeren.
+Het komt ook met een ingebouwde Extensions Marketplace die het gemakkelijk maakt om te beginnen met het gebruik van externe ontwikkelaarstools.
+Bovendien is Docker Desktop gratis voor persoonlijk en klein zakelijk gebruik. 
+
+
 # Basiscommando's Docker
-### Lijst van alle actieve containers
+## Lijst van alle actieve containers
 
 ```
 docker ps
@@ -61,7 +90,7 @@ _**(Bekijk onderstaande screenshot)**_
 
 ![image](https://github.com/user-attachments/assets/ad6c8549-5d7a-4ea5-98a3-24196fe0d30c)
 
-### Lijst alle actieve en niet actieve containers
+## Lijst alle actieve en niet actieve containers
 
 ```
 docker ps --all
@@ -70,13 +99,13 @@ _**(Bekijk onderstaande screenshot)**_
 
 ![image](https://github.com/user-attachments/assets/c4c03794-64b7-43b3-ad9a-7d6cb43c107e)
 
-### Toon alle locale Docker Images
+## Toon alle locale Docker Images
 ```
 docker images
 ```
 ![image](https://github.com/user-attachments/assets/25497fd5-3a7f-4485-938b-777085f1c408)
 
-### Stoppen van een container
+## Stoppen van een container
 ```
 docker stop <container_id>
 ```
@@ -84,7 +113,7 @@ _**(Bekijk onderstaande screenshot)**_
 
 ![image](https://github.com/user-attachments/assets/d355c757-521e-4c4d-b26a-72f637bf49b7)
 
-### Container verwijderen
+## Container verwijderen
 ```
 docker rm <container_id>
 ```
@@ -92,7 +121,7 @@ _**(Bekijk onderstaande screenshot)**_
 
 ![image](https://github.com/user-attachments/assets/dbc5eaf9-eb70-4a3a-8008-880f673ae148)
 
-### Container stoppen en verwijderen
+## Container stoppen en verwijderen
 ```
 docker rm –f <container_id>
 ```
@@ -124,7 +153,7 @@ In onderstaande Screenshot zie je waar de **Dockerfile** geplaats moet worden:
 > Het is aangeraden om de Docker File helemaal bovenaan in je root folder te plaatsen op hetzelfde niveau waar de package.json file zich bevindt.
 
 
-### Wat bestaat een Dockerfile uit?
+## Wat bestaat een Dockerfile uit?
 
 _**(Bekijk onderstaande screenshot)**_
 
