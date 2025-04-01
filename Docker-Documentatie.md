@@ -73,7 +73,7 @@ Dit biedt een gebruiksvriendelijke grafische interface (GUI) waarmee je containe
 
 _**(Bekijk onderstaande screenshot)**_
 
-<img src="https://github.com/user-attachments/assets/166653ad-a470-4fd0-9f6c-95592d5ab137" width="650">
+<img src="https://github.com/user-attachments/assets/166653ad-a470-4fd0-9f6c-95592d5ab137" width="850">
 
 ### Wat is het nut van Docker Desktop?
 Met Docker Desktop hoef je de commandoregel niet te gebruiken om essentiële taken uit te voeren.
@@ -81,7 +81,14 @@ Het komt ook met een ingebouwde Extensions Marketplace die het gemakkelijk maakt
 Bovendien is Docker Desktop gratis voor persoonlijk en klein zakelijk gebruik. 
 
 ### Wat is Docker Hub?
+**Docker Hub** dit is een online platform waar je Docker Images kunt vinden en delen.
+Het is een enorme bibliotheek waar software ontwikkelaars Images kunnen pushen en pullen voor hun repositories.
+Docker Hub biedt zowel community-gedragen als officiële images van populaire software, zoals WordPress, Node.js en nog veel meer.
 
+>[!IMPORTANT]
+> Om gebruik te kunnen maken van **Docker Hub**, moet je eerst een repository hiervoor aanmaken.
+
+<img src="https://github.com/user-attachments/assets/0d18b5f0-c4a1-4a41-8657-33be21aa31c6" width="850">
 
 # Basiscommando's Docker
 ## Lijst van alle actieve containers
