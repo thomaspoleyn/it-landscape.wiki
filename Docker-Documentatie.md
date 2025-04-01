@@ -199,9 +199,9 @@ Dit commando gaat alle nodige production-dependencies voor het project installer
 In dit geval zal alleen production-dependencies met `yarn` installeren. De `--production` flag zorgt ervoor zorgt ervoor dat alleen de dependencies voor productie worden geïnstalleerd, waardoor de image effiëcenter en kleiner te maken.
 
 ```
-CMD ["node", "src/index.js", "echo", "Docker is easy 🐳"]
+CMD ["node", "src/index.js"]
 ```
-`CMD` Dit bepaalt het standaardcommando dat wordt uitgevoerd wanneer de container start. In dit geval wordt het bericht "Docker is easy 🐳" getoond in de terminal bij het opstarten van de container.
+Dit bepaalt het standaardcommando dat wordt uitgevoerd wanneer de container start. In dit geval wordt de Node.js-applicatie gestart met het commando node src/index.js.
 
 ## Hoe kan je een Docker-image builden vanuit een Dockerfile naar een container?
 Om een **Docker Image** te builden vanuit een dockerfile, hebben we een specifiek commando nodig die we moeten uitvoeren in de **terminal**.
@@ -242,6 +242,7 @@ docker run -d --name mijn-container mijn-applicatie
 _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/60a5f4ad-db21-4733-8bab-9b5d7c786ee9" width="850">
+
 
 # Wat doet Docker Compose?
 Nu dat je weet wat Docker is en containers/images kan maken zal je opgemerkt hebben dat het wel best hinderlijk is om veel verschillende containers te zien staan je in dashboard of je **terminal**. En als je een applicatie maakt weet je dat een applicatie niet uit componenten bestaat, denk aan onze front-end en back-end.
