@@ -199,7 +199,7 @@ Dit commando gaat alle nodige production-dependencies voor het project installer
 In dit geval zal alleen production-dependencies met `yarn` installeren. De `--production` flag zorgt ervoor zorgt ervoor dat alleen de dependencies voor productie worden geïnstalleerd, waardoor de image effiëcenter en kleiner te maken.
 
 ```
-CMD ["echo", "Docker is easy 🐳"]
+CMD ["node", "src/index.js", "echo", "Docker is easy 🐳"]
 ```
 `CMD` Dit bepaalt het standaardcommando dat wordt uitgevoerd wanneer de container start. In dit geval wordt het bericht "Docker is easy 🐳" getoond in de terminal bij het opstarten van de container.
 
@@ -217,16 +217,19 @@ docker build -t mijn-applicatie .
 > **Let op!** Zorg ervoor dat je je in de `directory` van Dockerfile bevindt.
 > Anders kan Docker de Dockerfile niet vinden en zal het builden mislukken.
 
-_**(Bekijk onderstaande screenshot)**_
-
-<img src="https://github.com/user-attachments/assets/b5c6123b-bc32-40e4-915b-a0553bbb39b3" width="650">
-
-Wanneer je in de **terminal** of **Docker Desktop** bij Images gaat kijken zie je dat nu ook dat de `mijn-applicatie` nu als Docker Image is aangemaakt.
+Nu we weten hoe structuur werkt, is het tijd om het commando `docker build -t mijn-applicatie .` eens uit te testen! 😉 
 
 _**(Bekijk onderstaande screenshot)**_
 
-<img src="https://github.com/user-attachments/assets/0b5c913e-5004-4ad4-860b-a3176bf8f80a" width="650">
+<img src="https://github.com/user-attachments/assets/4b81cafd-f7d0-4391-949e-5fe9f25d5663" width="850">
 
+Wanneer je in de **terminal** of **Docker Desktop** bij Images gaat kijken, zie je dat de `mijn-applicatie` nu als Docker Image is aangemaakt.
+
+_**(Bekijk onderstaande screenshot)**_
+
+<img src="https://github.com/user-attachments/assets/0b5c913e-5004-4ad4-860b-a3176bf8f80a" width="850">
+
+Nu onze image is gemaakt in Docker, is het tijd om het als Docker Container op te starten.
 
 _**(Bekijk onderstaande screenshot)**_
 
