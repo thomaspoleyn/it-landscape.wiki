@@ -128,7 +128,7 @@ _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/9db3eb6c-2820-4808-a5dc-9140ca2dcd59" width="850">
 
-## Een container starten
+## Een container opstarten
 ```
 docker start <container_id>
 ```
@@ -268,14 +268,17 @@ _**(Bekijk onderstaande screenshot)**_
 <img src="https://github.com/user-attachments/assets/60a5f4ad-db21-4733-8bab-9b5d7c786ee9" width="850">
 
 
-# Wat doet Docker Compose?
-Nu dat je weet wat Docker is en containers/images kan maken zal je opgemerkt hebben dat het wel best hinderlijk is om veel verschillende containers te zien staan je in dashboard of je **terminal**. En als je een applicatie maakt weet je dat een applicatie niet uit componenten bestaat, denk aan onze front-end en back-end.
+# Wat is Docker Compose?
+Nu dat je weet wat Docker is en containers/images kan maken zal je opgemerkt hebben dat het wel best hinderlijk is om veel verschillende containers te zien staan je in dashboard of je **terminal**. Wanneer je een applicatie ontwikkelt, weet je dat een applicatie meestal bestaat uit verschillende componenten, zoals een front-end en een back-end.
 
-Dat is omdat docker er is voor indivuele compenenten.
+Dit is precies waar Docker voor is: het biedt isolatie voor individuele componenten van je applicatie.
 
-Om gemakkelijker compisitions te behren wordt er gebruikt van de Docker Compose tool.
+Om het beheer van meerdere containers eenvoudiger te maken, kun je gebruik maken van Docker Compose. 
 
-### Hoe maak je een Docker Compose file aan?
+Deze tool maakt het mogelijk om meerdere containers tegelijk te starten en te stoppen. 
+Zodat je je applicatie als een samenhanged geheel kan functioneren ideaal voor onze front-end en back-end applicatie doen laten samenwerken.
+
+## Hoe maak je een Docker Compose file aan?
 Een **Docker** Compose-bestand stelt je in staat om de configuratie van je applicatie in één **yaml** bestand te beschrijven. 
 Hiermee kun je meerdere containers eenvoudig opstarten, configureren en beheren met één enkele opdracht.
 
@@ -283,8 +286,6 @@ Hiermee kun je meerdere containers eenvoudig opstarten, configureren en beheren 
 _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/e943a9f5-7f73-4655-9363-e7061a7f8874" width="450">
-
-
 
 # Bronnen:
 
