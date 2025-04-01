@@ -102,7 +102,8 @@ docker ps
 ```
 _**(Bekijk onderstaande screenshot)**_
 
-![image](https://github.com/user-attachments/assets/ad6c8549-5d7a-4ea5-98a3-24196fe0d30c)
+<img src="https://github.com/user-attachments/assets/81902673-8c10-4feb-be25-be0762c2407a" width="850">
+
 
 ## Lijst alle actieve en niet actieve containers
 
@@ -111,7 +112,7 @@ docker ps --all
 ```
 _**(Bekijk onderstaande screenshot)**_
 
-![image](https://github.com/user-attachments/assets/c4c03794-64b7-43b3-ad9a-7d6cb43c107e)
+<img src="https://github.com/user-attachments/assets/84c9ba9a-a55a-4ce9-8cda-1a288d2062f9" width="850">
 
 ## Toon alle locale Docker Images
 ```
@@ -119,7 +120,7 @@ docker images
 ```
 _**(Bekijk onderstaande screenshot)**_
 
-![image](https://github.com/user-attachments/assets/25497fd5-3a7f-4485-938b-777085f1c408)
+<img src="https://github.com/user-attachments/assets/9db3eb6c-2820-4808-a5dc-9140ca2dcd59" width="850">
 
 ## Stoppen van een container
 ```
