@@ -150,10 +150,10 @@ _**(Bekijk onderstaande screenshot)**_
 ```
 docker rm –f <container_id>
 ```
+Dit basiscommando stopt en verwijdert de container tegelijk. De `-f` flag dwingt Docker om de container geforceerd te stoppen.
 _**(Bekijk onderstaande screenshot)**_
 
-![image](https://github.com/user-attachments/assets/95520e02-ed67-4b68-8b75-9fdfa39d9667)
-
+<img src="https://github.com/user-attachments/assets/0676b100-f654-4628-946e-635a53745787" width="850">
 
 >[!NOTE]
 > Gelieve op de plaats <container_id> wel de container ID te plaatsen bv. docker start f7a6fce88905
