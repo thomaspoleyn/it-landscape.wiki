@@ -2,39 +2,39 @@
 
 # Wat is Docker?
 
-* Wel heb je ooit al eens werkende code op jouw machine dan overzet naar een andere computer of aan een collega gegeven maar het blijkt niet te werken?
-* Of heb je al eens geprobeerd om stapewijs een installatie te volgen via een documentatie maar het blijkt toch niet te werken?
-* Heb je ook al eens meegemaakt wanneer je een appplicatie installeerd dat de dag nog werkt maar de volgende dag moet je update uitvoeren de applicatie werkt volgens niet meer? 
+* Wel heb je ooit al eens werkende code op jouw machine overgezet naar een andere computer of aan een collega gegeven maar het blijkt niet te werken?
+* Of heb je al eens geprobeerd om stapswijs een installatie te volgen via een documentatie maar het blijkt toch niet te werken?
+* Heb je ook al eens meegemaakt wanneer je een appplicatie installeert dat die werkt maar de volgende dag moet je een update uitvoeren en de applicatie werkt volgens niet meer? 
 
-Al deze vervelende opgesommede problemen zorgen voor frustatie of dat je applicatie volledig niet meer werkt.
-De kern van dit probleem is dat er meer aan de hand is dan je source-code. Je moet ervoor zorgen dat alle juiste versie en dependencies zijn geinstalleerd.
-Dat je besturingssystemen al nodige packages heeft geinstalleerd, config files en dat permissie juist in gesteld enzovoort...
+Al deze vervelende opgesomde problemen zorgen voor frustatie omdat je applicatie niet meer werkt.
+De kern van dit probleem is dat er meer aan de hand is dan je source-code. Je moet ervoor zorgen dat alle juiste versies en dependencies zijn geïnstalleerd.
+Dat je besturingssystemen alle nodige packages heeft geïnstalleerd, config files en dat permissie juist is ingesteld enzovoort...
 
 ## De oplossing: Docker 🐳
 
 **Gelukkig is er Docker die met deze problemen kan helpen!**
-Docker is een open-source platform waar software voor het inzetten en uitvoeren van container applicaties.
-Docker lost al deze problemen met het gebruik van containers, die geïsoleerde groepen processen.
-Elke container heeft zijn eigen file-system dat alles heeft om een jouw applicatie van dependencies, packages te kunnen draaien.
+Docker is een open-source platform dat software biedt voor het inzetten en uitvoeren van containerapplicaties.
+Docker lost al deze problemen op door het gebruik van containers, die geïsoleerde groepen processen bevatten.
+Elke container heeft zijn eigen file-system dat alles heeft om jouw applicatie van dependencies, packages te kunnen draaien.
 
-## Waarom Docker Gebruiken?
+## Waarom Docker gebruiken?
 
-- **Geen niet correcte versie conflicten**: Alles wat je applicatie nodig heeft, zit in de container.
+- **Geen verschillende versie conflicten**: Alles wat je applicatie nodig heeft, zit in de container.
 - **Geen problemen door systeemupdates**: De container is geïsoleerd van de host.
 - **Sneller dan virtual machines**: Containers gebruiken minder opslag en starten sneller op.
-- **Makkelijker te delen en te deployen**: Bouw een container op je machine en draai dezelfde container overal.
+- **Makkelijker te delen en te deployen**: Bouw een container op je machine en draai overal dezelfde container.
 
-Docker maakt het eenvoudig om applicaties te ontwikkelen, te testen en te distribueren zonder dat je je zorgen hoeft te maken over verschillen tussen systemen. Dat is de reden waarom Docker tot op de dag van vandaag gebruikt wordt, Geen "het werkt op mijn machine"-problemen meer!
+Docker maakt het eenvoudig om applicaties te ontwikkelen, te testen en te distribueren zonder dat je je zorgen hoeft te maken over verschillen tussen systemen. Dat is de reden waarom Docker tot op de dag van vandaag gebruikt wordt, Geen "het werkt niet op mijn machine"-problemen meer!
 
 > [!NOTE]
 > Binnen Docker kan je dus geen besturingssysteem installeren zoals een virtuele machine bv.
 
 ## Historie van Docker
-Docker is uitgebracht in 2013 door de ontwerper Solomon Hykes opgericht. 
-Het begon als een startup en is uitgegroeid tot een van de belangrijkste tot een van de meest belangrijke en gebruikte technologieën in het IT Landschap. 
+Docker is uitgebracht in 2013 door de ontwerper Solomon Hykes. 
+Het begon als een startup en is uitgegroeid tot een van de belangrijkste en meest gebruikte technologieën in het IT Landschap. 
 Docker wordt op veel plaatsen toegepast, zowel door individuele software ontwikkelaars als grote bedrijven.
 
-### Belangrijke Toepassingen van Docker:
+### Belangrijke toepassingen van Docker:
 1. **Softwareontwikkeling:** ontwikkelaars gebruiken Docker om applicaties te bouwen en te testen in een consistente omgeving.
 2. **Cloudomgevingen:** cloudproviders zoals AWS, Azure en Google Cloud bieden uitgebreide ondersteuning voor Docker.
 3. **Microservices:** Docker is de perfecte partner voor een microservices-architectuur, waarbij elke service in zijn eigen container draait.
@@ -43,7 +43,7 @@ Docker wordt op veel plaatsen toegepast, zowel door individuele software ontwikk
 Een groot e-commercebedrijf gebruikt Docker om een schaalbare infrastructuur te bouwen. 
 Met containers kunnen ze eenvoudig nieuwe functionaliteiten testen zonder risico op storingen in hun productieomgeving.
 
-Daarnaast wordt Docker steeds vaker ingezet in onderwijs en onderzoek. Studenten en onderzoekers kunnen eenvoudig experimenteren met complexe softwareconfiguraties zonder risico op (ver)storingen.
+Daarnaast wordt Docker steeds vaker ingezet in het onderwijs en bij onderzoek. Studenten en onderzoekers kunnen eenvoudig experimenteren met complexe softwareconfiguraties zonder risico op (ver)storingen.
 
 
 # Hoe installeer je Docker?
@@ -157,7 +157,7 @@ dan ben je **verplicht** om een **Dockerfile** aan te maken. Dit zorgt ervoor da
 > De Dockerfile bevat de instructies om een image te bouwen.
 
 
-In onderstaande Screenshot zie je waar de **Dockerfile** geplaats moet worden:
+In onderstaande Screenshot zie je waar de **Dockerfile** geplaatst moet worden:
 
 ![image](https://github.com/user-attachments/assets/b7db39cc-8865-4d82-8a19-92b1ed3d9c20)
 
@@ -203,16 +203,16 @@ docker build -t mijn-applicatie .
 * de punt `.` aan het einde van het commando verwijst naar de huidige directory.
 
 >[!IMPORTANT]
-> **Let op!** Zorg ervoor dat je `directory` van Dockerfile zich bevindt.
+> **Let op!** Zorg ervoor dat je je in de `directory` van Dockerfile bevindt.
 > Anders kan Docker de Dockerfile niet vinden en zal het builden mislukken.
 
 _**(Bekijk onderstaande screenshot)**_
 
 
 # Wat doet Docker Compose?
-Nu dat je weet wat Docker is en containers/images kan maken zal je opgemerkt hebben dat het wel best hinderlijk is om veel verschillende containers te zien staan je in dashboard of je terminal. En als je applicatie maakt weet je dat een applicatie niet uit component bestaan denk aan onze front-end en back-end
+Nu dat je weet wat Docker is en containers/images kan maken zal je opgemerkt hebben dat het wel best hinderlijk is om veel verschillende containers te zien staan je in dashboard of je terminal. En als je een applicatie maakt weet je dat een applicatie niet uit componenten bestaat, denk aan onze front-end en back-end.
 
-Dat is omdat docker er zijn voor indivuele compenenten
+Dat is omdat docker er is voor indivuele compenenten.
 
 Om gemakkelijker compisitions te behren wordt er gebruikt van de Docker Compose tool.
 
