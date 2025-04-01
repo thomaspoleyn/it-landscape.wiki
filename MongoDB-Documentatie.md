@@ -31,5 +31,3 @@ Je documenteert dus jouw opdracht op jouw Github wiki:
      Beheer
     Uitleg van basisbeheersacties zoals het maken van back-ups, schaalbaarheid, ...
     Gebruik van docker volumes voor persistente opslag
-
-Gebruik de correcte formattering voor alle onderdelen: Codeblokken, lijsten, links, screenshots.
