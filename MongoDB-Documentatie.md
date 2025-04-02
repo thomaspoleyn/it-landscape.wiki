@@ -11,6 +11,8 @@ Het werd in 2007 ontwikkeld door het bedrijf DoubleClick, dat meer dan 400.000 a
 
 Dit leidde tot het idee om alle data op te slaan in documenten in JSON formaat. In plaats van tabellen met schema's gebruikt MongoDB flexibele documenten die worden georganiseerd in collections. Elk document kan een eigen structuur hebben zonder migratie conflicten met andere documenten. Dit maakt **MongoDB** flexibel en schaalbaar voor moderne toepassingen.
 
+**MongoDB** behoort tot de NoSQL-databases. **NoSQL** staat voor `Not Only SQL`, een benadering waarbij gegevens worden beheerd in verschillende modellen, zoals documenten, kolomgebaseerde structuren, graphs en key-value stores. Dankzij deze veelzijdigheid kan **MongoDB** efficiënt omgaan met uiteenlopende datatypes en biedt het ontwikkelaars de flexibiliteit om gegevens op een natuurlijke en schaalbare manier op te slaan en te benaderen.
+
 # Voordelen van een NoSQL Database
 Het grote voordeel bij een NoSQL database is dat je nog achteraf aanpassen kan maken op de Database terwijl een relationele database dit vooraf al goed moet zijn.
 
@@ -25,6 +27,9 @@ In deze tutorial wordt er uitgelegd hoe je **MongoDB** kan installeren en gebrui
 
 ## Stap 1: 
 
+## Stap 2:
+
+## Stap 3:
 
 # Bronnen:
 * [What is MongoDB](https://www.mongodb.com/company/what-is-mongodb)
