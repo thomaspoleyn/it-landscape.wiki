@@ -3,8 +3,13 @@
 # Wat is MongoDB?
 Vroeger bestonden websites voornamelijk uit statische tekst, maar in het tijdperk van de digitale revolutie zou dat inmiddels verouderd aanvoelen. Tegenwoordig moet elke website niet alleen tekst bevatten, maar ook video's, audio, integraties met social media en een breed scala aan andere datatypes.
 
-Al deze verschillende soorten gegevens moeten op een efficiënte manier worden opgeslagen. De traditionele manier om databases te bouwen is met relationele databases. Dit brengt echter uitdagingen met zich mee, omdat je vooraf al een vaste structuur moet definiëren. Zodra er nieuwe en uiteenlopende datatypes bijkomen, wordt het moeilijk om de database flexibel uit te breiden.
+Al deze verschillende soorten gegevens moeten op een efficiënte manier worden opgeslagen. De traditionele manier om databases te bouwen is met relationele databases. Dit brengt echter uitdagingen met zich mee, omdat je vooraf al een vaste structuur moet definiëren. Zodra er nieuwe en uiteenlopende datatypes bijkomen, wordt het moeilijk om de database flexibel uit te breiden. Je krijgt vaak te maken met prestatieproblemen, en je kunt moeilijk nieuwe gegevensmodellen toevoegen zonder het hele systeem opnieuw te moeten structureren.
 
+## De oplossing: MongoDB 🥬
+**MongoDB** is ’s werelds meest geavanceerde en populairste documentgebaseerde database.
+Het werd in 2007 ontwikkeld door het bedrijf DoubleClick, dat meer dan 400.000 advertenties per seconde moest beheren. Traditionele relationele databases brachten schaalbaarheids- en flexibiliteitsproblemen met zich mee, waardoor een nieuwe aanpak nodig was.
+
+Dit leidde tot het idee om alle data op te slaan in documenten in JSON-formaat. In plaats van tabellen met rigide schema's gebruikt MongoDB flexibele documenten die worden georganiseerd in collections. Elk document kan een eigen structuur hebben zonder migratieconflicten met andere documenten. Dit maakt MongoDB uiterst flexibel en schaalbaar voor moderne toepassingen.
 
 # Voordelen van een NoSQL Database
 
@@ -14,13 +19,14 @@ Al deze verschillende soorten gegevens moeten op een efficiënte manier worden o
 In deze tutorial wordt er uitgelegd hoe je MongoDB kan installeren en gebruiken in Docker.
 
 >[!IMPORTANT]
-> Geen voorkennis in Docker? 
+> Geen voorkennis in Docker?<br /> 
 > Aarzel dan niet om eerst mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie) door te nemen!
 
 
 # Bronnen:
 * [What is MongoDB](https://www.mongodb.com/company/what-is-mongodb)
 * [MongoDB Use Case](https://hevodata.com/learn/mongodb-use-case/)
+* [MongoDB in 100 Seconds](https://www.youtube.com/watch?v=-bt_y4Loofg&ab_channel=Fireship)
 
 volg voor deze opdracht de volgende stappen:
 
