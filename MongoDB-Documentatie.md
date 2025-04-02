@@ -16,11 +16,13 @@ Dit leidde tot het idee om alle data op te slaan in documenten in JSON formaat. 
 # Praktische toepassingen van MongoDB
 
 # Tutorial: Hoe installeer je MongoDB in Docker :whale:
-In deze tutorial wordt er uitgelegd hoe je MongoDB kan installeren en gebruiken in Docker.
+In deze tutorial wordt er uitgelegd hoe je MongoDB kan installeren en gebruiken in een Docker container.
 
 >[!IMPORTANT]
-> Geen voorkennis in Docker?<br /> 
+> Geen voorkennis in Docker of je Docker nog niet geïnstalleerd?<br /> 
 > Aarzel dan niet om eerst mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie) door te nemen!
+
+## Stap 1: 
 
 
 # Bronnen:
