@@ -3,7 +3,9 @@
 # Wat is MongoDB?
 Vroeger bestonden websites voornamelijk uit statische tekst, maar in het tijdperk van de digitale revolutie zou dat inmiddels verouderd aanvoelen. Tegenwoordig moet elke website niet alleen tekst bevatten, maar ook video's, audio, integraties met social media en een breed scala aan andere datatypes.
 
-Al deze verschillende soorten gegevens moeten op een efficiënte manier worden opgeslagen. De traditionele manier om databases te bouwen is met relationele databases. Dit brengt echter uitdagingen met zich mee, omdat je vooraf al een vaste structuur moet definiëren. Zodra er nieuwe en uiteenlopende datatypes bijkomen, wordt het moeilijk om de database flexibel uit te breiden. Je krijgt vaak te maken met prestatieproblemen, en je kunt moeilijk nieuwe gegevensmodellen toevoegen zonder het hele systeem opnieuw te moeten structureren.
+Al deze verschillende soorten gegevens moeten op een efficiënte manier worden opgeslagen. De traditionele manier om databases te bouwen is met relationele databases. Dit brengt echter uitdagingen met zich mee, omdat je vooraf al een vaste structuur moet definiëren. 
+
+Zodra er nieuwe en uiteenlopende datatypes bijkomen, wordt het moeilijk om de database flexibel uit te breiden. Je krijgt vaak te maken met prestatieproblemen, en je kunt moeilijk nieuwe gegevensmodellen toevoegen zonder het hele systeem opnieuw te moeten structureren.
 
 ## De oplossing: MongoDB 🥬
 **MongoDB** is ’s werelds meest geavanceerde en populairste documentgebaseerde database.
