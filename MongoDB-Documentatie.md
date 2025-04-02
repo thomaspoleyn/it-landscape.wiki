@@ -9,7 +9,7 @@ Al deze verschillende soorten gegevens moeten op een efficiënte manier worden o
 **MongoDB** is ’s werelds meest geavanceerde en populairste documentgebaseerde database.
 Het werd in 2007 ontwikkeld door het bedrijf DoubleClick, dat meer dan 400.000 advertenties per seconde moest beheren. Traditionele relationele databases brachten schaalbaarheids- en flexibiliteitsproblemen met zich mee, waardoor een nieuwe aanpak nodig was.
 
-Dit leidde tot het idee om alle data op te slaan in documenten in JSON formaat. In plaats van tabellen met schema's gebruikt MongoDB flexibele documenten die worden georganiseerd in collections. Elk document kan een eigen structuur hebben zonder migratie conflicten met andere documenten. Dit maakt **MongoDB** flexibel en schaalbaar voor moderne toepassingen.
+Dit leidde tot het idee om alle data op te slaan in documenten in JSON formaat. In plaats van tabellen met schema's gebruikt **MongoDB** flexibele documenten die worden georganiseerd in collections. Elk document kan een eigen structuur hebben zonder migratie conflicten met andere documenten. Dit maakt **MongoDB** flexibel en schaalbaar voor moderne toepassingen.
 
 **MongoDB** behoort tot de NoSQL-databases. **NoSQL** staat voor `Not Only SQL`, een benadering waarbij gegevens worden beheerd in verschillende modellen, zoals documenten, kolomgebaseerde structuren, graphs en key-value stores. 
 
