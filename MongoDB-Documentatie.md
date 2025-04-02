@@ -12,6 +12,7 @@ Het werd in 2007 ontwikkeld door het bedrijf DoubleClick, dat meer dan 400.000 a
 Dit leidde tot het idee om alle data op te slaan in documenten in JSON formaat. In plaats van tabellen met schema's gebruikt MongoDB flexibele documenten die worden georganiseerd in collections. Elk document kan een eigen structuur hebben zonder migratie conflicten met andere documenten. Dit maakt **MongoDB** flexibel en schaalbaar voor moderne toepassingen.
 
 # Voordelen van een NoSQL Database
+Het grote voordeel bij een NoSQL database is dat je nog achteraf aanpassen kan maken op de Database terwijl een relationele database dit vooraf al goed moet zijn.
 
 # Praktische toepassingen van MongoDB
 
