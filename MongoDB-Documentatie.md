@@ -7,7 +7,7 @@ Al deze verschillende soorten gegevens moeten op een efficiënte manier worden o
 
 Zodra er nieuwe en uiteenlopende datatypes bijkomen, wordt het moeilijk om de database flexibel uit te breiden. Je krijgt vaak te maken met prestatieproblemen, en je kunt moeilijk nieuwe gegevensmodellen toevoegen zonder het hele systeem opnieuw te moeten structureren.
 
-## De oplossing: MongoDB 🥬
+## De oplossing: MongoDB 🍃
 **MongoDB** is ’s werelds meest geavanceerde en populairste documentgebaseerde database.
 Het werd in 2007 ontwikkeld door het bedrijf DoubleClick, dat meer dan 400.000 advertenties per seconde moest beheren. Traditionele relationele databases brachten schaalbaarheids- en flexibiliteitsproblemen met zich mee, waardoor een nieuwe aanpak nodig was.
 
@@ -43,6 +43,7 @@ In deze tutorial wordt er uitgelegd hoe je **MongoDB** kan installeren en gebrui
 * [What is MongoDB](https://www.mongodb.com/company/what-is-mongodb)
 * [MongoDB Use Case](https://hevodata.com/learn/mongodb-use-case/)
 * [MongoDB in 100 Seconds](https://www.youtube.com/watch?v=-bt_y4Loofg&ab_channel=Fireship)
+* [Learn MongoDB in 1 Hour 🍃](https://www.youtube.com/watch?v=c2M-rlkkT5o&ab_channel=BroCode)
 
 volg voor deze opdracht de volgende stappen:
 
