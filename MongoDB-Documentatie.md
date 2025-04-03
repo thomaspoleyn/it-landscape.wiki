@@ -31,6 +31,21 @@ Een van de grootste voordelen van een **`NoSQL`** database is de flexibiliteit. 
 * **Budget vriendelijker:** **`NoSQL`** databases schalen horizontaal uit, waardoor het kosteneffectief is om de capaciteit uit te breiden.
 
 # Praktische toepassingen van MongoDB
+Nu we meer weten over **`NoSQL`** databases, rijst de vraag: waar wordt **MongoDB** gebruikt in het professionele IT-landschap?
+
+Zoals eerder vermeld, blijft **MongoDB** in 2025 nog steeds razend populair voor het opslaan en beheren van grote hoeveelheden data, vooral wanneer deze ongestructureerd of semi-gestructureerd is.
+
+Hieronder vind je enkele veelvoorkomende toepassingen van MongoDB:
+
+* **Content Management Systems Platforms:** Vanwege de ondersteuning van verschillende dataformaten en multimediaopslag.
+_Voorbeeld: The New York Times gebruikt MongoDB om artikelen en multimedia-inhoud te beheren._
+
+* **Mobile Applications:** De documentgebaseerde structuur en cloudintegratie met MongoDB Atlas zorgen voor een naadloze. 
+_Voorbeeld: Tinder gebruikt MongoDB om gebruikersgegevens en interacties te beheren._
+
+* **E-commerce platforms:** Webshops gebruiken **MongoDB** om productcatalogi, klantgegevens en transacties te beheren. 
+_Voorbeeld: Shopify gebruikt MongoDB om zijn grote hoeveelheid data te beheren en een soepele winkelervaring te bieden._
+
 
 # Tutorial: Hoe installeer je MongoDB in Docker :whale:
 In deze tutorial wordt er uitgelegd hoe je **MongoDB** kan installeren en gebruiken in een **Docker** container.
