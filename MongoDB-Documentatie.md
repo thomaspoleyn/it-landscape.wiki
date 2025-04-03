@@ -15,6 +15,9 @@ Dit leidde tot het idee om alle data op te slaan in documenten in JSON formaat. 
 
 **MongoDB** behoort tot de NoSQL-databases. **NoSQL** staat voor `Not Only SQL`, een benadering waarbij gegevens worden beheerd in verschillende modellen, zoals documenten, kolomgebaseerde structuren, graphs en key-value stores. 
 
+<img src="https://github.com/user-attachments/assets/32aefe5c-87f4-4a6e-99b9-a166892f90cb" width="850">
+_(Bron: https://www.mongodb.com/resources/basics/databases/nosql-explained)_
+
 Dankzij deze flexibiliteit kan **MongoDB** efficiënt omgaan met verschillende datatypes en vereenvoudigt het zowel het opslaan als de toegang tot data in vergelijking met relationele databases.
 
 # Voordelen van een NoSQL Database
