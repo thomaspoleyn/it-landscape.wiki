@@ -35,7 +35,7 @@ Nu we meer weten over **`NoSQL`** databases, rijst de vraag: waar wordt **MongoD
 
 Zoals eerder vermeld, blijft **MongoDB** in 2025 nog steeds razend populair voor het opslaan en beheren van grote hoeveelheden data, vooral wanneer deze ongestructureerd of semi-gestructureerd is.
 
-Hieronder vind je enkele veelvoorkomende toepassingen van MongoDB:
+Hieronder vind je enkele veelvoorkomende toepassingen van **MongoDB**:
 
 * **Content Management Systems Platforms:** Vanwege de ondersteuning van verschillende dataformaten en multimediaopslag.
 _Voorbeeld: The New York Times gebruikt MongoDB om artikelen en multimedia-inhoud te beheren._
