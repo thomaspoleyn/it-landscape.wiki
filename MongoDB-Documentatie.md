@@ -23,12 +23,12 @@ Deze afbeelding is afkomstig van [MongoDB: NoSQL Explained](https://www.mongodb.
 Dankzij deze flexibiliteit kan **MongoDB** efficiënt omgaan met verschillende datatypes en vereenvoudigt het zowel het opslaan als de toegang tot data in vergelijking met relationele databases.
 
 # Voordelen van een NoSQL Database
-Een van de grootste voordelen van een **`NoSQL`** database is de flexibiliteit. In tegenstelling tot relationele databases, waarbij de structuur vooraf nauwkeurig moet worden gedefinieerd, kun je bij NoSQL-databases de datastructuur achteraf eenvoudig aanpassen zonder ingrijpende wijzigingen.
+Een van de grootste voordelen van een **`NoSQL`** database is de flexibiliteit. In tegenstelling tot relationele databases, waarbij de structuur vooraf nauwkeurig moet worden gedefinieerd, kun je bij **`NoSQL`** databases de datastructuur achteraf eenvoudig aanpassen zonder ingrijpende wijzigingen.
 
 * **Flexibele datastructuur:** Geen strikt schema nodig, waardoor aanpassingen en uitbreidingen eenvoudiger verloopt.
-* **Schaalbaarheid:** NoSQL-databases schalen eenvoudig horizontaal over meerdere servers.
+* **Schaalbaarheid:** **`NoSQL`** databases schalen eenvoudig horizontaal over meerdere servers.
 * **Snellere prestaties:** Gegevens worden vaak samen opgeslagen, waardoor joins overbodig zijn.
-* **Budget vriendelijker:** NoSQL databases schalen horizontaal uit, waardoor het kosteneffectief is om de capaciteit uit te breiden.
+* **Budget vriendelijker:** **`NoSQL`** databases schalen horizontaal uit, waardoor het kosteneffectief is om de capaciteit uit te breiden.
 
 # Praktische toepassingen van MongoDB
 
