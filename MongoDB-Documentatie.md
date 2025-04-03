@@ -50,6 +50,8 @@ In deze tutorial wordt er uitgelegd hoe je **MongoDB** kan installeren en gebrui
 * [MongoDB in 100 Seconds](https://www.youtube.com/watch?v=-bt_y4Loofg&ab_channel=Fireship)
 * [Learn MongoDB in 1 Hour 🍃](https://www.youtube.com/watch?v=c2M-rlkkT5o&ab_channel=BroCode)
 * [What is NoSQL?](https://www.mongodb.com/resources/basics/databases/nosql-explained)
+* [The Top 10 Real-World MongoDB Use Cases You Should Know in 2024](https://www.cdata.com/blog/mongodb-use-cases)
+* [SQL versus NoSQL: Pros and Cons](https://www.datastax.com/blog/sql-vs-nosql-pros-cons)
 * [Install MongoDB Community with Docker](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-community-with-docker/)
 
 volg voor deze opdracht de volgende stappen:
