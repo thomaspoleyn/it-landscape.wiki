@@ -27,6 +27,7 @@ Het grote voordeel bij een NoSQL database is dat je nog achteraf aanpassen kan m
 * Flexibele datastructuur:
 * Schaalbaarheid:
 * Snellere prestaties:
+* Budget vriendelijker:
 
 # Praktische toepassingen van MongoDB
 
