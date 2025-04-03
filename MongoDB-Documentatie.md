@@ -17,7 +17,7 @@ Dit leidde tot het idee om alle data op te slaan in documenten in JSON formaat. 
 
 <img src="https://github.com/user-attachments/assets/32aefe5c-87f4-4a6e-99b9-a166892f90cb" width="750">
 
-_**(Bron: https://www.mongodb.com/resources/basics/databases/nosql-explained)**_
+Deze afbeelding is afkomstig van [MongoDB: NoSQL Explained](https://www.mongodb.com/resources/basics/databases/nosql-explained)
 
 Dankzij deze flexibiliteit kan **MongoDB** efficiënt omgaan met verschillende datatypes en vereenvoudigt het zowel het opslaan als de toegang tot data in vergelijking met relationele databases.
 
