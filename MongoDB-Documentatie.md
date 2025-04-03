@@ -13,7 +13,7 @@ Het werd in 2007 ontwikkeld door een team dat werkte bij bedrijf DoubleClick, da
 
 Dit leidde tot het idee om alle data op te slaan in documenten in JSON formaat. In plaats van tabellen met schema's gebruikt **MongoDB** flexibele documenten die worden georganiseerd in collections. Elk document kan een eigen structuur hebben zonder migratie conflicten met andere documenten. Dit maakt **MongoDB** flexibel en schaalbaar voor moderne toepassingen.
 
-**MongoDB** behoort tot de NoSQL-databases. **NoSQL** staat voor `Not Only SQL`, een benadering waarbij gegevens worden beheerd in verschillende modellen, zoals documenten, kolomgebaseerde structuren, graphs en key-value stores. 
+**MongoDB** behoort tot de NoSQL-databases. **NoSQL** staat voor **`Not Only SQL`**, een benadering waarbij gegevens worden beheerd in verschillende modellen, zoals documenten, kolomgebaseerde structuren, graphs en key-value stores. 
 
 <img src="https://github.com/user-attachments/assets/32aefe5c-87f4-4a6e-99b9-a166892f90cb" width="750">
 
