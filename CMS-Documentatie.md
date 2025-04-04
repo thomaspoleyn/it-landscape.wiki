@@ -169,7 +169,7 @@ _(**Zie onderstaande screenshots**)_
 <img src="https://github.com/user-attachments/assets/c892a5db-eac0-4480-992d-86dc6b99f4f8" width="650">
 
 ## Stap 6: WordPress installatie afgeronden
-Als alles goed is verlopen zie je normaal een succesbericht dat WordPress succesvol geïnstalleerd is!
+Als alles goed is verlopen zie je normaal een succesbericht dat **WordPress** succesvol geïnstalleerd is!
 
 _(**Zie onderstaande screenshot**)_
 
@@ -181,36 +181,36 @@ _(**Zie onderstaande screenshot**)_
 
 <img src="https://github.com/user-attachments/assets/303ea2d4-ac21-4dea-8b7d-74093b9c486c" width="650">
 
-Wanneer je op de knop "aanmelden" klikt kom je terecht in het WordPress dashboard. 
+Wanneer je op de knop "aanmelden" klikt kom je terecht in het **WordPress** dashboard. 
 Dit is de centrale hub waar de website beheert wordt waar je pagina's, rollen, berichten, thema's en plugins instelt.
 
 _(**Zie onderstaande screenshot**)_
 
 <img src="https://github.com/user-attachments/assets/8418c794-41a0-4989-9c86-bb8d238133c0" width="650">
 
-**Conclusie:** We hebben nu stapsgwijs WordPress geïnstalleerd binnen een **Docker** container.
+**Conclusie:** We hebben nu stapsgwijs **WordPress** geïnstalleerd binnen een **Docker** container.
 
 # Tutorial: hoe maak je CV pagina in WordPress 
 In deze tutorial ga ik je uitleggen hoe je een CV/Curriculum Vitae website kan bouwen.
-De website wordt ontwikkeld in WordPress.
+De website wordt ontwikkeld in **WordPress**.
 
 > [!IMPORTANT]
-> Vergeet zeker niet dat de Docker container opgestart is voordat je begint!
-> Meer informatie over Docker kan je terug vinden op mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
+> Vergeet zeker niet dat de **Docker** container opgestart is voordat je begint!
+> Meer informatie over **Docker** kan je terug vinden op mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
 
 ## Stap 1: Een thema kiezen
-Om je CV-website een unieke styling te geven, begin je met het kiezen van een thema.
-1. **Log in** op je WordPress website.
+Om je CV website een unieke styling te geven, begin je met het kiezen van een thema.
+1. **Log in** op je **WordPress** website.
 2. Ga naar het **WordPress Dashboard**.
-3. Klik op de menu op `Weergave`/`Appearance` en kies dan de optie `Thema's`/`Themes`
-4. Scroll naar onder waar je  onderdaan de optie op `Nieuw thema toevoegen`/`Add new` vindt en klik op de knop.
-5. Vul in zoekmachine het thema `Darken` maar voel zeker vrij om een ander thema te kiezen.
+3. Klik op de menu op **`Weergave`**/**`Appearance`** en kies dan de optie **`Thema's`**/**`Themes`**
+4. Scroll naar onder waar je  onderdaan de optie op **`Nieuw thema toevoegen`**/**`Add new`** vindt en klik op de knop.
+5. Vul in zoekmachine het thema **`Darken`** maar voel zeker vrij om een ander thema te kiezen.
 6. Klik op knop installeren/install en dan activeren/activate.
 6. Nu zie dat het thema/theme is toevoegd aan de website.
 
 > [!NOTE]
-> Wil je weer opnieuw inloggen op de WordPress Dashboard, voeg dan `wp-admin` toe aan je URL. 
-> Bijvoorbeeld: `localhost:8080/wp-admin/`
+> Wil je weer opnieuw inloggen op de **WordPress** Dashboard, voeg dan **`wp-admin`** toe aan je **URL**. 
+> Bijvoorbeeld: **`localhost:8080/wp-admin/`**
 
 _(**Zie onderstaande screenshots**)_
 
@@ -223,14 +223,14 @@ _(**Zie onderstaande screenshots**)_
 <img src="https://github.com/user-attachments/assets/952a2908-0927-4f35-b0d8-d8186f2c528a" width="650">
 
 ## Stap 2: Thema Customizen
-Nu het thema gekozen is, volgt de volgende stap om het aan te passen zodat aansluit om jouw CV-website.
-Klik op de knop `Customizer` om de instellingen te openen.
+Nu het thema gekozen is, volgt de volgende stap om het aan te passen zodat aansluit om jouw CV website.
+Klik op de knop **`Customizer`** om de instellingen te openen.
 
 _(**Zie onderstaande screenshot**)_
 
 <img src="https://github.com/user-attachments/assets/c2a9ad1d-dc6e-4b2b-b479-67ae67d93c17" width="650">
 
-Je ziet nu de WordPress Customizer, waarmee je verschillende onderdelen van je website kunt wijzigen, zoals:
+Je ziet nu de **WordPress** Customizer, waarmee je verschillende onderdelen van je website kunt wijzigen, zoals:
 * Navigatie
 * Stijlen
 * Pagina's
@@ -244,14 +244,14 @@ _(**Zie onderstaande screenshot**)_
 ## Stap 3: Content toevoegen/aanpassen
 Nu je in code-editor bent, kun je beginnen met het toevoegen van content aan je CV-website.
 Onder de rubiek pagina's kun je nieuwe pagina toevoegen en bewerken. 
-Voor het toevoegen van content wordt standaard de Gutenberg-editor gebruikt, maar er zijn ook andere editors beschikbaar, zoals Elementor.
+Voor het toevoegen van content wordt standaard de **Gutenberg** editor gebruikt, maar er zijn ook andere editors beschikbaar, zoals **Elementor**.
 
 > [!IMPORTANT]
 > Wanneer je tevreden bent met de aanpassingen vergeet dan zeker niet om,
->  rechtsbovenaan op `publiceren` / `publish` te klikken om de wijzingen op te slaan.
+>  rechtsbovenaan op **`publiceren`** / **`publish`** te klikken om de wijzingen op te slaan.
 
 ## Eindresultaat
-Na het doorlopen van alle stappen heb je een professionele CV-website in WordPress. 
+Na het doorlopen van alle stappen heb je een professionele CV website in **WordPress**. 
 Dit is een voorbeeld van hoe het eruit kan zien:
 
 _(**Zie onderstaande screenshots**)_
