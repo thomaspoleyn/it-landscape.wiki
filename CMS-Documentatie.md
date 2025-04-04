@@ -246,7 +246,9 @@ Nu je in code-editor bent, kun je beginnen met het toevoegen van content aan je 
 Onder de rubiek pagina's kun je nieuwe pagina toevoegen en bewerken. 
 Voor het toevoegen van content wordt standaard de Gutenberg-editor gebruikt, maar er zijn ook andere editors beschikbaar, zoals Elementor.
 
-Wanneer je tevreden bent met de aanpassingen vergeet dan zeker niet om rechtsbovenaan op `publiceren` / `publish` te klikken om de wijzingen op te slaan.
+> [!IMPORTANT]
+> Wanneer je tevreden bent met de aanpassingen vergeet dan zeker niet om,
+>  rechtsbovenaan op `publiceren` / `publish` te klikken om de wijzingen op te slaan.
 
 ## Eindresultaat
 Na het doorlopen van alle stappen heb je een professionele CV-website in WordPress. 
