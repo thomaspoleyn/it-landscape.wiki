@@ -139,7 +139,7 @@ De **Compose** file bestaat uit twee services `wordpress` en `db`.
 * In `enviroment` worden de databasse inloggegevens ingesteld, zoals de naam van de database en gebruikersgegevens.
 * De optie `MYSQL_RANDOM_ROOT_PASSWORD: '1` zorgt ervoor dat een willekeurig wachtwoord in de root wordt gegenereerd.
 
-Zowel `wordpress `als `db` worden opgeslagen in **`volumes`** zodat de gegevens persistent blijven.
+Zowel **`wordpress`** als **`db`** worden opgeslagen in **`volumes`** zodat de gegevens persistent blijven.
 
 ## Stap 4: Docker Container builden
 Open de **terminal** en voer het `docker-compose up -d` commando uit om de **containers** te starten en de **images** te builden.
