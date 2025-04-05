@@ -126,6 +126,20 @@ _(**Zie onderstaande screenshot**)_
 
 <img src="https://github.com/user-attachments/assets/f091f08a-cea2-4750-8784-90b8a6f87789" width="650">
 
+### Uitleg wat deze Compose File precies doet?
+De **Compose** file bestaat uit twee services `wordpress` en `db`.
+
+**Service: `wordpress`**
+* Gebruikt de laatste versie van het **WordPress **`image`.
+* Bij `ports` wordt de container op poort `8080:80` ingesteld, zodat we WordPress lokaal kunnen openen in de webbrowser.
+* In `environment` worden de database inloggegevens ingesteld, zodat WordPress verbinden kan maken met de MySQL database.
+
+**Service: `db`**
+* Gebruikt `mysql:8.0` als `image`.
+* In `enviroment` worden de databasse inloggegevens ingesteld, zoals de naam van de database en gebruikersgegevens.
+* De optie `MYSQL_RANDOM_ROOT_PASSWORD: '1` zorgt ervoor dat een willekeurig wachtwoord in de root wordt gegenereerd.
+
+Zowel `wordpress `als `db` worden opgeslagen in **`volumes`** zodat de gegevens persistent blijven.
 
 ## Stap 4: Docker Container builden
 Open de **terminal** en voer het `docker-compose up -d` commando uit om de **containers** te starten en de **images** te builden.
