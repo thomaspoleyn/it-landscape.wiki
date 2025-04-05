@@ -292,14 +292,14 @@ _**(Bekijk onderstaande screenshot)**_
 ### Wat gebeurt er in deze compose file?
 In dit voorbeeld definieert het `docker-compose.yaml` bestand twee services:
 
-1. `app` gebaseerd op de image `node:18-alpine`
-2. `mysql` gebaseerd op de image `mysql:8.0`
+1. **`app`** gebaseerd op de image `node:18-alpine`
+2. **`mysql`** gebaseerd op de image `mysql:8.0`
 
 De eerste **`app`** service, voert een commando uit `yarn install && yarn run dev`. 
 Dit installeert de dependencies. De poort van de container wordt ingesteld op `3000`, zodat je dit lokaal in browser kunt openen.
 De map van het project wordt gemount op `/app` in de container.
 
-De tweede service `mysql`, zorgt ervoor dat er een volume wordt aangemaakt zodat de data bewaard blijft.
+De tweede service **`mysql**`, zorgt ervoor dat er een volume wordt aangemaakt zodat de data bewaard blijft.
 Daarnaast worden er in de `environment` een root-wachtwoord en database naam ingesteld.
 
 Helemaal onderaan in het voorbeeld zie je ook **`volumes`** staan.
