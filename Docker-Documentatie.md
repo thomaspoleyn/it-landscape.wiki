@@ -309,7 +309,7 @@ Helemaal onderaan in het voorbeeld zie je ook **`volumes`** staan.
 Dit zorgt ervoor dat de **MySQL** data persistent opgeslagen blijft, zelfs wanneer je de container heropstart of stopt.
 
 
-### De Fompose File opstarten
+## De Compose File opstarten
 Nu dat onze docker-compose.yaml file hebben aangemaakt, kan de applicatie opgestart worden!
 Om de applicatie op te starten gebruiken we het `docker compose up` commando.
 De flag `-d` zorgt ervoor dat Docker in **detached mode** draait, dus op de background.
@@ -318,7 +318,21 @@ De flag `-d` zorgt ervoor dat Docker in **detached mode** draait, dus op de back
 docker compose up -d
 ```
 
-Wanneer je de app wilt bekijken in de Docker Desktop Dashboard
+**Als we dit uitvoeren, zouden we uitvoer als deze moeten zien:**
+
+_**(Bekijk onderstaande screenshot)**_
+
+<img src="https://github.com/user-attachments/assets/a09a6a11-1a69-4194-a93e-96a9fd8a9d34" width="850">
+
+
+### Resultaat in Docker Desktop
+Als het succesvol aangemaakt is kan je in Docker Desktop Dashboard zien dat er een nieuwe container aangemaakt is met een dropdown.
+Wanneer je deze openklapt, zie je dat beide services `app` en `mysql` erin zitten.
+
+_**(Bekijk onderstaande screenshot)**_
+
+<img src="https://github.com/user-attachments/assets/cddc761e-8281-4f45-a6f6-a99a5d98906c" width="850">
+
 
 # Bronnen:
 
