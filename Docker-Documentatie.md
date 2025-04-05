@@ -302,8 +302,8 @@ De map van het project wordt gemount op `/app` in de container.
 De tweede service **`mysql`**, zorgt ervoor dat er een volume wordt aangemaakt zodat de data bewaard blijft.
 Daarnaast worden er in de `environment` een root-wachtwoord en database naam ingesteld.
 
-Helemaal onderaan in het voorbeeld zie je ook **`volumes`** staan.
-Dit zorgt ervoor dat de MySQL-data persistent opgeslagen blijft, zelfs wanneer je de container heropstart of stopt.
+Helemaal onderaan in het voorbeeld zie je ook **`volumes`** staan. </br>
+Dit zorgt ervoor dat de **MySQL** data persistent opgeslagen blijft, zelfs wanneer je de container heropstart of stopt.
 
 # Bronnen:
 
