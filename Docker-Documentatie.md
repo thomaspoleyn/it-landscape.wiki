@@ -308,9 +308,8 @@ In dit voorbeeld definieert het `docker-compose.yaml` bestand twee services:
 Helemaal onderaan in het voorbeeld zie je ook **`volumes`** staan.
 Dit zorgt ervoor dat de **MySQL** data persistent opgeslagen blijft, zelfs wanneer je de container heropstart of stopt.
 
-
 ## De Compose File opstarten
-Nu dat onze docker-compose.yaml file hebben aangemaakt, kan de applicatie opgestart worden!
+Nu dat onze **`docker-compose.yaml`** file hebben aangemaakt, kan de applicatie opgestart worden!
 Om de applicatie op te starten gebruiken we het `docker compose up` commando.
 De flag `-d` zorgt ervoor dat Docker in **detached mode** draait, dus op de background.
 
@@ -326,7 +325,7 @@ _**(Bekijk onderstaande screenshot)**_
 
 
 ### Resultaat in Docker Desktop
-Als het succesvol aangemaakt is kan je in Docker Desktop Dashboard zien dat er een nieuwe container aangemaakt is met een dropdown.
+Als het succesvol aangemaakt is kan je in** Docker Desktop Dashboard** zien dat er een nieuwe container aangemaakt is met een dropdown.
 Wanneer je deze openklapt, zie je dat beide services `app` en `mysql` erin zitten.
 
 _**(Bekijk onderstaande screenshot)**_
