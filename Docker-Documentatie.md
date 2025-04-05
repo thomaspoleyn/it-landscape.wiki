@@ -279,13 +279,21 @@ Deze tool maakt het mogelijk om meerdere containers tegelijk te starten en te st
 Zodat je je applicatie als een samenhanged geheel kan functioneren ideaal voor onze front-end en back-end applicatie doen laten samenwerken.
 
 ## Hoe maak je een Docker Compose file aan?
-Een **Docker** Compose-bestand stelt je in staat om de configuratie van je applicatie in één **yaml** bestand te beschrijven. 
-Hiermee kun je meerdere containers eenvoudig opstarten, configureren en beheren met één enkele opdracht.
+Je maakt een Docker Compose bestand aan door een nieuw bestand te creëren met de naam `docker-compose.yaml`.
+
+>[!IMPORTANT]
+> **Let op!** Het **`docker-compose.yaml`** bestand moet zich op hetzelfde niveau bevinden als de **Dockerfile**.
 
 ### Voorbeeld van een Docker Compose bestand
 _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/e943a9f5-7f73-4655-9363-e7061a7f8874" width="450">
+
+### Wat gebeurt er in deze compose file?
+In dit voorbeeld definieert het `docker-compose.yaml` bestand twee services:
+
+Een **Docker** Compose-bestand stelt je in staat om de configuratie van je applicatie in één **yaml** bestand te beschrijven. 
+Hiermee kun je meerdere containers eenvoudig opstarten, configureren en beheren met één enkele opdracht.
 
 # Bronnen:
 
