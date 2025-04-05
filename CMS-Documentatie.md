@@ -137,7 +137,7 @@ De **Compose** file bestaat uit twee services `wordpress` en `db`.
 **Service: `db`**
 * Gebruikt `mysql:8.0` als `image`.
 * In `enviroment` worden de databasse inloggegevens ingesteld, zoals de naam van de database en gebruikersgegevens.
-* De optie `MYSQL_RANDOM_ROOT_PASSWORD: '1` zorgt ervoor dat een willekeurig wachtwoord in de root wordt gegenereerd.
+* De optie `MYSQL_RANDOM_ROOT_PASSWORD: '1'` zorgt ervoor dat een willekeurig wachtwoord in de root wordt gegenereerd.
 
 Zowel **`wordpress`** als **`db`** worden opgeslagen in **`volumes`** zodat de gegevens persistent blijven.
 
