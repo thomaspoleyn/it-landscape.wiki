@@ -295,15 +295,30 @@ In dit voorbeeld definieert het `docker-compose.yaml` bestand twee services:
 1. **`app`** gebaseerd op de image `node:18-alpine`
 2. **`mysql`** gebaseerd op de image `mysql:8.0`
 
-De eerste **`app`** service, voert een commando uit `yarn install && yarn run dev`. 
-Dit installeert de dependencies. De poort van de container wordt ingesteld op `3000`, zodat je dit lokaal in browser kunt openen.
-De map van het project wordt gemount op `/app` in de container.
+**Service: `app`**
+* Onder `command` voert deze container het commando yarn install && yarn run dev uit om de dependencies te installeren en de development server te starten.
+* In `ports` van de container wordt ingesteld op `3000`, zodat je dit lokaal in browser kunt openen.
+* De `working_dir` De map van het project wordt gemount op `/app` in de container.
 
-De tweede service **`mysql`**, zorgt ervoor dat er een volume wordt aangemaakt zodat de data bewaard blijft.
-Daarnaast worden er in de `environment` een root-wachtwoord en database naam ingesteld.
+**Service: `mysql`**
+* Deze service zorgt voor een **MySQL** database.
+* Bij `volumes`wordt de data opgeslagen en zorgt ervoor dat de data bewaard blijft in de container.
+* In de `environment` worden een root-wachtwoord en de naam van de database ingesteld.
 
 Helemaal onderaan in het voorbeeld zie je ook **`volumes`** staan.
 Dit zorgt ervoor dat de **MySQL** data persistent opgeslagen blijft, zelfs wanneer je de container heropstart of stopt.
+
+
+### De Fompose File opstarten
+Nu dat onze docker-compose.yaml file hebben aangemaakt, kan de applicatie opgestart worden!
+Om de applicatie op te starten gebruiken we het `docker compose up` commando.
+De flag `-d` zorgt ervoor dat Docker in **detached mode** draait, dus op de background.
+
+```
+docker compose up -d
+```
+
+Wanneer je de app wilt bekijken in de Docker Desktop Dashboard
 
 # Bronnen:
 
