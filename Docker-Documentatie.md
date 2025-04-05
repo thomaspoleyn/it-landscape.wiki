@@ -299,7 +299,7 @@ De eerste **`app`** service, voert een commando uit `yarn install && yarn run de
 Dit installeert de dependencies. De poort van de container wordt ingesteld op `3000`, zodat je dit lokaal in browser kunt openen.
 De map van het project wordt gemount op `/app` in de container.
 
-De tweede service **`mysql**`, zorgt ervoor dat er een volume wordt aangemaakt zodat de data bewaard blijft.
+De tweede service **`mysql`**, zorgt ervoor dat er een volume wordt aangemaakt zodat de data bewaard blijft.
 Daarnaast worden er in de `environment` een root-wachtwoord en database naam ingesteld.
 
 Helemaal onderaan in het voorbeeld zie je ook **`volumes`** staan.
