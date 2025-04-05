@@ -292,8 +292,8 @@ _**(Bekijk onderstaande screenshot)**_
 ### Wat gebeurt er in deze compose file?
 In dit voorbeeld definieert het `docker-compose.yaml` bestand twee services:
 
-Een **Docker** Compose-bestand stelt je in staat om de configuratie van je applicatie in één **yaml** bestand te beschrijven. 
-Hiermee kun je meerdere containers eenvoudig opstarten, configureren en beheren met één enkele opdracht.
+1. `app` gebaseerd op de image `node:18-alpine`
+2. `mysql` gebaseerd op de image `mysql:8.0`
 
 # Bronnen:
 
