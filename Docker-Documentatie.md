@@ -325,8 +325,9 @@ _**(Bekijk onderstaande screenshot)**_
 
 
 ### Resultaat in Docker Desktop
-Als het succesvol aangemaakt is kan je in** Docker Desktop Dashboard** zien dat er een nieuwe container aangemaakt is met een dropdown.
-Wanneer je deze openklapt, zie je dat beide services `app` en `mysql` erin zitten.
+Als alles succesvol is opgestart, kun je dit ook terugzien in de ** Docker Desktop Dashboard**.
+Daar zul je zien dat er een nieuwe container aangemaakt is met een dropdown.
+Wanneer je deze openklapt, zie je dat beide services `app` en `mysql` nu onder dezelfde groep valt.
 
 _**(Bekijk onderstaande screenshot)**_
 
