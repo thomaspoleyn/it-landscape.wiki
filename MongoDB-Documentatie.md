@@ -145,12 +145,17 @@ services:
     ports:
       - "8081:8081"
     environment:
-      - ME_CONFIG_MONGODB_SERVER=mongodb
+       - ME_CONFIG_MONGODB_SERVER=mongodb
+       - ME_CONFIG_MONGODB_PORT=27017
+       - ME_CONFIG_MONGODB_ADMINUSERNAME=admin
+       - ME_CONFIG_MONGODB_ADMINPASSWORD=pass
     depends_on:
       - mongodb
     restart: always
+
 volumes:
   mongodbdata:
+    driver: local
 ```
 
 In kort deze Docker Compose file bestaat uit twee services `mongodb` en `mongoexpress`.
@@ -162,7 +167,6 @@ Ook is er een `Volumes` aangemaakt waar met `mongodb-data` de database inhoud be
 _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/dfe5cf52-58a3-4fdf-b638-cf4dc5edf028" width="850">
-
 
 ***
 
@@ -178,12 +182,20 @@ docker compose up -d
 
 _**(Bekijk onderstaande screenshot)**_
 
+<img src="https://github.com/user-attachments/assets/6d534ca6-f392-4596-adf3-276a5fe96811" width="850">
+
 ***
 
 ### Beheer MongoDB via Mongo Express
 Open je browser en ga naar http://localhost:8081 – je krijgt nu toegang tot de Mongo Express GUI. 
 
 _**(Bekijk onderstaande screenshot)**_
+
+<img src="https://github.com/user-attachments/assets/9a901af4-422f-41af-9c42-cbcd1a8095fb" width="650">
+
+Je ziet een pop-up venster waar je inlog gegevens moet invullen.
+
+
 
 ## Stap 3:
 
