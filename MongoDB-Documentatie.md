@@ -99,12 +99,23 @@ _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/b0ed139b-3ca3-40bf-9588-7759c754f46f" width="850">
 
-## Stap 2: Database koppelen
+### Verbind met de database via Mongosh
+
 Nu dat MongoDB is geïnstalleerd in een Docker container is nu de volgende stap om dit met mongosh te connecteren.
 
 _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/33f8f225-fe97-4f61-bbac-b73fd2c49835" width="850">
+
+<img src="https://github.com/user-attachments/assets/974c1ee3-0d8a-480d-80e9-40f092cd0d94" width="850">
+
+## Stap 2: 
+Nu dat in staat bent om de MongoDB database op te starten en het beheren ervan.
+Zullen we nu laten zien hoe je het met Docker Compose het kan instellen in de plaats van een docker run commando.
+
+### Docker Compose instellen
+Maak een nieuwe folder aan waarin we een **`docker-compose.yml`** file gaan aanmaken.
+
 
 
 ## Stap 3:
@@ -118,6 +129,7 @@ _**(Bekijk onderstaande screenshot)**_
 * [The Top 10 Real-World MongoDB Use Cases You Should Know in 2024](https://www.cdata.com/blog/mongodb-use-cases)
 * [SQL versus NoSQL: Pros and Cons](https://www.datastax.com/blog/sql-vs-nosql-pros-cons)
 * [Install MongoDB Community with Docker](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-community-with-docker/)
+* [How to Run MongoDB in Docker](https://www.youtube.com/watch?v=gFjpv-nZO0U&ab_channel=ScriptBytes)
 
 volg voor deze opdracht de volgende stappen:
 
