@@ -117,7 +117,7 @@ Want we willen gebruik maken van MongoDB Express waar we met een GUI kunnen werk
 Wanneer we naar `http://localhost:27017/` zien we dat niks te zien krijgen en willen wel graag een dashboard hiervan zien.
 Daarom dat we gebruiken van MongoDB Express.
 
-<img src="https://github.com/user-attachments/assets/435504c0-c6bd-4c4c-b7ff-2d288c840da7" width="650">
+<img src="https://github.com/user-attachments/assets/435504c0-c6bd-4c4c-b7ff-2d288c840da7" width="850">
 
 Zullen we nu laten zien hoe je het met Docker Compose het kan instellen in de plaats van een docker run commando.
 
@@ -160,6 +160,8 @@ Ook is er een `Volumes` aangemaakt waar met `mongodb-data` de database inhoud be
 
 _**(Bekijk onderstaande screenshot)**_
 
+***
+
 ### Docker Compose file opstarten
 Voer het volgende commando uit om de container te builden.
 
@@ -168,6 +170,8 @@ docker compose up -d
 ```
 
 _**(Bekijk onderstaande screenshot)**_
+
+***
 
 ### Beheer MongoDB via Mongo Express
 Open je browser en ga naar http://localhost:8081 – je krijgt nu toegang tot de Mongo Express GUI. 
