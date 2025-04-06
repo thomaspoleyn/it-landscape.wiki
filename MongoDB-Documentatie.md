@@ -54,7 +54,37 @@ In deze tutorial wordt er uitgelegd hoe je **MongoDB** kan installeren en gebrui
 > Geen voorkennis in **Docker** of heb je het nog niet geïnstalleerd?<br /> 
 > Aarzel dan niet om eerst mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie) door te nemen!
 
-## Stap 1: 
+## Stap 1: Installatie
+Voordat we beginnen moet Docker en Mongosh geïnstalleerd.
+
+* Installeer: [Docker](https://docs.docker.com/get-started/get-docker/)
+* Installeer: [Mongosh](https://www.mongodb.com/docs/mongodb-shell/install/)
+
+### De MongoDB Docker Image ophalen van Docker Hub
+
+```
+docker pull mongodb/mongodb-community-server:latest
+```
+
+_**(Bekijk onderstaande screenshot)**_
+
+### Start de Image op als een Docker Container
+
+```
+docker run --name mongodb -p 27017:27017 -d mongodb/mongodb-community-server:latest
+```
+
+_**(Bekijk onderstaande screenshot)**_
+
+### Controleer of de container is opgestart
+
+```
+docker container ls
+```
+
+_**(Bekijk onderstaande screenshot)**_
+
+
 
 ## Stap 2:
 
