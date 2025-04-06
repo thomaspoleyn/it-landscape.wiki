@@ -99,7 +99,8 @@ _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/b0ed139b-3ca3-40bf-9588-7759c754f46f" width="850">
 
-## Stap 2:
+## Stap 2: Database koppelen
+Nu dat MongoDB is geïnstalleerd in een Docker container is nu de volgende stap om dit met mongosh te connecteren.
 
 ## Stap 3:
 
