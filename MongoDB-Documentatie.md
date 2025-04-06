@@ -117,9 +117,10 @@ Want we willen gebruik maken van MongoDB Express waar we met een GUI kunnen werk
 Wanneer we naar `http://localhost:27017/` zien we dat niks te zien krijgen en willen wel graag een dashboard hiervan zien.
 Daarom dat we gebruiken van MongoDB Express.
 
-<img src="https://github.com/user-attachments/assets/435504c0-c6bd-4c4c-b7ff-2d288c840da7" width="850">
+<img src="https://github.com/user-attachments/assets/435504c0-c6bd-4c4c-b7ff-2d288c840da7" width="650">
 
 Zullen we nu laten zien hoe je het met Docker Compose het kan instellen in de plaats van een docker run commando.
+In deze tutorial maken gebruik van **[VS Code]**(https://code.visualstudio.com/download) om de configuratie op te zetten.
 
 ### Docker Compose instellen
 Maak een nieuwe folder aan waarin we een **`docker-compose.yml`** file gaan aanmaken.
@@ -160,6 +161,9 @@ Ook is er een `Volumes` aangemaakt waar met `mongodb-data` de database inhoud be
 
 _**(Bekijk onderstaande screenshot)**_
 
+<img src="https://github.com/user-attachments/assets/dfe5cf52-58a3-4fdf-b638-cf4dc5edf028" width="650">
+
+
 ***
 
 ### Docker Compose file opstarten
@@ -168,6 +172,9 @@ Voer het volgende commando uit om de container te builden.
 ```
 docker compose up -d
 ```
+
+>[!IMPORTANT]
+> **Let op!** Zorg wel dat je root folder bevindt van je applicatie voordat je het commando uitvoert.
 
 _**(Bekijk onderstaande screenshot)**_
 
