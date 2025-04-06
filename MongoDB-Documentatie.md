@@ -128,6 +128,8 @@ _**(Bekijk onderstaande screenshot)**_
 In het volgende deel tonen we hoe je alles eenvoudig instelt met **Docker Compose**, in plaats van losse **Docker** commando’s te gebruiken.
 Voor het schrijven van de configuratie gebruiken we [**Visual Studio Code**](https://code.visualstudio.com/download).
 
+***
+
 ### Docker Compose configuratie instellen
 Maak een nieuwe folder aan waarin we een **`docker-compose.yml`** file gaan aanmaken.
 In het **`docker-compose.yml`** zetten we volgende instellingen:
