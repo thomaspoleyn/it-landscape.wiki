@@ -182,7 +182,7 @@ _**(Bekijk onderstaande screenshot)**_
 ***
 
 ### Docker Compose file opstarten
-Voer het volgende commando uit om de container te builden.
+Voer het volgende commando uit om de container te builden. </br>
 Het `-d` flag optie betekent dat het op achtergrond zal uitgevoerd worden in detached mode.
 
 ```
@@ -213,7 +213,7 @@ _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/1153047e-bb12-4f90-95c7-6826ba607276" width="850">
 
-## Stap 3:
+## Stap 3: Basisbeheersacties
 
 # Bronnen:
 * [What is MongoDB](https://www.mongodb.com/company/what-is-mongodb)
