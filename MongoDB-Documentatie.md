@@ -191,11 +191,14 @@ Open je browser en ga naar http://localhost:8081 – je krijgt nu toegang tot de
 
 _**(Bekijk onderstaande screenshot)**_
 
-<img src="https://github.com/user-attachments/assets/9a901af4-422f-41af-9c42-cbcd1a8095fb" width="650">
+<img src="https://github.com/user-attachments/assets/9a901af4-422f-41af-9c42-cbcd1a8095fb" width="850">
 
 Je ziet een pop-up venster waar je inlog gegevens moet invullen.
+Zodra je inlogd bent zou je dit scherm moeten zien
 
+_**(Bekijk onderstaande screenshot)**_
 
+<img src="https://github.com/user-attachments/assets/1153047e-bb12-4f90-95c7-6826ba607276" width="850">
 
 ## Stap 3:
 
