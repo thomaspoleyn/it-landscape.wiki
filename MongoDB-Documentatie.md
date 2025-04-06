@@ -111,7 +111,7 @@ _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/33f8f225-fe97-4f61-bbac-b73fd2c49835" width="850">
 
-###
+### Controlleren of MongoDB geconnecteerd is via Mongosh
 Voer het volgende commando uit in de Mongosh om te bevestigen dat je MongoDB goed is gestart.
 
 ```
