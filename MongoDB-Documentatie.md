@@ -16,7 +16,7 @@ Dit leidde tot het idee om alle data op te slaan in documenten in JSON formaat. 
 **MongoDB** behoort tot de NoSQL-databases. **NoSQL** staat voor **`Not Only SQL`**, een benadering waarbij gegevens worden beheerd in verschillende modellen, zoals documenten, kolomgebaseerde structuren, graphs en key-value stores. 
 
 ### Relationele database vs NoSQL-database voorbeeld
-<img src="https://github.com/user-attachments/assets/32aefe5c-87f4-4a6e-99b9-a166892f90cb" width="750">
+<img src="https://github.com/user-attachments/assets/32aefe5c-87f4-4a6e-99b9-a166892f90cb" width="850">
 
 Deze afbeelding is afkomstig van [MongoDB: NoSQL Explained](https://www.mongodb.com/resources/basics/databases/nosql-explained)
 
@@ -128,7 +128,7 @@ _**(Bekijk onderstaande screenshot)**_
 In het volgende deel tonen we hoe je alles eenvoudig instelt met Docker Compose, in plaats van losse Docker commando’s te gebruiken.
 Voor het schrijven van de configuratie gebruiken we [**Visual Studio Code**](https://code.visualstudio.com/download).
 
-### Docker Compose instellen
+### Docker Compose configuratie instellen
 Maak een nieuwe folder aan waarin we een **`docker-compose.yml`** file gaan aanmaken.
 In het **`docker-compose.yml`** zetten we volgende instellingen:
 
@@ -164,8 +164,11 @@ volumes:
     driver: local
 ```
 
-In kort deze Docker Compose file bestaat uit twee services `mongodb` en `mongoexpress`.
-Ook is er een `Volumes` aangemaakt waar met `mongodb-data` de database inhoud bewaard kan blijven.
+In kort deze **Docker Compose** file bestaat uit twee services `mongodb` en `mongoexpress`.
+* **`mongodb`:** de **MongoDB** Database
+* **`mongo-express`:** de **GUI** via de browser
+
+Daarnaast wordt er in **`volumes`** een **volume** aangemaakt `mongodbdata` om ervoor te zorgen dat database inhoud bewaard blijft.
 
 >[!NOTE]
 > Meer informatie over **Docker Compose** kan je terug vinden op mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
@@ -178,13 +181,15 @@ _**(Bekijk onderstaande screenshot)**_
 
 ### Docker Compose file opstarten
 Voer het volgende commando uit om de container te builden.
+Het `-d` flag optie betekent dat het op achtergrond zal uitgevoerd worden in detached mode.
 
 ```
 docker compose up -d
 ```
 
 >[!IMPORTANT]
-> **Let op!** Zorg wel dat je root folder bevindt van je applicatie voordat je het commando uitvoert.
+> **Let op!** Zorg ervoor dat je de terminal in de juiste root folder opent waar je `docker-compose.yml` file zich bevindt.
+> Anders zul je error krijgen en zal het commando niet werken.
 
 _**(Bekijk onderstaande screenshot)**_
 
@@ -193,7 +198,7 @@ _**(Bekijk onderstaande screenshot)**_
 ***
 
 ### Beheer MongoDB via Mongo Express
-Open je browser en ga naar http://localhost:8081 – je krijgt nu toegang tot de Mongo Express GUI. 
+Open je browser en ga naar **`http://localhost:8081`** je krijgt nu toegang tot de Mongo Express GUI. 
 
 _**(Bekijk onderstaande screenshot)**_
 
