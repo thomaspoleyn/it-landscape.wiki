@@ -123,16 +123,49 @@ Zullen we nu laten zien hoe je het met Docker Compose het kan instellen in de pl
 
 ### Docker Compose instellen
 Maak een nieuwe folder aan waarin we een **`docker-compose.yml`** file gaan aanmaken.
+In het **`docker-compose.yml`** zetten we volgende instellingen:
+
+```
+version: "3.8"
+
+services:
+  mongodb:
+    image: mongodb/mongodb-community-server:latest
+    container_name: mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodbdata:/data/db
+    restart: always
+
+  mongo-express:
+    image: mongo-express
+    container_name: mongo-express
+    ports:
+      - "8081:8081"
+    environment:
+      - ME_CONFIG_MONGODB_SERVER=mongodb
+    depends_on:
+      - mongodb
+    restart: always
+volumes:
+  mongodbdata:
+```
+
+In kort deze Docker Compose file bestaat uit twee services `mongodb` en `mongoexpress`.
+Ook is er een `Volumes` aangemaakt waar met `mongodb-data` de database inhoud bewaard kan blijven.
+
+>[!NOTE]
+> Meer informatie over **Docker Compose** kan je terug vinden op mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
 
 _**(Bekijk onderstaande screenshot)**_
 
 ### Docker Compose file opstarten
+Voer het volgende commando uit om de container te builden.
 
 ```
 docker compose up -d
 ```
->[!NOTE]
-> Meer informatie over **Docker Compose** kan je terug vinden op mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
 
 _**(Bekijk onderstaande screenshot)**_
 
