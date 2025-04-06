@@ -229,7 +229,24 @@ _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/1153047e-bb12-4f90-95c7-6826ba607276" width="850">
 
-## Stap 3: Basisbeheersacties
+# Basisbeheersacties
+
+## Back-ups maken van MongoDB
+
+## Herstellen van een Back-up
+
+## Docker Volumes voor Persistente Opslag
+Lijst van alle volumes
+
+```
+docker volume ls
+```
+
+Geeft details over het volume
+```
+docker volume inspect mongodbdata
+```
+
 
 # Bronnen:
 * [What is MongoDB](https://www.mongodb.com/company/what-is-mongodb)
