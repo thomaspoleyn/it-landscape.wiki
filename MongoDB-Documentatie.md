@@ -111,11 +111,7 @@ _**(Bekijk onderstaande screenshot)**_
 Voer het volgende commando uit in de Mongosh om te bevestigen dat je MongoDB goed is gestart.
 
 ```
-db.runCommand(
-   {
-      hello: 1
-   }
-)
+db.runCommand({ hello: 1 })
 ```
 De uitvoer van dit commando zou een document moeten teruggeven met informatie over je **mongodb** deployment.
 
