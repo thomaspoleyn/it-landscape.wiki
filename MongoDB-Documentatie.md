@@ -107,7 +107,23 @@ _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/33f8f225-fe97-4f61-bbac-b73fd2c49835" width="850">
 
+###
+Voer het volgende commando uit in de Mongosh om te bevestigen dat je MongoDB goed is gestart.
+
+```
+db.runCommand(
+   {
+      hello: 1
+   }
+)
+```
+De uitvoer van dit commando zou een document moeten teruggeven met informatie over je **mongodb** deployment.
+
+_**(Bekijk onderstaande screenshot)**_
+
 <img src="https://github.com/user-attachments/assets/974c1ee3-0d8a-480d-80e9-40f092cd0d94" width="850">
+
+Dit bevestigt dat de MongoDB instantie succesvol draait en goed is ingesteld.
 
 ## Stap 2: Gebruik Docker Compose + Mongo Express
 Nu je in staat bent om de **MongoDB** database manueel op te starten en te beheren in een **Docker** container.
