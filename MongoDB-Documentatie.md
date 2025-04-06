@@ -48,7 +48,7 @@ _Voorbeeld: Shopify gebruikt MongoDB om zijn grote hoeveelheid data te beheren e
 
 
 # Tutorial: Hoe installeer je MongoDB in Docker :whale:
-In deze tutorial wordt er uitgelegd hoe je **MongoDB** kan installeren en gebruiken in een **Docker** container.
+In deze tutorial leer je hoe je **MongoDB** installeert en beheert in een **Docker** container, zowel via Docker commando’s als met **Docker Compose**. Daarnaast installeren we een grafische beheertool **Mongo Express** om gemakkelijker met de database te werken.
 
 >[!IMPORTANT]
 > Geen voorkennis in **Docker** of heb je het nog niet geïnstalleerd?<br /> 
@@ -109,14 +109,37 @@ _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/974c1ee3-0d8a-480d-80e9-40f092cd0d94" width="850">
 
-## Stap 2: 
+## Stap 2: Gebruik Docker Compose + Mongo Express
 Nu dat in staat bent om de MongoDB database op te starten en het beheren ervan.
+
+Tonen we hoe je dit effciënter kan beheren met Docker Compose. 
+Want we willen gebruik maken van MongoDB Express waar we met een GUI kunnen werken.
+Wanneer we naar `http://localhost:27017/` zien we dat niks te zien krijgen en willen wel graag een dashboard hiervan zien.
+Daarom dat we gebruiken van MongoDB Express.
+
+<img src="https://github.com/user-attachments/assets/435504c0-c6bd-4c4c-b7ff-2d288c840da7" width="650">
+
 Zullen we nu laten zien hoe je het met Docker Compose het kan instellen in de plaats van een docker run commando.
 
 ### Docker Compose instellen
 Maak een nieuwe folder aan waarin we een **`docker-compose.yml`** file gaan aanmaken.
 
+_**(Bekijk onderstaande screenshot)**_
 
+### Docker Compose file opstarten
+
+```
+docker compose up -d
+```
+>[!NOTE]
+> Meer informatie over **Docker Compose** kan je terug vinden op mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
+
+_**(Bekijk onderstaande screenshot)**_
+
+### Beheer MongoDB via Mongo Express
+Open je browser en ga naar http://localhost:8081 – je krijgt nu toegang tot de Mongo Express GUI. 
+
+_**(Bekijk onderstaande screenshot)**_
 
 ## Stap 3:
 
@@ -130,6 +153,7 @@ Maak een nieuwe folder aan waarin we een **`docker-compose.yml`** file gaan aanm
 * [SQL versus NoSQL: Pros and Cons](https://www.datastax.com/blog/sql-vs-nosql-pros-cons)
 * [Install MongoDB Community with Docker](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-community-with-docker/)
 * [How to Run MongoDB in Docker](https://www.youtube.com/watch?v=gFjpv-nZO0U&ab_channel=ScriptBytes)
+* [The MongoDB Database Tools Documentation](https://www.mongodb.com/docs/database-tools/)
 
 volg voor deze opdracht de volgende stappen:
 
