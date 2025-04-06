@@ -110,17 +110,23 @@ _**(Bekijk onderstaande screenshot)**_
 <img src="https://github.com/user-attachments/assets/974c1ee3-0d8a-480d-80e9-40f092cd0d94" width="850">
 
 ## Stap 2: Gebruik Docker Compose + Mongo Express
-Nu dat in staat bent om de MongoDB database op te starten en het beheren ervan.
+Nu je in staat bent om de **MongoDB** database manueel op te starten en te beheren in een **Docker** container.
+Tonen we je een effciënter manier om dit proces eenvoudiger met behulp van Docker Compose.
+ 
+Zo hoef je niet telkens manueel docker run commando’s uit te voeren, en beheer je alles in één overzichtelijke configuratie.
 
-Tonen we hoe je dit effciënter kan beheren met Docker Compose. 
-Want we willen gebruik maken van MongoDB Express waar we met een GUI kunnen werken.
-Wanneer we naar `http://localhost:27017/` zien we dat niks te zien krijgen en willen wel graag een dashboard hiervan zien.
-Daarom dat we gebruiken van MongoDB Express.
+Daarnaast willen we ook gebruik maken van een grafische interface **GUI**, want als je surft naar **`http://localhost:27017/`**, krijg je enkel een lege pagina te zien en jammer genoeg geen visuele interface.
 
-<img src="https://github.com/user-attachments/assets/435504c0-c6bd-4c4c-b7ff-2d288c840da7" width="650">
+We willen ook gebruik maken van een GUI interface want wanneer we naar `http://localhost:27017/` zien we dat niks te zien.
 
-Zullen we nu laten zien hoe je het met Docker Compose het kan instellen in de plaats van een docker run commando.
-In deze tutorial maken gebruik van [**VS Code**](https://code.visualstudio.com/download) om de configuratie op te zetten.
+Om dit probleem op te lossen, maken we gebruik van Mongo Express
+
+_**(Bekijk onderstaande screenshot)**_
+
+<img src="https://github.com/user-attachments/assets/435504c0-c6bd-4c4c-b7ff-2d288c840da7" width="850">
+
+In het volgende deel tonen we hoe je alles eenvoudig instelt met Docker Compose, in plaats van losse Docker commando’s te gebruiken.
+Voor het schrijven van de configuratie gebruiken we [**Visual Studio Code**](https://code.visualstudio.com/download).
 
 ### Docker Compose instellen
 Maak een nieuwe folder aan waarin we een **`docker-compose.yml`** file gaan aanmaken.
@@ -212,6 +218,7 @@ _**(Bekijk onderstaande screenshot)**_
 * [SQL versus NoSQL: Pros and Cons](https://www.datastax.com/blog/sql-vs-nosql-pros-cons)
 * [Install MongoDB Community with Docker](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-community-with-docker/)
 * [How to Run MongoDB in Docker](https://www.youtube.com/watch?v=gFjpv-nZO0U&ab_channel=ScriptBytes)
+* [NoSQL, MongoDB, Mongo Express, and Docker](https://medium.com/javarevisited/nosql-mongodb-mongo-express-and-docker-d6a4355ff395)
 * [The MongoDB Database Tools Documentation](https://www.mongodb.com/docs/database-tools/)
 
 volg voor deze opdracht de volgende stappen:
