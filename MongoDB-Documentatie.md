@@ -55,13 +55,13 @@ In deze tutorial wordt er uitgelegd hoe je **MongoDB** kan installeren en gebrui
 > Aarzel dan niet om eerst mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie) door te nemen!
 
 ## Stap 1: Installatie
-Voordat we beginnen moet Docker en Mongosh geïnstalleerd zijn.
+Voordat we beginnen moet Docker en Mongosh geïnstalleerd zijn op je computer.
 
 * Installeer: [Docker](https://docs.docker.com/get-started/get-docker/)
 * Installeer: [Mongosh](https://www.mongodb.com/docs/mongodb-shell/install/)
 
-### De MongoDB Docker Image ophalen van Docker Hub
-Via `docker pull` kunnen de **MongoDB** Image ophalen vanuit Docker Hub.
+### De MongoDB Image ophalen via Docker Hub
+Via `docker pull` halen we de officiële **MongoDB Community Edition** Image op vanuit Docker Hub.
 
 ```
 docker pull mongodb/mongodb-community-server:latest
@@ -72,12 +72,22 @@ _**(Bekijk onderstaande screenshot)**_
 <img src="https://github.com/user-attachments/assets/76f4781c-95b1-427b-abf6-ac1e00dbd81a" width="850">
 
 ### Start de Image op als een Docker Container
-De volgende stap is om de MongoDB image te bouwen en op te starten in een Docker container.
+De volgende stap is het starten van de **MongoDB** container. 
+Het onderstaande commando maakt een nieuwe **Docker** container aan en stelt de poorten correct in:
+De `-p 27017:27017` optie stelt de container port op **27017**.
 ```
 docker run --name mongodb -p 27017:27017 -d mongodb/mongodb-community-server:latest
 ```
 
 _**(Bekijk onderstaande screenshot)**_
+
+<img src="https://github.com/user-attachments/assets/1d63bc23-db70-4612-8630-54463ea840fd" width="850">
+
+Als je nu **Docker Desktop Dashboard** opent, zie je dat er een nieuwe **Docker** container is aangemaakt.
+
+_**(Bekijk onderstaande screenshot)**_
+
+<img src="https://github.com/user-attachments/assets/27984229-3363-4c05-ba3e-50e6419c1346" width="850">
 
 ### Controleer of de container is opgestart
 Wanneer de docker container succesvol is gebuild en opgestart kunnen met `docker container ls` kijken naar alle draaiend docker containers.
@@ -87,6 +97,7 @@ docker container ls
 
 _**(Bekijk onderstaande screenshot)**_
 
+<img src="https://github.com/user-attachments/assets/b0ed139b-3ca3-40bf-9588-7759c754f46f" width="850">
 
 ## Stap 2:
 
