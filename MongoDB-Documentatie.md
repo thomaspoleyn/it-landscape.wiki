@@ -90,7 +90,7 @@ _**(Bekijk onderstaande screenshot)**_
 <img src="https://github.com/user-attachments/assets/27984229-3363-4c05-ba3e-50e6419c1346" width="850">
 
 ### Controleer of de container is opgestart
-Wanneer de docker container succesvol is gebuild en opgestart kunnen met `docker container ls` kijken naar alle draaiend docker containers.
+Wanneer de **Docker** container succesvol is gebuild en opgestart kunnen met `docker container ls` kijken naar alle draaiend docker containers.
 ```
 docker container ls
 ```
@@ -101,7 +101,11 @@ _**(Bekijk onderstaande screenshot)**_
 
 ### Verbind met de database via Mongosh
 
-Nu dat MongoDB is geïnstalleerd in een Docker container is nu de volgende stap om dit met mongosh te connecteren.
+Nu dat **MongoDB** is geïnstalleerd in een **Docker** container is nu de volgende stap om dit met mongosh te connecteren.
+Open de **terminal** en voer het volgende commando uit om verbinding te maken met de **MongoDB** container via `mongosh`.
+```
+mongosh --port 27017
+```
 
 _**(Bekijk onderstaande screenshot)**_
 
