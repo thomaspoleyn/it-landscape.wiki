@@ -113,19 +113,19 @@ _**(Bekijk onderstaande screenshot)**_
 Nu je in staat bent om de **MongoDB** database manueel op te starten en te beheren in een **Docker** container.
 Tonen we je een effciënter manier om dit proces eenvoudiger met behulp van Docker Compose.
  
-Zo hoef je niet telkens manueel docker run commando’s uit te voeren, en beheer je alles in één overzichtelijke configuratie.
+Zo hoef je niet telkens manueel **Docker** run commando’s uit te voeren, en beheer je alles in één overzichtelijke configuratie.
 
 Daarnaast willen we ook gebruik maken van een grafische interface **GUI**, want als je surft naar **`http://localhost:27017/`**, krijg je enkel een lege pagina te zien en jammer genoeg geen visuele interface.
 
-We willen ook gebruik maken van een GUI interface want wanneer we naar `http://localhost:27017/` zien we dat niks te zien.
+We willen ook gebruik maken van een **GUI** interface want wanneer we naar `http://localhost:27017/` zien we dat niks te zien.
 
-Om dit probleem op te lossen, maken we gebruik van Mongo Express
+Om dit probleem op te lossen, maken we gebruik van **Mongo Express**.
 
 _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/435504c0-c6bd-4c4c-b7ff-2d288c840da7" width="850">
 
-In het volgende deel tonen we hoe je alles eenvoudig instelt met Docker Compose, in plaats van losse Docker commando’s te gebruiken.
+In het volgende deel tonen we hoe je alles eenvoudig instelt met **Docker Compose**, in plaats van losse **Docker** commando’s te gebruiken.
 Voor het schrijven van de configuratie gebruiken we [**Visual Studio Code**](https://code.visualstudio.com/download).
 
 ### Docker Compose configuratie instellen
