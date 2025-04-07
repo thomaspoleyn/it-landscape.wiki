@@ -340,7 +340,7 @@ docker exec mongodb mongorestore /data/backup
 ## Docker Volumes gebruiken
 Docker volumes zorgen ervoor dat je data bewaard blijft, zelfs als je container verwijderd wordt.
 
-In je `docker-compose.yml` ziet dat er bijvoorbeeld zo uit:
+In je **`docker-compose.yml`** ziet dat er bijvoorbeeld zo uit:
 ```yml
 volumes:
   - mongodbdata:/data/db
@@ -359,7 +359,7 @@ _**(Bekijk onderstaande screenshot)**_
 
 
 
-## Details van een volume bekijken
+### Details van een volume bekijken
 Bekijk meer informatie over een specifiek volume.
 
 ```
