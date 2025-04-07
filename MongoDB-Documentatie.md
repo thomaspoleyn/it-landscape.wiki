@@ -125,6 +125,62 @@ _**(Bekijk onderstaande screenshot)**_
 
 Dit bevestigt dat de MongoDB instantie succesvol draait en goed is ingesteld.
 
+## Basis commando's in MongoDB
+Nu MongoDB draait in Docker, kunnen we de database rechtstreeks beheren via de Mongosh shell. 
+Hieronder een overzicht van enkele veelgebruikte commando's.
+
+### Alle database tonen
+Toon een lijst van alle beschikbare databases.
+```
+show dbs
+```
+
+_**(Bekijk onderstaande screenshot)**_
+
+<img src="https://github.com/user-attachments/assets/a8ab2f50-4cc0-4028-b136-f09741e7dde6" width="850">
+
+***
+
+### Nieuwe database aanmaken
+In MongoDB maak je een nieuwe database door er eerst naartoe te switchen en vervolgens gegevens toe te voegen.
+
+```
+use myDb
+db.myCollection.insertOne({ name: "Bart" })
+```
+
+>[!IMPORTANT]
+> **MongoDB** maakt de database pas aan wanneer er effectief data wordt toegevoegd.
+
+_**(Bekijk onderstaande screenshot)**_
+
+
+***
+
+### Wisselen tussen databases
+Gebruik het volgende commando om naar een andere database te gaan.
+
+```
+use <database_name>
+```
+
+_**(Bekijk onderstaande screenshot)**_
+
+
+***
+
+### Collections bekijken
+Om een lijst te tonen van alle collecties in de huidige database.
+
+```
+show collections
+```
+
+_**(Bekijk onderstaande screenshot)**_
+
+
+***
+
 ## Gebruik van Docker Compose + Mongo Express
 Nu je in staat bent om de **MongoDB** database manueel op te starten en te beheren in een **Docker** container.
 Tonen we je een effciënter manier om dit proces eenvoudiger met behulp van Docker Compose.
@@ -267,6 +323,7 @@ docker volume inspect mongodbdata
 * [SQL versus NoSQL: Pros and Cons](https://www.datastax.com/blog/sql-vs-nosql-pros-cons)
 * [Install MongoDB Community with Docker](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-community-with-docker/)
 * [How to Run MongoDB in Docker](https://www.youtube.com/watch?v=gFjpv-nZO0U&ab_channel=ScriptBytes)
+* [MongoDB Cheat Sheet](https://www.mongodb.com/developer/products/mongodb/cheat-sheet/)
 * [Mongo Express](https://github.com/mongo-express/mongo-express)
 * [NoSQL, MongoDB, Mongo Express, and Docker](https://medium.com/javarevisited/nosql-mongodb-mongo-express-and-docker-d6a4355ff395)
 * [The MongoDB Database Tools Documentation](https://www.mongodb.com/docs/database-tools/)
