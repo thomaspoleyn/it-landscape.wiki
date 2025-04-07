@@ -341,12 +341,28 @@ _**(Bekijk onderstaande screenshot)**_
 ## Back-up herstellen
 Om een eerder gemaakte back-up terug te zetten, gebruik je **`mongorestore`**.
 
-### Ga in de Mongosh shell in
+### Ga terug in de Mongosh shell in
 ```
 docker exec -it mongodb mongosh
 ```
 
+_**(Bekijk onderstaande screenshot)**_
 
+<img src="https://github.com/user-attachments/assets/bc21196e-0ae4-472a-b104-d7d04329d1c8" width="850">
+
+### Maak de database leeg
+Gebruik `use` om naar myDatabase te gaan, daarna voer je het `db.dropDatabase()` om database leeg te maken.
+Gebruik `exit` om er weer uit te gaan naar de docker terminal.
+
+```
+use myDatabase
+db.dropDatabase()
+exit
+```
+
+_**(Bekijk onderstaande screenshot)**_
+
+<img src="https://github.com/user-attachments/assets/f989482a-f7c8-4d0a-9aa4-f0d250f978c0" width="850">
 
 ### Kopieer je de back-up terug naar de Docker container
 
@@ -365,6 +381,17 @@ docker exec mongodb mongorestore /data/db/restore
 ```
 
 _**(Bekijk onderstaande screenshot)**_
+
+
+
+
+
+
+
+
+
+
+
 
 
 ## Docker Volumes gebruiken
