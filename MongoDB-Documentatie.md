@@ -18,7 +18,7 @@ Dit leidde tot het idee om alle data op te slaan in **documenten** in **JSON for
 ### Relationele database vs NoSQL-database voorbeeld
 <img src="https://github.com/user-attachments/assets/32aefe5c-87f4-4a6e-99b9-a166892f90cb" width="850">
 
-Deze afbeelding is afkomstig van [MongoDB: NoSQL Explained](https://www.mongodb.com/resources/basics/databases/nosql-explained)
+_Deze afbeelding is afkomstig van [MongoDB: NoSQL Explained](https://www.mongodb.com/resources/basics/databases/nosql-explained)_
 
 Dankzij deze flexibiliteit kan **MongoDB** efficiënt omgaan met verschillende datatypes en vereenvoudigt het zowel het opslaan als de toegang tot data in vergelijking met relationele databases.
 
@@ -312,8 +312,20 @@ Nu we **MongoDB** succesvol hebben kunnen installeren via **Docker** en een **Do
 Kunnen we kijken naar enkele interessante technieken om je database verder te beheren.
 
 ## Back-up maken
+Om een back-up van je **MongoDB** database te maken, gebruik je het **`mongodump`** commando. 
+Dit commando genereert een export van alle gegevens in een dump/-map.
+
+```
+docker exec mongodb mongodump --out /data/db/backup
+```
+
+_**(Bekijk onderstaande screenshot)**_
+
+<img src="https://github.com/user-attachments/assets/fb7e6047-592b-4404-984e-a3d7e8abfa6c" width="850">
 
 ## Back-up herstellen
+
+## Docker Volumes gebruiken
 
 # Bronnen:
 * [What is MongoDB](https://www.mongodb.com/company/what-is-mongodb)
