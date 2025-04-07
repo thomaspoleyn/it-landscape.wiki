@@ -1,17 +1,17 @@
 ![itl-mongodb-banner](https://github.com/user-attachments/assets/a46e9a6a-7fea-4e35-beba-d731e09eda12)
 
 # Wat is MongoDB?
-Vroeger bestonden websites voornamelijk uit statische tekst, maar in het tijdperk van de digitale revolutie zou dat inmiddels verouderd aanvoelen. Tegenwoordig moet elke website niet alleen tekst bevatten, maar ook video's, audio, integraties met social media en een breed scala aan andere datatypes.
+Vroeger bestonden websites voornamelijk uit **statische tekst**, maar in het tijdperk van de **digitale revolutie** zou dat inmiddels **verouderd** aanvoelen. Tegenwoordig moet elke website niet alleen tekst bevatten, maar ook **video's**, **audio**, **integraties met social media** en een breed scala aan andere **datatypes**.
 
-Al deze verschillende soorten gegevens moeten op een efficiënte manier worden opgeslagen. De traditionele manier om databases te bouwen is met relationele databases. Dit brengt echter uitdagingen met zich mee, omdat je vooraf al een vaste structuur moet definiëren. 
+Al deze verschillende soorten gegevens moeten op een **efficiënte manier** worden opgeslagen. De traditionele manier om databases te bouwen is met **relationele databases**. Dit brengt echter **uitdagingen** met zich mee, omdat je vooraf al een **vaste structuur** moet definiëren. 
 
-Zodra er nieuwe en uiteenlopende datatypes bijkomen, wordt het moeilijk om de database flexibel uit te breiden. Je krijgt vaak te maken met prestatieproblemen, en je kunt moeilijk nieuwe gegevensmodellen toevoegen zonder het hele systeem opnieuw te moeten structureren.
+Zodra er **nieuwe en uiteenlopende datatypes** bijkomen, wordt het moeilijk om de database **flexibel uit te breiden**. Je krijgt vaak te maken met **prestatieproblemen**, en je kunt moeilijk nieuwe **gegevensmodellen** toevoegen zonder het hele systeem opnieuw te moeten **structureren**.
 
 ## De oplossing: MongoDB 🍃
-**MongoDB** is ’s werelds meest geavanceerde en populairste documentgebaseerde database.
-Het werd in 2007 ontwikkeld door een team dat werkte bij bedrijf DoubleClick, dat meer dan 400.000 advertenties per seconde moest beheren. Traditionele relationele databases brachten schaalbaarheids- en flexibiliteitsproblemen met zich mee, waardoor een nieuwe aanpak nodig was.
+**MongoDB** is ’s werelds meest geavanceerde en populairste **documentgebaseerde database**.
+Het werd in **2007** ontwikkeld door een team dat werkte bij bedrijf **DoubleClick**, dat meer dan **400.000 advertenties per seconde** moest beheren. Traditionele relationele databases brachten **schaalbaarheids-** en **flexibiliteitsproblemen** met zich mee, waardoor een **nieuwe aanpak** nodig was.
 
-Dit leidde tot het idee om alle data op te slaan in documenten in JSON formaat. In plaats van tabellen met schema's gebruikt **MongoDB** flexibele documenten die worden georganiseerd in collections. Elk document kan een eigen structuur hebben zonder migratie conflicten met andere documenten. Dit maakt **MongoDB** flexibel en schaalbaar voor moderne toepassingen.
+Dit leidde tot het idee om alle data op te slaan in **documenten** in **JSON formaat**. In plaats van tabellen met schema's gebruikt **MongoDB flexibele documenten** die worden georganiseerd in **collections**. Elk document kan een **eigen structuur** hebben zonder migratie conflicten met andere documenten. Dit maakt **MongoDB flexibel en schaalbaar** voor **moderne toepassingen**.
 
 **MongoDB** behoort tot de NoSQL-databases. **NoSQL** staat voor **`Not Only SQL`**, een benadering waarbij gegevens worden beheerd in verschillende modellen, zoals documenten, kolomgebaseerde structuren, graphs en key-value stores. 
 
@@ -151,7 +151,7 @@ _**(Bekijk onderstaande screenshot)**_
 <img src="https://github.com/user-attachments/assets/a680d12d-d5fe-4768-97ea-b3e173427891" width="850">
 
 ## Nieuwe database aanmaken
-In MongoDB maak je een nieuwe database door er eerst naartoe te switchen en vervolgens gegevens toe te voegen.
+In **MongoDB** maak je een nieuwe database door er eerst naartoe te switchen en vervolgens gegevens toe te voegen.
 
 ```
 use myDatabase
@@ -199,7 +199,7 @@ _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/59547f99-4146-41d3-9175-a386bc243f86" width="850">
 
-# Gebruik van Docker Compose + Mongo Express
+# Tutorial: Gebruik van Docker Compose + Mongo Express
 Nu je in staat bent om de **MongoDB** database manueel op te starten en te beheren in een **Docker** container.
 Tonen we je een effciënter manier om dit proces eenvoudiger met behulp van Docker Compose.
  
