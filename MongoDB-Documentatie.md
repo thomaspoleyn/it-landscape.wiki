@@ -308,27 +308,65 @@ _**(Bekijk onderstaande screenshot)**_
 <img src="https://github.com/user-attachments/assets/1153047e-bb12-4f90-95c7-6826ba607276" width="850">
 
 # Basisbeheersacties
-Nu MongoDB hebben kunnen installeren in Docker en hebben we Docker compose file kunnen maken.
-Gaan we nu overlopen welk technieken je nog kan gebruiken voor je database die interessant kunnen zijn.
+Nu we **MongoDB** succesvol hebben kunnen installeren via **Docker** en een **Docker Compose** bestand hebben opgezet.
+Kunnen we kijken naar enkele interessante technieken om je database verder te beheren.
 
-## Back-up maken van MongoDB
-Om een back-up te kunnen maken maken gebruik van het **`mongodump`** commando.
+## Back-up maken
+Om een **back-up** te kunnen maken maken gebruik van het **`mongodump`** commando.
+Dit commando maakt een export van alle gegevens in een dump/-map.
+Mongosh shell
+```
+mongodump --host localhost --port 27017
+```
+Werk je met Docker? Dan kun je dit ook uitvoeren binnen de container:
+```
+docker exec mongodb mongodump --out /data/backup
+```
+>[!IMPORTANT]
+> Zorg ervoor dat **`/data/backup`** gemount is naar je host zodat je toegang hebt tot de back-upbestanden.
 
-## Herstellen van een Back-up
+## Back-up herstellen
+Om een eerder gemaakte **back-up** te herstellen, gebruik je het **`mongorestore`** commando.
+```
+mongorestore --host localhost --port 27017 dump/
+```
+Of als je herstelt vanuit een Docker container.
+```
+docker exec mongodb mongorestore /data/backup
+```
+>[!IMPORTANT]
+>  Let op dat je eerst een geldige **back-up** hebt in de opgegeven **folder**.
 
 ## Docker Volumes gebruiken
 Docker volumes zorgen ervoor dat je data bewaard blijft, zelfs als je container verwijderd wordt.
 
+In je `docker-compose.yml` ziet dat er bijvoorbeeld zo uit:
+```yml
+volumes:
+  - mongodbdata:/data/db
+```
+
+`/data/db` is de standaardlocatie waar **MongoDB** zijn **data opslaat**.
+
 ### Lijst van alle volumes
+Toon een overzicht van alle volumes.
 
 ```
 docker volume ls
 ```
 
-### Details van een volume bekijken
+_**(Bekijk onderstaande screenshot)**_
+
+
+
+## Details van een volume bekijken
+Bekijk meer informatie over een specifiek volume.
+
 ```
 docker volume inspect mongodbdata
 ```
+
+_**(Bekijk onderstaande screenshot)**_
 
 
 # Bronnen:
