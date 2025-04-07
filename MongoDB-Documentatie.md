@@ -323,13 +323,22 @@ _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/fb7e6047-592b-4404-984e-a3d7e8abfa6c" width="850">
 
+En daarna kopieer je het naar je lokale systeem:
+
+```
+docker cp mongodb:/data/db/backup ./backup
+```
+
+_**(Bekijk onderstaande screenshot)**_
+
+<img src="https://github.com/user-attachments/assets/0d6a13b9-86fa-4c03-b15b-939adfa790b1" width="850">
+
 ## Back-up herstellen
 Om een eerder gemaakte back-up terug te zetten, gebruik je **`mongorestore`**.
 
 ```
 docker cp ./backup mongodb:/data/db/restore
 ```
-
 
 ```
 docker exec mongodb mongorestore /data/db/restore
