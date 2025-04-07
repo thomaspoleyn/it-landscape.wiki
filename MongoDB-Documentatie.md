@@ -311,6 +311,9 @@ _**(Bekijk onderstaande screenshot)**_
 Nu we **MongoDB** succesvol hebben kunnen installeren via **Docker** en een **Docker Compose** bestand hebben opgezet.
 Kunnen we kijken naar enkele interessante technieken om je database verder te beheren.
 
+## Back-up maken
+
+## Back-up herstellen
 
 # Bronnen:
 * [What is MongoDB](https://www.mongodb.com/company/what-is-mongodb)
@@ -326,7 +329,6 @@ Kunnen we kijken naar enkele interessante technieken om je database verder te be
 * [Mongo Express](https://github.com/mongo-express/mongo-express)
 * [NoSQL, MongoDB, Mongo Express, and Docker](https://medium.com/javarevisited/nosql-mongodb-mongo-express-and-docker-d6a4355ff395)
 * [The MongoDB Database Tools Documentation](https://www.mongodb.com/docs/database-tools/)
-* [Backup and Restore MongoDB in a Docker Environment](https://dev.to/denisakp/backup-and-restore-mongodb-in-a-docker-environment-1ebb)
 
 volg voor deze opdracht de volgende stappen:
 
