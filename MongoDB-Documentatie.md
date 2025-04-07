@@ -315,6 +315,9 @@ Kunnen we kijken naar enkele interessante technieken om je database verder te be
 Om een back-up van je **MongoDB** database te maken, gebruik je het **`mongodump`** commando. 
 Dit commando genereert een export van alle gegevens in een dump/-map.
 
+### Maak een back-up in de Docker container
+Dit commando draait binnen de MongoDB-container en maakt daar een map genaamd backup met alle data.
+
 ```
 docker exec mongodb mongodump --out /data/db/backup
 ```
@@ -323,7 +326,9 @@ _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/fb7e6047-592b-4404-984e-a3d7e8abfa6c" width="850">
 
-En daarna kopieer je het naar je lokale systeem:
+### Kopieer de back-up op naar je eigen computer
+Nu willen we die backup-map ook op je pc hebben, zodat je het kunt bewaren of ergens anders gebruiken.
+Dit kopieert de backup-map uit de container naar je huidige map op je computer `(bijv. C:\Users\thoma\backup)`.
 
 ```
 docker cp mongodb:/data/db/backup ./backup
@@ -336,6 +341,8 @@ _**(Bekijk onderstaande screenshot)**_
 ## Back-up herstellen
 Om een eerder gemaakte back-up terug te zetten, gebruik je **`mongorestore`**.
 
+### Kopieer je de back-up terug naar de Docker container
+
 ```
 docker cp ./backup mongodb:/data/db/restore
 ```
@@ -343,7 +350,7 @@ docker cp ./backup mongodb:/data/db/restore
 _**(Bekijk onderstaande screenshot)**_
 
 
-Een zinnetje tekst.
+### Zet de back-up terug in MongoDB
 
 ```
 docker exec mongodb mongorestore /data/db/restore
