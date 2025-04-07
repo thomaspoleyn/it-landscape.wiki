@@ -363,6 +363,8 @@ docker exec mongodb mongorestore /data/db/restore
 
 _**(Bekijk onderstaande screenshot)**_
 
+<img src="https://github.com/user-attachments/assets/a703b792-9bd5-485f-bd51-0973e3cf7eb3" width="850">
+
 ## Docker Volumes gebruiken
 
 ### Lijst van alle volumes
