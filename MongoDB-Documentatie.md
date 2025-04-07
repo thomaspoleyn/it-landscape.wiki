@@ -359,7 +359,7 @@ Voer de volgende stappen uit om de database leeg te maken:
 2. Voer **`db.dropDatabase()`** uit om de geselecteerde database te verwijderen.
 3. Typ **`exit`** om de **MongoDB shell** te verlaten en terug te keren naar de D**ocker terminal**.
 
-```bash
+```
 use myDatabase
 db.dropDatabase()
 exit
