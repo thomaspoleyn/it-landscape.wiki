@@ -125,8 +125,8 @@ _**(Bekijk onderstaande screenshot)**_
 
 Dit bevestigt dat de MongoDB instantie succesvol draait en goed is ingesteld.
 
-# Basis commando's in MongoDB
-Nu** MongoDB** draait in **Docker**, kunnen we de database rechtstreeks beheren via de **Mongosh shell**. 
+# Basiscommando's in MongoDB
+Nu **MongoDB** draait in **Docker**, kunnen we de database rechtstreeks beheren via de **Mongosh shell**. 
 Hieronder een overzicht van enkele veelgebruikte commando's.
 
 ## Alle database tonen
@@ -137,24 +137,7 @@ show dbs
 
 _**(Bekijk onderstaande screenshot)**_
 
-<img src="https://github.com/user-attachments/assets/a8ab2f50-4cc0-4028-b136-f09741e7dde6" width="850">
-
-## Nieuwe database aanmaken
-In MongoDB maak je een nieuwe database door er eerst naartoe te switchen en vervolgens gegevens toe te voegen.
-
-```
-use myDatabase
-db.myCollection.insertOne({ name: "Bart" })
-```
-
->[!TIP]
-> In MongoDB is er geen echte `root`
-
->[!IMPORTANT]
-> **MongoDB** maakt de database pas aan wanneer er effectief data wordt toegevoegd.
-
-_**(Bekijk onderstaande screenshot)**_
-
+<img src="https://github.com/user-attachments/assets/8895d3f8-d3da-4232-9450-c31b961acf39" width="850">
 
 ## Wisselen tussen databases
 Gebruik het volgende commando om naar een andere database te gaan.
@@ -165,7 +148,19 @@ use <database_name>
 
 _**(Bekijk onderstaande screenshot)**_
 
+<img src="https://github.com/user-attachments/assets/a680d12d-d5fe-4768-97ea-b3e173427891" width="850">
 
+## Nieuwe database aanmaken
+In MongoDB maak je een nieuwe database door er eerst naartoe te switchen en vervolgens gegevens toe te voegen.
+
+```
+use myDatabase
+db.myCollection.insertOne({ name: "Bart" })
+```
+
+_**(Bekijk onderstaande screenshot)**_
+
+<img src="https://github.com/user-attachments/assets/16a5379b-6ca2-4c91-804b-6efb0ef14808" width="850">
 
 ## Collections bekijken
 Om een lijst te tonen van alle collecties in de huidige database.
@@ -176,7 +171,7 @@ show collections
 
 _**(Bekijk onderstaande screenshot)**_
 
-
+<img src="https://github.com/user-attachments/assets/2664c447-b0af-45bb-b605-f4e0d329bb45" width="850">
 
 ## Documenten bekijken in een collectie
 Toon alle documenten in een collectie.
@@ -187,11 +182,10 @@ db.<collectie_name>.find()
 
 _**(Bekijk onderstaande screenshot)**_
 
+<img src="https://github.com/user-attachments/assets/c36c6cf4-488b-48fa-8c2a-8e7088e03591" width="850">
 
-
-## Een Database verwijderen?
-Om een database te verwijderen moet je eerst switchen naar die database,
-En dan apart het `db.dropDatabase` commando uitvoeren om ze te verwijderen.
+## Een Database verwijderen
+Om een database te verwijderen moet je eerst switchen naar die database, en daarna het verwijdercommando uitvoeren.
 
 ```
 use myDatabase
@@ -199,11 +193,11 @@ db.dropDatabase()
 ```
 
 >[!WARNING]
-> `**db.dropDatabase()**` verwijdert de hele database inclusief alle collecties en data binnenin.
+> **`db.dropDatabase()`** verwijdert de hele database, inclusief alle collecties en de data!
 
 _**(Bekijk onderstaande screenshot)**_
 
-
+<img src="https://github.com/user-attachments/assets/59547f99-4146-41d3-9175-a386bc243f86" width="850">
 
 # Gebruik van Docker Compose + Mongo Express
 Nu je in staat bent om de **MongoDB** database manueel op te starten en te beheren in een **Docker** container.
