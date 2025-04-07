@@ -313,10 +313,11 @@ Kunnen we kijken naar enkele interessante technieken om je database verder te be
 
 ## Back-up maken
 Om een back-up van je **MongoDB** database te maken, gebruik je het **`mongodump`** commando. 
-Dit commando genereert een export van alle gegevens in een dump/-map.
+Dit commando maakt een export van alle gegevens en slaat die op in een **`dump`** map.
 
 ### Maak een back-up in de Docker container
-Dit commando draait binnen de MongoDB-container en maakt daar een map genaamd backup met alle data.
+Voer dit commando uit om een back-up van de database te maken. 
+Dit commando draait binnen de MongoDB-container en maakt een map genaamd backup met alle data.
 
 ```
 docker exec mongodb mongodump --out /data/db/backup
@@ -328,7 +329,7 @@ _**(Bekijk onderstaande screenshot)**_
 
 ### Kopieer de back-up op naar je eigen computer
 Nu willen we die backup-map ook op je pc hebben, zodat je het kunt bewaren of ergens anders gebruiken.
-Dit kopieert de backup-map uit de container naar je huidige map op je computer bijvoorbeeld: `C:\Users\thoma\backup`.
+Dit commando kopieert de map **`backup`** uit de container naar je huidige map op je computer bijvoorbeeld: `C:\Users\thoma\backup`.
 
 ```
 docker cp mongodb:/data/db/backup ./backup
@@ -341,7 +342,9 @@ _**(Bekijk onderstaande screenshot)**_
 ## Back-up herstellen
 Om een eerder gemaakte back-up terug te zetten, gebruik je **`mongorestore`**.
 
-### Ga terug in de Mongosh shell in
+### Ga terug in de MongoDB Shell
+Gebruik het volgende commando om toegang te krijgen tot de **MongoDB shell**. 
+
 ```
 docker exec -it mongodb mongosh
 ```
@@ -351,10 +354,12 @@ _**(Bekijk onderstaande screenshot)**_
 <img src="https://github.com/user-attachments/assets/bc21196e-0ae4-472a-b104-d7d04329d1c8" width="850">
 
 ### Maak de database leeg
-Gebruik `use` om naar myDatabase te gaan, daarna voer je het `db.dropDatabase()` om database leeg te maken.
-Gebruik `exit` om er weer uit te gaan naar de docker terminal.
+Voer de volgende stappen uit om de database leeg te maken:
+1. Gebruik **`use`** om de juiste database te selecteren bv. **myDatabase**.
+2. Voer **`db.dropDatabase()`** uit om de geselecteerde database te verwijderen.
+3. Typ **`exit`** om de **MongoDB shell** te verlaten en terug te keren naar de D**ocker terminal**.
 
-```
+```bash
 use myDatabase
 db.dropDatabase()
 exit
@@ -364,7 +369,8 @@ _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/f989482a-f7c8-4d0a-9aa4-f0d250f978c0" width="850">
 
-### Kopieer je de back-up terug naar de Docker container
+### Kopieer de back-up terug naar de Docker-container
+Gebruik het volgende commando om de back-up map terug naar de container te kopiëren.
 
 ```
 docker cp ./backup mongodb:/data/db/restore
@@ -372,9 +378,10 @@ docker cp ./backup mongodb:/data/db/restore
 
 _**(Bekijk onderstaande screenshot)**_
 
-
+<img src="https://github.com/user-attachments/assets/357f2572-7e9e-4326-8d90-77d94a7444aa" width="850">
 
 ### Zet de back-up terug in MongoDB
+Voer dit commando uit om de back-up terug te zetten.
 
 ```
 docker exec mongodb mongorestore /data/db/restore
