@@ -340,6 +340,11 @@ Om een eerder gemaakte back-up terug te zetten, gebruik je **`mongorestore`**.
 docker cp ./backup mongodb:/data/db/restore
 ```
 
+_**(Bekijk onderstaande screenshot)**_
+
+
+Een zinnetje tekst.
+
 ```
 docker exec mongodb mongorestore /data/db/restore
 ```
