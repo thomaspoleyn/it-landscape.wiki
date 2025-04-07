@@ -125,11 +125,11 @@ _**(Bekijk onderstaande screenshot)**_
 
 Dit bevestigt dat de MongoDB instantie succesvol draait en goed is ingesteld.
 
-## Basis commando's in MongoDB
-Nu MongoDB draait in Docker, kunnen we de database rechtstreeks beheren via de Mongosh shell. 
+# Basis commando's in MongoDB
+Nu** MongoDB** draait in **Docker**, kunnen we de database rechtstreeks beheren via de **Mongosh shell**. 
 Hieronder een overzicht van enkele veelgebruikte commando's.
 
-### Alle database tonen
+## Alle database tonen
 Toon een lijst van alle beschikbare databases.
 ```
 show dbs
@@ -139,15 +139,16 @@ _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/a8ab2f50-4cc0-4028-b136-f09741e7dde6" width="850">
 
-***
-
-### Nieuwe database aanmaken
+## Nieuwe database aanmaken
 In MongoDB maak je een nieuwe database door er eerst naartoe te switchen en vervolgens gegevens toe te voegen.
 
 ```
-use myDb
+use myDatabase
 db.myCollection.insertOne({ name: "Bart" })
 ```
+
+>[!TIP]
+> In MongoDB is er geen echte `root`
 
 >[!IMPORTANT]
 > **MongoDB** maakt de database pas aan wanneer er effectief data wordt toegevoegd.
@@ -155,9 +156,7 @@ db.myCollection.insertOne({ name: "Bart" })
 _**(Bekijk onderstaande screenshot)**_
 
 
-***
-
-### Wisselen tussen databases
+## Wisselen tussen databases
 Gebruik het volgende commando om naar een andere database te gaan.
 
 ```
@@ -167,9 +166,8 @@ use <database_name>
 _**(Bekijk onderstaande screenshot)**_
 
 
-***
 
-### Collections bekijken
+## Collections bekijken
 Om een lijst te tonen van alle collecties in de huidige database.
 
 ```
@@ -179,9 +177,35 @@ show collections
 _**(Bekijk onderstaande screenshot)**_
 
 
-***
 
-## Gebruik van Docker Compose + Mongo Express
+## Documenten bekijken in een collectie
+Toon alle documenten in een collectie.
+
+```
+db.<collectie_name>.find()
+```
+
+_**(Bekijk onderstaande screenshot)**_
+
+
+
+## Een Database verwijderen?
+Om een database te verwijderen moet je eerst switchen naar die database,
+En dan apart het `db.dropDatabase` commando uitvoeren om ze te verwijderen.
+
+```
+use myDatabase
+db.dropDatabase()
+```
+
+>[!WARNING]
+> `**db.dropDatabase()**` verwijdert de hele database inclusief alle collecties en data binnenin.
+
+_**(Bekijk onderstaande screenshot)**_
+
+
+
+# Gebruik van Docker Compose + Mongo Express
 Nu je in staat bent om de **MongoDB** database manueel op te starten en te beheren in een **Docker** container.
 Tonen we je een effciënter manier om dit proces eenvoudiger met behulp van Docker Compose.
  
@@ -271,7 +295,7 @@ _**(Bekijk onderstaande screenshot)**_
 
 ***
 
-### Beheer MongoDB via Mongo Express
+## Beheer MongoDB via Mongo Express
 Open je browser en ga naar **`http://localhost:8081`** je krijgt nu toegang tot de Mongo Express GUI. 
 
 _**(Bekijk onderstaande screenshot)**_
