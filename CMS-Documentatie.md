@@ -90,7 +90,7 @@ Hier gaan we volgende configuratie instellingen instellen zodat we straks onze d
 Kopiëer onderstaand script en dit plak dit in het  `docker-compose.yml` bestand. 
 Dit script zal de services voor WordPress en de database instellen.
 
-```docker
+```yml
 services:
 
   wordpress:
