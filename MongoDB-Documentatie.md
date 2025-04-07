@@ -324,8 +324,38 @@ _**(Bekijk onderstaande screenshot)**_
 <img src="https://github.com/user-attachments/assets/fb7e6047-592b-4404-984e-a3d7e8abfa6c" width="850">
 
 ## Back-up herstellen
+Om een eerder gemaakte back-up terug te zetten, gebruik je **`mongorestore`**.
+
+```
+docker cp ./backup mongodb:/data/db/restore
+```
+
+
+```
+docker exec mongodb mongorestore /data/db/restore
+```
+
+_**(Bekijk onderstaande screenshot)**_
+
 
 ## Docker Volumes gebruiken
+
+### Lijst van alle volumes
+Toon een overzicht van alle volumes.
+```
+docker volume ls
+```
+
+_**(Bekijk onderstaande screenshot)**_
+
+### Details van een volume bekijken
+Bekijk gedetailleerde info over een specifiek volume.
+
+```
+docker volume inspect mongodbdata
+```
+
+_**(Bekijk onderstaande screenshot)**_
 
 # Bronnen:
 * [What is MongoDB](https://www.mongodb.com/company/what-is-mongodb)
