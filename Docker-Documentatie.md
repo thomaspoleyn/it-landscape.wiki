@@ -337,16 +337,10 @@ _**(Bekijk onderstaande screenshot)**_
 # Bronnen:
 
 * [**Wat is Docker?**](https://www.combell.com/nl/blog/wat-is-docker/)
-
 * [**Wat is Docker en waarom wil je ermee werken?**](https://learn.microsoft.com/nl-nl/dotnet/architecture/microservices/container-docker-introduction/docker-defined)
-
 * [**What is a Dockerfile?**](https://www.geeksforgeeks.org/what-is-dockerfile/)
-
 * [**Dockerfile Overview**](https://docs.docker.com/build/concepts/dockerfile/)
-
 * [**Docker Cheatsheet**](https://docs.docker.com/get-started/docker_cheatsheet.pdf)
-
 * [**Docker in 100 Seconds**](https://www.youtube.com/watch?v=Gjnup-PuquQ)
-
 * [**Docker Tutorial for Beginners by mCoding**](https://www.youtube.com/watch?v=b0HMimUb4f0&ab_channel=mCoding)
 
