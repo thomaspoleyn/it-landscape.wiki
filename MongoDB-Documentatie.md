@@ -135,7 +135,7 @@ Daarnaast willen we ook gebruik maken van een grafische interface **GUI**, want 
 
 We willen ook gebruik maken van een **GUI** interface want wanneer we naar `http://localhost:27017/` zien we dat niks te zien.
 
-Om dit probleem op te lossen, maken we gebruik van **Mongo Express**.
+Om dit probleem op te lossen, maken we gebruik van [**Mongo Express**](https://github.com/mongo-express/mongo-express).
 
 _**(Bekijk onderstaande screenshot)**_
 
@@ -234,6 +234,8 @@ _**(Bekijk onderstaande screenshot)**_
 <img src="https://github.com/user-attachments/assets/1153047e-bb12-4f90-95c7-6826ba607276" width="850">
 
 # Basisbeheersacties
+Nu MongoDB hebben kunnen installeren in Docker en hebben we Docker compose file kunnen maken.
+Gaan we nu overlopen welk technieken je nog kan gebruiken voor je database die interessant kunnen zijn.
 
 ## Back-up maken van MongoDB
 Om een back-up te kunnen maken maken gebruik van het **`mongodump`** commando.
@@ -265,6 +267,7 @@ docker volume inspect mongodbdata
 * [SQL versus NoSQL: Pros and Cons](https://www.datastax.com/blog/sql-vs-nosql-pros-cons)
 * [Install MongoDB Community with Docker](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-community-with-docker/)
 * [How to Run MongoDB in Docker](https://www.youtube.com/watch?v=gFjpv-nZO0U&ab_channel=ScriptBytes)
+* [Mongo Express](https://github.com/mongo-express/mongo-express)
 * [NoSQL, MongoDB, Mongo Express, and Docker](https://medium.com/javarevisited/nosql-mongodb-mongo-express-and-docker-d6a4355ff395)
 * [The MongoDB Database Tools Documentation](https://www.mongodb.com/docs/database-tools/)
 
