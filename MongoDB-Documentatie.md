@@ -224,7 +224,7 @@ Voor het schrijven van de configuratie gebruiken we [**Visual Studio Code**](htt
 Maak een nieuwe folder aan waarin we een **`docker-compose.yml`** file gaan aanmaken.
 In het **`docker-compose.yml`** zetten we volgende instellingen:
 
-```
+```yml
 version: "3.8"
 
 services:
