@@ -384,14 +384,18 @@ docker volume ls
 
 _**(Bekijk onderstaande screenshot)**_
 
+<img src="https://github.com/user-attachments/assets/a4dae2e0-4ce7-4dff-8c15-303344bce5aa" width="850">
+
 ### Details van een volume bekijken
 Bekijk gedetailleerde info over een specifiek volume.
 
 ```
-docker volume inspect mongodbdata
+docker volume inspect <volume_name>
 ```
 
 _**(Bekijk onderstaande screenshot)**_
+
+<img src="https://github.com/user-attachments/assets/c1f39e4a-8f92-4af4-8088-48e56ae69707" width="850">
 
 # Bronnen:
 * [What is MongoDB](https://www.mongodb.com/company/what-is-mongodb)
