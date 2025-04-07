@@ -54,7 +54,7 @@ In deze tutorial leer je hoe je **MongoDB** installeert en beheert in een **Dock
 > Geen voorkennis in **Docker** of heb je het nog niet geïnstalleerd?<br /> 
 > Aarzel dan niet om eerst mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie) door te nemen!
 
-## Stap 1: Installatie
+## MongoDB installeren via Docker
 Voordat we beginnen moet Docker en Mongosh geïnstalleerd zijn op je computer.
 
 * Installeer: [Docker](https://docs.docker.com/get-started/get-docker/)
@@ -125,7 +125,7 @@ _**(Bekijk onderstaande screenshot)**_
 
 Dit bevestigt dat de MongoDB instantie succesvol draait en goed is ingesteld.
 
-## Stap 2: Gebruik Docker Compose + Mongo Express
+## Gebruik van Docker Compose + Mongo Express
 Nu je in staat bent om de **MongoDB** database manueel op te starten en te beheren in een **Docker** container.
 Tonen we je een effciënter manier om dit proces eenvoudiger met behulp van Docker Compose.
  
@@ -182,7 +182,7 @@ volumes:
     driver: local
 ```
 
-In kort deze **Docker Compose** file bestaat uit twee services `mongodb` en `mongoexpress`.
+In kort besaat deze **Docker Compose** file bestaat uit twee services `mongodb` en `mongoexpress`.
 * **`mongodb`:** de **MongoDB** Database
 * **`mongo-express`:** de **GUI** via de browser
 
@@ -198,7 +198,7 @@ _**(Bekijk onderstaande screenshot)**_
 ***
 
 ### Docker Compose file opstarten
-Voer het volgende commando uit om de container te builden. </br>
+Voer het volgende commando uit om de container te builden.
 Het `-d` flag optie betekent dat het op achtergrond zal uitgevoerd worden in detached mode.
 
 ```
@@ -223,7 +223,11 @@ _**(Bekijk onderstaande screenshot)**_
 <img src="https://github.com/user-attachments/assets/9a901af4-422f-41af-9c42-cbcd1a8095fb" width="850">
 
 Je ziet een pop-up venster waar je inlog gegevens moet invullen.
-Zodra je inlogd bent zou je dit scherm moeten zien
+Log in met de gegevens die we in Compose file hebben ingesteld:
+* **Username:** **`admin`**
+* **Password:** **`pass`**
+
+Zodra je inlogd bent zou je toegang moeten krijgen op MongoDB GUI.
 
 _**(Bekijk onderstaande screenshot)**_
 
@@ -231,18 +235,21 @@ _**(Bekijk onderstaande screenshot)**_
 
 # Basisbeheersacties
 
-## Back-ups maken van MongoDB
+## Back-up maken van MongoDB
+Om een back-up te kunnen maken maken gebruik van het **`mongodump`** commando.
 
 ## Herstellen van een Back-up
 
-## Docker Volumes voor Persistente Opslag
-Lijst van alle volumes
+## Docker Volumes gebruiken
+Docker volumes zorgen ervoor dat je data bewaard blijft, zelfs als je container verwijderd wordt.
+
+### Lijst van alle volumes
 
 ```
 docker volume ls
 ```
 
-Geeft details over het volume
+### Details van een volume bekijken
 ```
 docker volume inspect mongodbdata
 ```
