@@ -311,63 +311,6 @@ _**(Bekijk onderstaande screenshot)**_
 Nu we **MongoDB** succesvol hebben kunnen installeren via **Docker** en een **Docker Compose** bestand hebben opgezet.
 Kunnen we kijken naar enkele interessante technieken om je database verder te beheren.
 
-## Back-up maken
-Om een **back-up** te kunnen maken maken gebruik van het **`mongodump`** commando.
-Dit commando maakt een export van alle gegevens in een dump/-map.
-Mongosh shell
-```
-mongodump --host localhost --port 27017
-```
-Werk je met Docker? Dan kun je dit ook uitvoeren binnen de container:
-```
-docker exec mongodb mongodump --out /data/backup
-```
->[!IMPORTANT]
-> Zorg ervoor dat **`/data/backup`** gemount is naar je host zodat je toegang hebt tot de back-upbestanden.
-
-## Back-up herstellen
-Om een eerder gemaakte **back-up** te herstellen, gebruik je het **`mongorestore`** commando.
-```
-mongorestore --host localhost --port 27017 dump/
-```
-Of als je herstelt vanuit een Docker container.
-```
-docker exec mongodb mongorestore /data/backup
-```
->[!IMPORTANT]
->  Let op dat je eerst een geldige **back-up** hebt in de opgegeven **folder**.
-
-## Docker Volumes gebruiken
-Docker volumes zorgen ervoor dat je data bewaard blijft, zelfs als je container verwijderd wordt.
-
-In je **`docker-compose.yml`** ziet dat er bijvoorbeeld zo uit:
-```yml
-volumes:
-  - mongodbdata:/data/db
-```
-
-`/data/db` is de standaardlocatie waar **MongoDB** zijn **data opslaat**.
-
-### Lijst van alle volumes
-Toon een overzicht van alle volumes.
-
-```
-docker volume ls
-```
-
-_**(Bekijk onderstaande screenshot)**_
-
-
-
-### Details van een volume bekijken
-Bekijk meer informatie over een specifiek volume.
-
-```
-docker volume inspect mongodbdata
-```
-
-_**(Bekijk onderstaande screenshot)**_
-
 
 # Bronnen:
 * [What is MongoDB](https://www.mongodb.com/company/what-is-mongodb)
@@ -383,6 +326,7 @@ _**(Bekijk onderstaande screenshot)**_
 * [Mongo Express](https://github.com/mongo-express/mongo-express)
 * [NoSQL, MongoDB, Mongo Express, and Docker](https://medium.com/javarevisited/nosql-mongodb-mongo-express-and-docker-d6a4355ff395)
 * [The MongoDB Database Tools Documentation](https://www.mongodb.com/docs/database-tools/)
+* [Backup and Restore MongoDB in a Docker Environment](https://dev.to/denisakp/backup-and-restore-mongodb-in-a-docker-environment-1ebb)
 
 volg voor deze opdracht de volgende stappen:
 
