@@ -325,7 +325,7 @@ docker exec mongodb mongodump --out /data/db/backup
 
 _**(Bekijk onderstaande screenshot)**_
 
-<img src="https://github.com/user-attachments/assets/c9a9ae5c-5eb4-4477-bc3c-1c71cb7c8f17" width="850">
+<img src="https://github.com/user-attachments/assets/36234a1d-e82f-4ec0-a805-8f984ed8685c" width="850">
 
 ### Kopieer de back-up op naar je eigen computer
 Nu willen we die backup-map ook op je pc hebben, zodat je het kunt bewaren of ergens anders gebruiken.
@@ -335,9 +335,10 @@ Dit commando kopieert de map **`backup`** uit de container naar je huidige map o
 docker cp mongodb:/data/db/backup ./backup
 ```
 
+
 _**(Bekijk onderstaande screenshot)**_
 
-<img src="https://github.com/user-attachments/assets/d892f2c0-08b4-49a5-a158-cef8fb27f346" width="850">
+<img src="https://github.com/user-attachments/assets/dc043192-7da8-4544-95c0-f0f990de3a75" width="850">
 
 ## Back-up herstellen
 Om een eerder gemaakte back-up terug te zetten, gebruik je **`mongorestore`**.
@@ -351,7 +352,7 @@ docker cp ./backup mongodb:/data/db/restore
 
 _**(Bekijk onderstaande screenshot)**_
 
-<img src="https://github.com/user-attachments/assets/357f2572-7e9e-4326-8d90-77d94a7444aa" width="850">
+<img src="https://github.com/user-attachments/assets/5d176e51-742a-4f2a-a54e-4802dfb21b91" width="850">
 
 ### Zet de back-up terug in MongoDB
 Voer dit commando uit om de back-up terug te zetten.
@@ -361,18 +362,6 @@ docker exec mongodb mongorestore /data/db/restore
 ```
 
 _**(Bekijk onderstaande screenshot)**_
-
-
-
-
-
-
-
-
-
-
-
-
 
 ## Docker Volumes gebruiken
 
