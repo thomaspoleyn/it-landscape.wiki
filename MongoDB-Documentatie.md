@@ -402,24 +402,5 @@ _**(Bekijk onderstaande screenshot)**_
 * [Mongo Express](https://github.com/mongo-express/mongo-express)
 * [NoSQL, MongoDB, Mongo Express, and Docker](https://medium.com/javarevisited/nosql-mongodb-mongo-express-and-docker-d6a4355ff395)
 * [The MongoDB Database Tools Documentation](https://www.mongodb.com/docs/database-tools/)
-
-volg voor deze opdracht de volgende stappen:
-
-    Zoek op hoe je via DockerCompose een MongoDB kan opzetten
-    Start de MongoDB via docker
-    Beheer de MongoDB container via docker commando's
-    doe een bijkomende installatie van beheerssoftware (via docker), om zo de MongoDB te kunnen beheren
-    Documenteer alles op GitHub Wiki
-
-Je documenteert dus jouw opdracht op jouw Github wiki:
-
-    Inleiding tot MongoDB
-    Korte uitleg over MongoDB en de voordelen van een NoSQL database
-    Praktische toepassingen van MongoDB
-    Installatie (met eigen screenshots!)
-    Gedetailleerde instructies voor het starten van een MongoDB container met docker
-    Voorbeelden van docker commando's voor het beheren van een MongoDB container
-    Bijkomendse installatie van een beheerssoftware met behulp van docker (+ het gebruik ervan)
-     Beheer
-    Uitleg van basisbeheersacties zoals het maken van back-ups, schaalbaarheid, ...
-    Gebruik van docker volumes voor persistente opslag
+* [Backup and Restore MongoDB in a Docker Environment ](https://dev.to/denisakp/backup-and-restore-mongodb-in-a-docker-environment-1ebb)
+* [Docker Volume](https://docs.docker.com/reference/cli/docker/volume/)
