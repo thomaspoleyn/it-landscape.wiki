@@ -10,8 +10,21 @@ Een CI/CD-pipeline is een combinatie van continue integratie (CI: Continuous Int
 _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www.testaify.com/blog/a-comprehensive-history-of-cicd)_
 
 
-# Tutorial: Opzetten van een CI/CD pipeline
-## Stap 1:
+# Tutorial: Het opzetten van een CI/CD pipeline
+## Stap 1: Een applicatie kiezen
+Voordat we beginnen met een **CI/CD Pipeline** hebben we natuurlijk een applicatie nodig, 
+In deze tutorial maken we gebruik van een getting-started applicatie uit de officiële Docker Documentatie.
+
+Je kunt de code downloaden op deze link: [Docker Getting Started App](https://github.com/docker/getting-started-app/tree/main)](https://github.com/docker/getting-started-app/tree/main) 
+
+<img src="https://github.com/user-attachments/assets/309697a9-f00b-48a6-b3f1-c62e67b6c5ec" width="650">
+
+> [!NOTE]
+> Voel je zeker vrij om een andere applicatie te gebruiken, zolang je project een Dockerfile bevat kun je dezelfde stappen volgen.
+ 
+
+
+van Clone the [getting-started-app repository](https://github.com/docker/getting-started-app/tree/main)
 
 
 # Bronnen: 
