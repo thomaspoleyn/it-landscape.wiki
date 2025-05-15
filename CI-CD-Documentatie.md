@@ -1,3 +1,5 @@
+![itl-cicd-banner]()
+
 # Wat is CI/CD?
 Een CI/CD-pipeline is een combinatie van continue integratie (CI: Continuous Integration) en continue levering (CD: Continuous Delivery) en bestaat uit een reeks geautomatiseerde stappen die zijn ontworpen om applicatieontwikkeling aanzienlijk te vereenvoudigen.
 
@@ -7,7 +9,7 @@ Lorem ipsum
 ### Voorbeeld
 <img src="https://www.testaify.com/hubfs/CI-CD_Pipeline_2-01.webp" width="850">
 
-_Deze afbeelding is afkomstig van [https://www.servicenow.com/nl/products/devops/what-is-cicd-pipeline.html]_
+_Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www.testaify.com/blog/a-comprehensive-history-of-cicd)_
 
 
 # Last Title
@@ -15,3 +17,4 @@ _Deze afbeelding is afkomstig van [https://www.servicenow.com/nl/products/devops
 
 # Bronnen: 
 * [Wat is een CI/CD-pipeline?](https://www.servicenow.com/nl/products/devops/what-is-cicd-pipeline.html)
+* [A Comprehensive History of CI/CD](https://www.testaify.com/blog/a-comprehensive-history-of-cicd)
