@@ -12,21 +12,25 @@ _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www
 
 # Tutorial: Het opzetten van een CI/CD pipeline
 ## Stap 1: Een applicatie kiezen
-Voordat we beginnen met een **CI/CD Pipeline** hebben we natuurlijk een applicatie nodig, 
+Voordat we beginnen met een **CI/CD Pipeline** hebben we natuurlijk een applicatie nodig. 
 In deze tutorial maken we gebruik van een getting-started applicatie uit de officiële Docker Documentatie.
 
-Je kunt de code downloaden op deze link: [Docker Getting Started App](https://github.com/docker/getting-started-app/tree/main)](https://github.com/docker/getting-started-app/tree/main) 
+Je kunt de code downloaden op deze link: [Docker Getting Started App](https://github.com/docker/getting-started-app/tree/main) 
 
 <img src="https://github.com/user-attachments/assets/309697a9-f00b-48a6-b3f1-c62e67b6c5ec" width="650">
 
 > [!NOTE]
 > Voel je zeker vrij om een andere applicatie te gebruiken, zolang je project een Dockerfile bevat kun je dezelfde stappen volgen.
+
+## Stap 2:
+
+<img src="https://github.com/user-attachments/assets/455191fa-6f7d-4652-b4d2-912041505977" width="650">
+
  
-
-
-van Clone the [getting-started-app repository](https://github.com/docker/getting-started-app/tree/main)
 
 
 # Bronnen: 
 * [Wat is een CI/CD-pipeline?](https://www.servicenow.com/nl/products/devops/what-is-cicd-pipeline.html)
 * [A Comprehensive History of CI/CD](https://www.testaify.com/blog/a-comprehensive-history-of-cicd)
+* [How to build a CI/CD pipeline with GitHub Actions in four simple steps](https://github.blog/enterprise-software/ci-cd/build-ci-cd-pipeline-github-actions-four-steps/)
+* [How to start a CI pipeline with Actions](https://www.youtube.com/watch?v=5MJRtldPOEI&ab_channel=GitHub)
