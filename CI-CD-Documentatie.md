@@ -94,7 +94,7 @@ jobs:
           push-to-registry: true
 ```
 
-> [!IMPORTANT]
+> [!WARNING]
 > Bij `branches` moet de juiste branchnaam staan van je project.
 > 
 
