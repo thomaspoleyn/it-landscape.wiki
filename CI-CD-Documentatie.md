@@ -15,12 +15,12 @@ _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www
 Voordat we beginnen met een **CI/CD Pipeline** hebben we natuurlijk een applicatie nodig. 
 In deze tutorial maken we gebruik van een **getting-started applicatie** uit de officiële (Docker Documentatie)[https://docs.docker.com/get-started/workshop/02_our_app/#prerequisites].
 
-Je kunt de **code downloaden **op deze **link:** [Docker Getting Started App](https://github.com/docker/getting-started-app/tree/main) 
+Je kunt de **code downloaden** op deze **link:** [Docker Getting Started App](https://github.com/docker/getting-started-app/tree/main) 
 
-<img src="https://github.com/user-attachments/assets/309697a9-f00b-48a6-b3f1-c62e6****7b6c5ec" width="850">
+<img src="https://github.com/user-attachments/assets/309697a9-f00b-48a6-b3f1-c62e67b6c5ec" width="850">
 
 > [!NOTE]
-> Voel je zeker vrij om een andere applicatie te gebruiken, zolang je project een Dockerfile bevat kun je dezelfde stappen volgen.
+> Voel je zeker vrij om een andere applicatie te gebruiken, zolang je project een **Dockerfile** bevat kun je dezelfde stappen volgen.
 
 ## Stap 2:
 
