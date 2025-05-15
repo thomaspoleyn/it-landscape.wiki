@@ -1,4 +1,5 @@
-![itl-cicd-banner]()
+![itl-cicd-banner](https://github.com/user-attachments/assets/c004a538-000d-4372-82bc-c2b97f4ebdba)
+
 
 # Wat is CI/CD?
 Een CI/CD-pipeline is een combinatie van continue integratie (CI: Continuous Integration) en continue levering (CD: Continuous Delivery) en bestaat uit een reeks geautomatiseerde stappen die zijn ontworpen om applicatieontwikkeling aanzienlijk te vereenvoudigen.
