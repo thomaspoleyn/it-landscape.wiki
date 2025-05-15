@@ -15,3 +15,5 @@ De doelgroep voor deze documentatie is gericht voor beginners die nog nooit met 
 
 [MongoDB Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/MongoDB-Documentatie)
 
+[CI/CD Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/CI-CD-Documentatie)
+
