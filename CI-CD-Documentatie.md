@@ -37,6 +37,12 @@ Maak een Dockerfile aan in de root folder en het `package.json` staat.
  
 <img src="https://github.com/user-attachments/assets/bafde700-74b5-4374-98b4-97d00ceaadff" width="850">
 
+
+### Plak de Code
+
+<img src="https://github.com/user-attachments/assets/1c15864c-f288-4d11-accf-be81360285cc" width="850">
+
+
 ## Stap 4: 
 Voeg deze code toe aan de 
 
@@ -96,7 +102,12 @@ jobs:
 
 > [!WARNING]
 > Bij `branches` moet de juiste branchnaam staan van je project.
-> 
+
+## Stap 5: Test de applicatie
+
+Klik op de `Re-run` all jobs om de image te testen.
+<img src="https://github.com/user-attachments/assets/313baa38-9bfb-494f-815a-16bb98d38c59" width="850">
+
 
 
 # Bronnen: 
