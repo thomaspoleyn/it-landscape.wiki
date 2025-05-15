@@ -23,7 +23,7 @@ Je kunt de **code downloaden** op deze **link:** [Docker Getting Started App](ht
 > Voel je zeker vrij om een andere applicatie te gebruiken, zolang je project een **Dockerfile** bevat kun je dezelfde stappen volgen.
 
 ## Stap 2: Dockerfile controleren
-Voordat we kunnen builden hebben we een **Dockerfile** nodig.
+Voordat we kunnen builden hebben we een **Dockerfile** nodig.  
 Maak een Dockerfile aan in de root folder en het `package.json` staat.
 
 > [!TIP]
@@ -35,6 +35,68 @@ Maak een Dockerfile aan in de root folder en het `package.json` staat.
 <img src="https://github.com/user-attachments/assets/455191fa-6f7d-4652-b4d2-912041505977" width="850">
 
  
+<img src="https://github.com/user-attachments/assets/bafde700-74b5-4374-98b4-97d00ceaadff" width="850">
+
+## Stap 4: 
+Voeg deze code toe aan de 
+
+```yml
+name: Build and publish Docker image
+
+on:
+  push:
+    branches: ['main'] 
+
+env:
+  REGISTRY: ghcr.io
+  IMAGE_NAME: ${{ github.repository }}
+
+jobs:
+  build-and-push-image:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+      attestations: write
+      id-token: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Log in to GitHub Container Registry
+        uses: docker/login-action@v3
+        with:
+          registry: ${{ env.REGISTRY }}
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Extract metadata (tags, labels)
+        id: meta
+        uses: docker/metadata-action@v5
+        with:
+          images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
+
+      - name: Build and push Docker image
+        id: push
+        uses: docker/build-push-action@v5
+        with:
+          context: ./getting-started-app-main  
+          push: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+
+      - name: Generate artifact attestation
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-name: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
+          subject-digest: ${{ steps.push.outputs.digest }}
+          push-to-registry: true
+```
+
+> [!IMPORTANT]
+> Bij `branches` moet de juiste branchnaam staan van je project.
+> 
 
 
 # Bronnen: 
@@ -43,3 +105,5 @@ Maak een Dockerfile aan in de root folder en het `package.json` staat.
 * [How to build a CI/CD pipeline with GitHub Actions in four simple steps](https://github.blog/enterprise-software/ci-cd/build-ci-cd-pipeline-github-actions-four-steps/)
 * [How to start a CI pipeline with Actions](https://www.youtube.com/watch?v=5MJRtldPOEI&ab_channel=GitHub)
 * [CI/CD Tutorial using GitHub Actions - Automated Testing & Automated Deployments](https://www.youtube.com/watch?v=YLtlz88zrLg&ab_channel=TomShaw)
+* [GitHub Actions Publish Docker Images](https://docs.github.com/en/actions/use-cases-and-examples/publishing-packages/publishing-docker-images#publishing-images-to-github-packages)
+* [How to Create a CI/CD Pipeline with Docker](https://medium.com/@haroldfinch01/how-to-create-a-ci-cd-pipeline-with-docker-6d42509e37f6)
