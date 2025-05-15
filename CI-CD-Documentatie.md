@@ -13,7 +13,7 @@ _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www
 # Tutorial: Het opzetten van een CI/CD pipeline
 ## Stap 1: Een applicatie kiezen
 Voordat we beginnen met een **CI/CD Pipeline** hebben we natuurlijk een applicatie nodig. 
-In deze tutorial maken we gebruik van een **getting-started applicatie** uit de officiële (Docker Documentatie)[https://docs.docker.com/get-started/workshop/02_our_app/#prerequisites].
+In deze tutorial maken we gebruik van een **getting-started applicatie** uit de officiële [Docker Documentatie](https://docs.docker.com/get-started/workshop/02_our_app/#prerequisites).
 
 Je kunt de **code downloaden** op deze **link:** [Docker Getting Started App](https://github.com/docker/getting-started-app/tree/main) 
 
@@ -22,7 +22,15 @@ Je kunt de **code downloaden** op deze **link:** [Docker Getting Started App](ht
 > [!NOTE]
 > Voel je zeker vrij om een andere applicatie te gebruiken, zolang je project een **Dockerfile** bevat kun je dezelfde stappen volgen.
 
-## Stap 2:
+## Stap 2: Dockerfile controleren
+Voordat we kunnen builden hebben we een **Dockerfile** nodig.
+Maak een Dockerfile aan in de root folder en het `package.json` staat.
+
+> [!TIP]
+> Wil je meer weten hoe een Dockerfile in elkaar zit? Lees dan zeker mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
+
+
+## Stap 3: GitHub Actions CI/CD workflow instellen
 
 <img src="https://github.com/user-attachments/assets/455191fa-6f7d-4652-b4d2-912041505977" width="850">
 
@@ -34,3 +42,4 @@ Je kunt de **code downloaden** op deze **link:** [Docker Getting Started App](ht
 * [A Comprehensive History of CI/CD](https://www.testaify.com/blog/a-comprehensive-history-of-cicd)
 * [How to build a CI/CD pipeline with GitHub Actions in four simple steps](https://github.blog/enterprise-software/ci-cd/build-ci-cd-pipeline-github-actions-four-steps/)
 * [How to start a CI pipeline with Actions](https://www.youtube.com/watch?v=5MJRtldPOEI&ab_channel=GitHub)
+* [CI/CD Tutorial using GitHub Actions - Automated Testing & Automated Deployments](https://www.youtube.com/watch?v=YLtlz88zrLg&ab_channel=TomShaw)
