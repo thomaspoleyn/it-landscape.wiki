@@ -1,4 +1,4 @@
-![itl-cicd-banner](https://github.com/user-attachments/assets/5d9b7408-6f00-4568-b224-59cb564eb40f)
+![itl-cicd-banner](https://github.com/user-attachments/assets/047b32ed-bf34-4f37-8963-242eee913d46)
 
 
 # Wat is CI/CD?
