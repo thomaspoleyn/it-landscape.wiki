@@ -8,7 +8,7 @@ Hier moet nog tekst komen.
 Hier moet nog tekst komen.
 
 ### Een visuele grafiek van het CI/CD proces
-<img src="https://www.testaify.com/hubfs/CI-CD_Pipeline_2-01.webp" width="750">
+<img src="https://www.testaify.com/hubfs/CI-CD_Pipeline_2-01.webp" width="650">
 
 _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www.testaify.com/blog/a-comprehensive-history-of-cicd)_
 
