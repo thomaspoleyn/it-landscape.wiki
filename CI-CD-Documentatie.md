@@ -2,28 +2,20 @@
 
 
 # Wat is CI/CD?
-In de traditionele manier van werken wordt de code eerst gebuild, daarna getest en pas als laatste gedeployed naar een server.
-
-Dit proces is traag en omslachtig. Stel: het developmentteam levert de code aan, de build wordt gemaakt, en daarna begint de testfase.  
-Dan ontdekt Daan van Quality Assurance toch nog een fout in de test fase. Het gevolg? Het developmentteam raakt gefrustreerd omdat de bug pas zo laat wordt opgemerkt. Soms moeten ze zelfs helemaal opnieuw beginnen.
-
-Dit soort progressen leidt tot vertragingen, inefficëntie, tijdverspilling en te late feedback.
+Hier moet nog tekst komen.
 
 ## De oplossing: CI/CD 🔁
+Hier moet nog tekst komen.
 
-CI/CD zorgt ervoor dat Software development een continu proces wordt in de plaats van dat aanpassingen op het einde van het project gebeurt.  
-Het maakt projecten flexibeler, efficiënter en productiever. 
-
-
-### Voorbeeld
+### Een visuele grafiek van het CI/CD proces
 <img src="https://www.testaify.com/hubfs/CI-CD_Pipeline_2-01.webp" width="650">
 
 _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www.testaify.com/blog/a-comprehensive-history-of-cicd)_
 
 # Voordelen van CI/CD
 * Snellere feedback
-* Automatersing
-* Flexilibteit 
+* Automatisering
+* Flexibiliteit
 
 # Tutorial: Het opzetten van een CI/CD pipeline
 ## Stap 1: Een applicatie kiezen
