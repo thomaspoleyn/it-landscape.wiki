@@ -2,17 +2,29 @@
 
 
 # Wat is CI/CD?
-Hier moet nog tekst komen.
+Stel je voor: een team van developers werkt samen aan een applicatie. Na maanden coderen is het eindelijk tijd om de applicatie te testen en te deployen naar de server. Maar dan… Daantje van Quality Assurance vindt toch nog fouten in de code. De developers raken gefrustreerd, want ze moeten opnieuw tijd steken in het oplossen van bugs, het opnieuw testen én het opnieuw deployen van de applicatie.
+
+Dit is een typisch voorbeeld van hoe softwareontwikkeling er vroeger vaak uitzag: handmatig testen, vertragingen, en frustratie bij elk probleem dat opduikt vlak voor oplevering.
 
 ## De oplossing: CI/CD 🔁
-Hier moet nog tekst komen.
+Gelukkig is daar de laatste jaren veel in veranderd. Sinds ongeveer 2010 zijn er krachtige tools ontwikkeld die dit proces sterk vereenvoudigen en automatiseren. Deze tools vallen onder **CI/CD**, wat staat voor:
+
+### Continous Intergration (CI)
+**Continuous Integration** is de eerste pijler van **CI/CD**. Hierbij draait het om het automatisch integreren van codewijzigingen in een gedeelde codebase, bijvoorbeeld op een platform zoals **Git**. Telkens wanneer een developer nieuwe code toevoegt, wordt automatisch een build gestart en worden tests uitgevoerd.
+
+Het doel? Fouten zo snel mogelijk opsporen en zorgen dat de code stabiel blijft, ook al werken meerdere developers tegelijk aan het project.
+
+### Continous Deployment (CD)
+**Continuous Deployment** bouwt verder op **CI**. Zodra de code met succes is gebouwd en getest, wordt die automatisch gedeployed naar een staging of testing. Daardoor belanden nieuwe features of fixes sneller bij de eindgebruiker, zonder manuele tussenkomst.
+
+Met **CD** hoeft een team dus niet meer te wachten tot een geplande release: werkende code wordt meteen live gezet zodra die door alle tests komt.
 
 ### Een visuele grafiek van het CI/CD proces
 <img src="https://www.testaify.com/hubfs/CI-CD_Pipeline_2-01.webp" width="650">
 
 _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www.testaify.com/blog/a-comprehensive-history-of-cicd)_
 
-# Voordelen van CI/CD
+# Belangrijke voordelen van CI/CD
 * Snellere feedback
 * Automatisering
 * Flexibiliteit
