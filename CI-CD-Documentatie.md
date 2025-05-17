@@ -8,7 +8,7 @@ Hier moet nog tekst komen.
 Hier moet nog tekst komen.
 
 ### Een visuele grafiek van het CI/CD proces
-<img src="https://www.testaify.com/hubfs/CI-CD_Pipeline_2-01.webp" width="650">
+<img src="https://www.testaify.com/hubfs/CI-CD_Pipeline_2-01.webp" width="750">
 
 _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www.testaify.com/blog/a-comprehensive-history-of-cicd)_
 
@@ -163,7 +163,7 @@ _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/a752ab39-389f-4f79-bfb0-1963576c46a4" width="850">
 
-## Stap 5: Test de applicatie
+## Stap 4: Test de applicatie
 De laatste stap is het uitvoeren van een test op onze workflow.
 
 ### Workflow vinden in GitHub Actions
