@@ -138,6 +138,17 @@ jobs:
 > Bij `branches` moet de juiste branchnaam staan van je project.  
 > Als jouw project zich op een andere branch bevindt (bv. `main` of `dev`), pas dit dan aan.
 
+### Hoe zit deze workflow configuratie nu inelkaar?
+Hier moet nog tekst komen.
+
+Wanneer je op de groene knop `commit changes` klikt zie je een venster op je scherm komen.
+Dit venster vraagt vraagt op welke branch deze workflow mag configureerd op worden en hoe je commit message en description hiervan wilt omschrijven.
+Als je klaar bent mag je dan weer op de groene knop in het venster op commit changes klikken die ik in het geel heb aangeduid. 
+
+_**(Bekijk onderstaande screenshot)**_
+
+<img src="https://github.com/user-attachments/assets/a752ab39-389f-4f79-bfb0-1963576c46a4" width="850">
+
 ## Stap 5: Test de applicatie
 
 Klik op de `Re-run` all jobs om de image te testen.
