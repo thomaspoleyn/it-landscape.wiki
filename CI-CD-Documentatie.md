@@ -7,7 +7,7 @@ Stel je voor: een team van developers werkt samen aan een applicatie. Na maanden
 Dit is een typisch voorbeeld van hoe softwareontwikkeling er vroeger vaak uitzag: handmatig testen, vertragingen, en frustratie bij elk probleem dat opduikt vlak voor oplevering.
 
 ## De oplossing: CI/CD 🔁
-Gelukkig is daar de laatste jaren veel in veranderd. Sinds ongeveer 2010 zijn er krachtige tools ontwikkeld die dit proces sterk vereenvoudigen en automatiseren. Deze tools vallen onder **CI/CD**, wat staat voor:
+Gelukkig is daar de laatste jaren veel in veranderd. Sinds ongeveer **2010** zijn er krachtige tools ontwikkeld die dit proces sterk vereenvoudigen en automatiseren. Deze tools vallen onder **CI/CD**, wat staat voor:
 
 ### Continous Intergration (CI)
 **Continuous Integration** is de eerste pijler van **CI/CD**. Hierbij draait het om het automatisch integreren van codewijzigingen in een gedeelde codebase, bijvoorbeeld op een platform zoals **Git**. Telkens wanneer een developer nieuwe code toevoegt, wordt automatisch een build gestart en worden tests uitgevoerd.
@@ -26,9 +26,9 @@ Werkende code wordt meteen live gezet zodra die door alle tests komt.
 _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www.testaify.com/blog/a-comprehensive-history-of-cicd)_
 
 # Belangrijke voordelen van CI/CD
-* Snellere feedback
-* Automatisering
-* Flexibiliteit
+* **Verbert de samenwerking:**
+* **Maxiliseert automatisering en Efficentie:**
+* **Vroegtijdige feedback:**
 
 # Tutorial: Het opzetten van een CI/CD pipeline
 ## Stap 1: Een applicatie kiezen
