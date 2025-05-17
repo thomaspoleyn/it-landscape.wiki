@@ -159,11 +159,16 @@ _**(Bekijk onderstaande screenshot)**_
 <img src="https://github.com/user-attachments/assets/a752ab39-389f-4f79-bfb0-1963576c46a4" width="850">
 
 ## Stap 5: Test de applicatie
-De laatste stap is het uitvoeren van een test op onze workflow. 
+De laatste stap is het uitvoeren van een test op onze workflow.
+
+### Workflow vinden in GitHub Actions
+ 
 Ga terug naar het **GitHub Actions** tabblad in je repository, je ziet hier de aangemaakte workflow staan.
 Klik dan op workflow om de details te bekijken.
 
 <img src="https://github.com/user-attachments/assets/7230e0ff-6307-4d24-8367-2544d2a6eb84" width="850">
+
+### Workflow opnieuw uitvoeren
 
 Klik vervolgens op `Re-run all jobs` om de workflow opnieuw te starten en de Docker image te testen.
 
@@ -172,6 +177,8 @@ _**(Bekijk onderstaande screenshots)**_
 <img src="https://github.com/user-attachments/assets/313baa38-9bfb-494f-815a-16bb98d38c59" width="850">
 
 <img src="https://github.com/user-attachments/assets/dc1302e0-d2b7-47ee-a780-41f27a9613e5" width="850">
+
+### Jobs en taken volgen
 
 Onder het knopje jobs kun je de verschillende taken volgen die in de configuratie zijn ingesteld.
 Zo je zie je welke stappen worden uitgevoerd tijdens het builden en deployen van de **Docker** image.
