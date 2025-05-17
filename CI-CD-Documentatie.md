@@ -56,6 +56,7 @@ _**(Bekijk onderstaande screenshot)**_
 > Lees dan zeker mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
 
 ## Stap 3: GitHub Actions CI/CD workflow instellen
+### Terug naar GitHub Actions tabblad
 De volgende stap is om  een **CI/CD Pipeline** in te stellen met behulp van **GitHub Actions**.   
 Hiervoor keren we terug naar onze eigen **GitHub** Repository en klikken we op het tabblad `actions`.  
 
@@ -63,18 +64,22 @@ _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/455191fa-6f7d-4652-b4d2-912041505977" width="850">
 
-We komen nu terecht op de pagina waar je workflows kunt beheren. Voor deze tutorial gaan we onze eigen workflow instellen. 
+### Een eigen workflow aanmaken
+
+We komen nu terecht op de pagina waar je workflows kunt beheren. Voor deze tutorial gaan we onze eigen workflow instellen.   
 Klik hiervoor op de optie `set up a workflow yourself`.
 
 _**(Bekijk onderstaande screenshot)**_
  
 <img src="https://github.com/user-attachments/assets/bafde700-74b5-4374-98b4-97d00ceaadff" width="850">
 
-Daarna opent zich een editor waarin je je eigen YAML-configuratie kunt plakken.
+Daarna opent zich een editor waarin je je eigen YAML configuratie kunt plakken.
 
 _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/1c15864c-f288-4d11-accf-be81360285cc" width="850">
+
+### Workflow code toevoegen
 
 Plak daar de onderstaande workflow-code.
 Deze code komt van de [**GitHub Actions** Documentatie](https://docs.github.com/en/actions/use-cases-and-examples/publishing-packages/publishing-docker-images#publishing-images-to-github-packages)
@@ -138,7 +143,7 @@ jobs:
 > Bij `branches` moet de juiste branchnaam staan van je project.  
 > Als jouw project zich op een andere branch bevindt (bv. `main` of `dev`), pas dit dan aan.
 
-### Hoe zit deze workflowconfiguratie in elkaar?
+### Hoe zit deze workflow configuratie in elkaar?
 Hier moet nog tekst komen.
 
 ### Workflow opslaan
