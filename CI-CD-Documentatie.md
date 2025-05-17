@@ -31,7 +31,7 @@ Kloon deze repository naar je eigen **GitHub** Repository of download de code al
 > Voel je zeker vrij om een andere applicatie te gebruiken,   
 zolang je project een **Dockerfile** bevat kun je dezelfde stappen volgen.
 
-## Stap 2: Dockerfile controleren
+## Stap 2: Dockerfile opzetten
 Voordat we de applicatie kunnen builden, hebben we een **Dockerfile** nodig.  
 Maak een **Dockerfile** aan en zorg ervoor dat deze zich in de `root` folder bevindt, dezelfde map waar ook de `package.json` file staat.
 
@@ -47,25 +47,32 @@ EXPOSE 3000
 ```
 
 > [!TIP]
-> Wil je meer weten hoe een Dockerfile in elkaar zit?   
+> Wil je meer weten hoe een **Dockerfile** in elkaar zit?   
 > Lees dan zeker mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
 
-
 ## Stap 3: GitHub Actions CI/CD workflow instellen
+De volgende stap is om  een**CI/CD Pipeline** in te stellen met behulp van **GitHub Actions**. 
+Hiervoor keren we terug naar onze eigen **GitHub** Repository en klikken we op het tabblad `actions`.  
+
+_**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/455191fa-6f7d-4652-b4d2-912041505977" width="850">
 
+We komen nu terehct op de pagina waar je workflows kunt beheren.
+Voor deze tutorial gaan we onze eigen workflow instellen. 
+Klik hiervoor op de optie `set up a workflow yourself`
+
+_**(Bekijk onderstaande screenshot)**_
  
 <img src="https://github.com/user-attachments/assets/bafde700-74b5-4374-98b4-97d00ceaadff" width="850">
 
+Daarna opent zich een editor waarin je je eigen YAML-configuratie kunt plakken.
 
-### Plak de Code
+_**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/1c15864c-f288-4d11-accf-be81360285cc" width="850">
 
-
-## Stap 4: 
-Voeg deze code toe aan de 
+Plak daar de onderstaande workflow-code.
 
 ```yml
 name: Build and publish Docker image
@@ -122,14 +129,23 @@ jobs:
 ```
 
 > [!WARNING]
+> **Let op!**
 > Bij `branches` moet de juiste branchnaam staan van je project.
+> Als jouw project zich op een andere branch bevindt (bv. `main` of `dev`), pas dit dan aan.
+
+
 
 ## Stap 5: Test de applicatie
 
 Klik op de `Re-run` all jobs om de image te testen.
+
+_**(Bekijk onderstaande screenshot)**_
+
 <img src="https://github.com/user-attachments/assets/313baa38-9bfb-494f-815a-16bb98d38c59" width="850">
 
 
+> [!TIP]
+> GitHub heeft een eigen extensie van Actions waarbij je in VS Code ook workflows kan beheren.
 
 # Bronnen: 
 * [Wat is een CI/CD-pipeline?](https://www.servicenow.com/nl/products/devops/what-is-cicd-pipeline.html)
