@@ -32,11 +32,21 @@ Kloon deze repository naar je eigen **GitHub** Repository of download de code al
 zolang je project een **Dockerfile** bevat kun je dezelfde stappen volgen.
 
 ## Stap 2: Dockerfile controleren
-Voordat we kunnen builden hebben we een **Dockerfile** nodig.  
-Maak een Dockerfile aan in de root folder en het `package.json` staat.
+Voordat we de applicatie kunnen builden, hebben we een **Dockerfile** nodig.  
+Maak een **Dockerfile** aan en zorg ervoor dat deze zich in de `root` folder bevindt, dezelfde map waar ook de `package.json` file staat.
+
+```Dockerfile
+FROM node:lts-alpine
+WORKDIR /app
+COPY . .
+RUN yarn install --production
+CMD ["node", "src/index.js"]
+EXPOSE 3000
+```
 
 > [!TIP]
-> Wil je meer weten hoe een Dockerfile in elkaar zit? Lees dan zeker mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
+> Wil je meer weten hoe een Dockerfile in elkaar zit? 
+> Lees dan zeker mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
 
 
 ## Stap 3: GitHub Actions CI/CD workflow instellen
