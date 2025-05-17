@@ -35,6 +35,10 @@ zolang je project een **Dockerfile** bevat kun je dezelfde stappen volgen.
 Voordat we de applicatie kunnen builden, hebben we een **Dockerfile** nodig.  
 Maak een **Dockerfile** aan en zorg ervoor dat deze zich in de `root` folder bevindt, dezelfde map waar ook de `package.json` file staat.
 
+_**(Bekijk onderstaande screenshot)**_
+
+<img src="https://github.com/user-attachments/assets/c374bd68-6b81-4a02-aad8-12592e9224bd" width="850">
+
 Kopieer de onderstaande code en plak deze in de **Dockerfile**:
 
 ```Dockerfile
