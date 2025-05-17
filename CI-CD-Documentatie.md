@@ -138,12 +138,16 @@ jobs:
 > Bij `branches` moet de juiste branchnaam staan van je project.  
 > Als jouw project zich op een andere branch bevindt (bv. `main` of `dev`), pas dit dan aan.
 
-### Hoe zit deze workflow configuratie nu inelkaar?
+### Hoe zit deze workflowconfiguratie in elkaar?
 Hier moet nog tekst komen.
 
-Wanneer je op de groene knop `commit changes` klikt zie je een venster op je scherm komen.
-Dit venster vraagt vraagt op welke branch deze workflow mag configureerd op worden en hoe je commit message en description hiervan wilt omschrijven.
-Als je klaar bent mag je dan weer op de groene knop in het venster op commit changes klikken die ik in het geel heb aangeduid. 
+### Workflow opslaan
+Wanneer je rechtsboven op de groene knop `commit changes` klikt, verschijnt er een venster waarin je:
+* De commit message en de description.
+* De branch waarop je de workflow wilt opslaan.
+
+Voor deze tutorial werken op de `main` branch, dus zorg dat deze juist ingesteld staat.
+Klik vervolgens op de groene knop 'Commit changes' om de workflow op te slaan. 
 
 _**(Bekijk onderstaande screenshot)**_
 
