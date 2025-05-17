@@ -144,7 +144,12 @@ jobs:
 > Als jouw project zich op een andere branch bevindt (bv. `main` of `dev`), pas dit dan aan.
 
 ### Hoe zit deze workflow configuratie in elkaar?
-Hier moet nog tekst komen.
+* **`name`** Dit is de naam van de workflow. 
+* **`on`** Hiermee geef je aan wanneer de workflow getriggerd wordt. In deze tutorial wordt de workflow uitgevoerd bij een push naar de repository.
+* **`jobs`** Definieert welke jobs/taken die moeten uitgevoerd worden. 
+* **`runs-on`** Specificeert op welke virtuele machine de job draait. In dit voorbeeld is dat `ubuntu-latest`. 
+* **`permissions`** Hier worden de benodigde rechten ingesteld voor de job, zoals lezen en schrijven voor packages.
+* **`steps`** Geeft de verschillende stappen aan die binnen de job uitgevoerd worden.
 
 ### Workflow opslaan
 Wanneer je rechtsboven op de groene knop `commit changes` klikt, verschijnt er een venster waarin je:
