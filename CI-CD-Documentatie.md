@@ -2,19 +2,28 @@
 
 
 # Wat is CI/CD?
-Een CI/CD-pipeline is een combinatie van continue integratie (CI: Continuous Integration) en continue levering (CD: Continuous Delivery) en bestaat uit een reeks geautomatiseerde stappen die zijn ontworpen om applicatieontwikkeling aanzienlijk te vereenvoudigen.
+In de traditionele manier van werken wordt de code eerst gebuild, daarna getest en pas als laatste gedeployed naar een server.
+
+Dit proces is traag en omslachtig. Stel: het developmentteam levert de code aan, de build wordt gemaakt, en daarna begint de testfase.  
+Dan ontdekt Daan van Quality Assurance toch nog een fout in de test fase. Het gevolg? Het developmentteam raakt gefrustreerd omdat de bug pas zo laat wordt opgemerkt. Soms moeten ze zelfs helemaal opnieuw beginnen.
+
+Dit soort progressen leidt tot vertragingen, inefficëntie, tijdverspilling en te late feedback.
+
+## De oplossing: CI/CD 🔁
+
+CI/CD zorgt ervoor dat Software development een continu proces wordt in de plaats van dat aanpassingen op het einde van het project gebeurt.  
+Het maakt projecten flexibeler, efficiënter en productiever. 
 
 
-## De oplossing: CI/CD 🔁 
 ### Voorbeeld
 <img src="https://www.testaify.com/hubfs/CI-CD_Pipeline_2-01.webp" width="650">
 
 _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www.testaify.com/blog/a-comprehensive-history-of-cicd)_
 
 # Voordelen van CI/CD
-* Case 1
-* Case 2 
-* Case 3
+* Snellere feedback
+* Automatersing
+* Flexilibteit 
 
 # Tutorial: Het opzetten van een CI/CD pipeline
 ## Stap 1: Een applicatie kiezen
@@ -125,3 +134,4 @@ Klik op de `Re-run` all jobs om de image te testen.
 * [CI/CD Tutorial using GitHub Actions - Automated Testing & Automated Deployments](https://www.youtube.com/watch?v=YLtlz88zrLg&ab_channel=TomShaw)
 * [GitHub Actions Publish Docker Images](https://docs.github.com/en/actions/use-cases-and-examples/publishing-packages/publishing-docker-images#publishing-images-to-github-packages)
 * [How to Create a CI/CD Pipeline with Docker](https://medium.com/@haroldfinch01/how-to-create-a-ci-cd-pipeline-with-docker-6d42509e37f6)
+* [DevOps CI/CD Explained in 100 Seconds](https://www.youtube.com/watch?v=scEDHsr3APg&ab_channel=Fireship)
