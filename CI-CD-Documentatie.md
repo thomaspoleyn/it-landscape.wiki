@@ -77,7 +77,7 @@ _**(Bekijk onderstaande screenshot)**_
 <img src="https://github.com/user-attachments/assets/1c15864c-f288-4d11-accf-be81360285cc" width="850">
 
 Plak daar de onderstaande workflow-code.
-Deze code komt van de (**GitHub Actions** Documentatie)[https://docs.github.com/en/actions/use-cases-and-examples/publishing-packages/publishing-docker-images#publishing-images-to-github-packages]
+Deze code komt van de [**GitHub Actions** Documentatie](https://docs.github.com/en/actions/use-cases-and-examples/publishing-packages/publishing-docker-images#publishing-images-to-github-packages)
 
 ```yml
 name: Build and publish Docker image
