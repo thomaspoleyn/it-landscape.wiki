@@ -170,7 +170,7 @@ Klik dan op workflow om de details te bekijken.
 
 ### Workflow opnieuw uitvoeren
 
-Klik vervolgens op `Re-run all jobs` om de workflow opnieuw te starten en de Docker image te testen.
+Klik vervolgens op `Re-run all jobs` om de workflow opnieuw te starten en de** Docker** image te testen.
 
 _**(Bekijk onderstaande screenshots)**_
 
@@ -186,7 +186,7 @@ Zo je zie je welke stappen worden uitgevoerd tijdens het builden en deployen van
 <img src="https://github.com/user-attachments/assets/3d7f26af-2705-41fe-bf84-7fa8fa97af73" width="850">
 
 > [!TIP]
-> GitHub heeft een eigen extensie voor Actions waarmee je workflows direct in VS Code kunt beheren
+> **GitHub** heeft een eigen extensie voor **Actions** waarmee je workflows direct in **VS Code** kunt beheren
 
 # Bronnen: 
 * [Wat is een CI/CD-pipeline?](https://www.servicenow.com/nl/products/devops/what-is-cicd-pipeline.html)
