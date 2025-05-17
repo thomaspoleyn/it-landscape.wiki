@@ -154,6 +154,11 @@ _**(Bekijk onderstaande screenshot)**_
 <img src="https://github.com/user-attachments/assets/a752ab39-389f-4f79-bfb0-1963576c46a4" width="850">
 
 ## Stap 5: Test de applicatie
+Nu volgt de laaste stap en dat is nu onze workflow eens uittesten. 
+Ga terug naar naar de **GitHub Actions** tabblad, je ziet nu onze workflow daar staan.
+Klik dan op aangemaakte 
+
+<img src="https://github.com/user-attachments/assets/7230e0ff-6307-4d24-8367-2544d2a6eb84" width="850">
 
 Klik op de `Re-run` all jobs om de image te testen.
 
