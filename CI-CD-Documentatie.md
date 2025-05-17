@@ -5,11 +5,16 @@
 Een CI/CD-pipeline is een combinatie van continue integratie (CI: Continuous Integration) en continue levering (CD: Continuous Delivery) en bestaat uit een reeks geautomatiseerde stappen die zijn ontworpen om applicatieontwikkeling aanzienlijk te vereenvoudigen.
 
 
+## De oplossing: CI/CD 🔁 
 ### Voorbeeld
 <img src="https://www.testaify.com/hubfs/CI-CD_Pipeline_2-01.webp" width="650">
 
 _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www.testaify.com/blog/a-comprehensive-history-of-cicd)_
 
+# Voordelen van CI/CD
+* Case 1
+* Case 2 
+* Case 3
 
 # Tutorial: Het opzetten van een CI/CD pipeline
 ## Stap 1: Een applicatie kiezen
