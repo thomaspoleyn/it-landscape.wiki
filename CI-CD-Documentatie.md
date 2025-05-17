@@ -147,28 +147,34 @@ Wanneer je rechtsboven op de groene knop `commit changes` klikt, verschijnt er e
 * De branch waarop je de workflow wilt opslaan.
 
 Voor deze tutorial werken op de `main` branch, dus zorg dat deze juist ingesteld staat.
-Klik vervolgens op de groene knop 'Commit changes' om de workflow op te slaan. 
+Klik vervolgens op de groene knop `Commit changes` om de workflow op te slaan. 
 
 _**(Bekijk onderstaande screenshot)**_
 
 <img src="https://github.com/user-attachments/assets/a752ab39-389f-4f79-bfb0-1963576c46a4" width="850">
 
 ## Stap 5: Test de applicatie
-Nu volgt de laaste stap en dat is nu onze workflow eens uittesten. 
-Ga terug naar naar de **GitHub Actions** tabblad, je ziet nu onze workflow daar staan.
-Klik dan op aangemaakte 
+De laatste stap is het uitvoeren van een test op onze workflow. 
+Ga terug naar het **GitHub Actions** tabblad in je repository, je ziet hier de aangemaakte workflow staan.
+Klik dan op workflow om de details te bekijken.
 
 <img src="https://github.com/user-attachments/assets/7230e0ff-6307-4d24-8367-2544d2a6eb84" width="850">
 
-Klik op de `Re-run` all jobs om de image te testen.
+Klik vervolgens op `Re-run all jobs` om de workflow opnieuw te starten en de Docker image te testen.
 
-_**(Bekijk onderstaande screenshot)**_
+_**(Bekijk onderstaande screenshots)**_
 
 <img src="https://github.com/user-attachments/assets/313baa38-9bfb-494f-815a-16bb98d38c59" width="850">
 
+<img src="https://github.com/user-attachments/assets/dc1302e0-d2b7-47ee-a780-41f27a9613e5" width="850">
+
+Onder het knopje jobs kun je de verschillende taken volgen die in de configuratie zijn ingesteld.
+Zo je zie je welke stappen worden uitgevoerd tijdens het builden en deployen van de **Docker** image.
+
+<img src="https://github.com/user-attachments/assets/3d7f26af-2705-41fe-bf84-7fa8fa97af73" width="850">
 
 > [!TIP]
-> GitHub heeft een eigen extensie van Actions waarbij je in VS Code ook workflows kan beheren.
+> GitHub heeft een eigen extensie voor Actions waarmee je workflows direct in VS Code kunt beheren
 
 # Bronnen: 
 * [Wat is een CI/CD-pipeline?](https://www.servicenow.com/nl/products/devops/what-is-cicd-pipeline.html)
