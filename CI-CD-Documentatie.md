@@ -73,7 +73,7 @@ _**(Bekijk onderstaande screenshot)**_
  
 <img src="https://github.com/user-attachments/assets/bafde700-74b5-4374-98b4-97d00ceaadff" width="850">
 
-Daarna opent zich een editor waarin je je eigen YAML configuratie kunt plakken.
+Daarna opent zich een editor waarin je je eigen YAML configuratie in kunt stellen.
 
 _**(Bekijk onderstaande screenshot)**_
 
