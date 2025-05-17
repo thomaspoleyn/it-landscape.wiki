@@ -56,7 +56,7 @@ _**(Bekijk onderstaande screenshot)**_
 > Lees dan zeker mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
 
 ## Stap 3: GitHub Actions CI/CD workflow instellen
-De volgende stap is om  een**CI/CD Pipeline** in te stellen met behulp van **GitHub Actions**. 
+De volgende stap is om  een **CI/CD Pipeline** in te stellen met behulp van **GitHub Actions**. 
 Hiervoor keren we terug naar onze eigen **GitHub** Repository en klikken we op het tabblad `actions`.  
 
 _**(Bekijk onderstaande screenshot)**_
