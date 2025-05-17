@@ -26,7 +26,7 @@ Werkende code wordt meteen live gezet zodra die door alle tests komt.
 _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www.testaify.com/blog/a-comprehensive-history-of-cicd)_
 
 # Belangrijke voordelen van CI/CD
-* **Verbert de samenwerking:**
+* **verbeterd de samenwerking:**
 * **Maxiliseert automatisering en Efficentie:**
 * **Vroegtijdige feedback:**
 
