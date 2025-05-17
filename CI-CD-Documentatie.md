@@ -17,7 +17,8 @@ Het doel? Fouten zo snel mogelijk opsporen en zorgen dat de code stabiel blijft,
 ### Continous Deployment (CD)
 **Continuous Deployment** bouwt verder op **CI**. Zodra de code met succes is gebouwd en getest, wordt die automatisch gedeployed naar een staging of testing. Daardoor belanden nieuwe features of fixes sneller bij de eindgebruiker, zonder manuele tussenkomst.
 
-Met **CD** hoeft een team dus niet meer te wachten tot een geplande release: werkende code wordt meteen live gezet zodra die door alle tests komt.
+Met **CD** hoeft een team dus niet meer te wachten tot een geplande release. 
+Werkende code wordt meteen live gezet zodra die door alle tests komt.
 
 ### Een visuele grafiek van het CI/CD proces
 <img src="https://www.testaify.com/hubfs/CI-CD_Pipeline_2-01.webp" width="650">
