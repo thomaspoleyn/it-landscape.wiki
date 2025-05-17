@@ -13,7 +13,7 @@ _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www
 
 # Tutorial: Het opzetten van een CI/CD pipeline
 ## Stap 1: Een applicatie kiezen
-Voordat we beginnen met een **CI/CD Pipeline** hebben we natuurlijk een applicatie nodig. 
+Voordat we beginnen met een **CI/CD Pipeline** hebben we natuurlijk een applicatie nodig.   
 In deze tutorial maken we gebruik van een **getting-started applicatie** uit de officiële [Docker Documentatie](https://docs.docker.com/get-started/workshop/02_our_app/#prerequisites).
 
 Je kunt de **code downloaden** op deze **link:** [Docker Getting Started App](https://github.com/docker/getting-started-app/tree/main) 
