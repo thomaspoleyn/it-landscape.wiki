@@ -188,7 +188,19 @@ _**(Bekijk onderstaande screenshots)**_
 Onder het knopje jobs kun je de verschillende taken volgen die in de configuratie zijn ingesteld.
 Zo je zie je welke stappen worden uitgevoerd tijdens het builden en deployen van de **Docker** image.
 
+_**(Bekijk onderstaande screenshot)**_
+
 <img src="https://github.com/user-attachments/assets/3d7f26af-2705-41fe-bf84-7fa8fa97af73" width="850">
+
+### Package bekijken en gebruiken
+Na een succesvolle build wordt automatisch een **Docker** package aangemaakt in je repository.  
+Je vindt dit terug in het Packages overzicht in je repository.
+
+_**(Bekijk onderstaande screenshots)**_
+
+<img src="https://github.com/user-attachments/assets/44ac4d2e-aaa9-4b57-8c3d-25feb53ddbc6" width="850">
+
+<img src="https://github.com/user-attachments/assets/d83f169f-f69a-4009-970f-41e6d4e65c12" width="850">
 
 > [!TIP]
 > **GitHub** heeft een eigen extensie voor **Actions** waarmee je workflows direct in **VS Code** kunt beheren.
@@ -202,3 +214,4 @@ Zo je zie je welke stappen worden uitgevoerd tijdens het builden en deployen van
 * [GitHub Actions Publish Docker Images](https://docs.github.com/en/actions/use-cases-and-examples/publishing-packages/publishing-docker-images#publishing-images-to-github-packages)
 * [How to Create a CI/CD Pipeline with Docker](https://medium.com/@haroldfinch01/how-to-create-a-ci-cd-pipeline-with-docker-6d42509e37f6)
 * [DevOps CI/CD Explained in 100 Seconds](https://www.youtube.com/watch?v=scEDHsr3APg&ab_channel=Fireship)
+* [Viewing packages](https://docs.github.com/en/packages/learn-github-packages/viewing-packages)
