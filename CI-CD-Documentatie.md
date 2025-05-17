@@ -35,6 +35,8 @@ zolang je project een **Dockerfile** bevat kun je dezelfde stappen volgen.
 Voordat we de applicatie kunnen builden, hebben we een **Dockerfile** nodig.  
 Maak een **Dockerfile** aan en zorg ervoor dat deze zich in de `root` folder bevindt, dezelfde map waar ook de `package.json` file staat.
 
+Kopieer de onderstaande code en plak deze in de **Dockerfile**:
+
 ```Dockerfile
 FROM node:lts-alpine
 WORKDIR /app
@@ -45,7 +47,7 @@ EXPOSE 3000
 ```
 
 > [!TIP]
-> Wil je meer weten hoe een Dockerfile in elkaar zit? 
+> Wil je meer weten hoe een Dockerfile in elkaar zit?   
 > Lees dan zeker mijn [Docker Documentatie](https://github.com/thomaspoleyn/IT_Landscape/wiki/Docker-Documentatie)
 
 
