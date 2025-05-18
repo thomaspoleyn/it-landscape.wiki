@@ -33,7 +33,7 @@ _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www
 | **Plan**       | Nieuwe features en verbeteringen worden gepland via tickets of user stories.                     | Trello, Jira, GitHub Projects, YouTrack |
 | **Code**       | Developers schrijven code en werken samen via versiebeheer in een centrale repository.           | Git, GitHub, Azure DevOps |
 | **Build**      | De code wordt gecompileerd en gebundeld tot een uitvoerbaar bestand of een package.              | Maven, SBT, Webpack, Bazel |
-| **Test**       | Geautomatiseerde tests worden uitgevoerd om de functionaliteit van de code te controleren.       | JUnit, Selenium, Jenkins |
+| **Testing**       | Geautomatiseerde tests worden uitgevoerd om de functionaliteit van de code te controleren.       | JUnit, Selenium, Jenkins |
 | **Deploy**     | De code wordt automatisch uitgerold naar verschillende omgevingen, zoals staging en productie.   | Docker, AWS, GitHub Actions |
 | **Operate**    | De applicatie wordt beheerd en onderhouden in de productieomgeving.                              | Kubernetes, Chef, Ansible |
 | **Monitor**    | Monitoring bewaakt de statistieken en prestaties van de applicatie in real-time.                 | Datadog, Nagios, Splunk |
