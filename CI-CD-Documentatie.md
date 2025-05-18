@@ -39,7 +39,6 @@ _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www
 | **Monitor**    | Monitoring bewaakt de statistieken en prestaties van de applicatie in real-time.                 | Datadog, Nagios, Splunk |
 
 # Belangrijke voordelen van CI/CD
-* **CI/CD Versnelt de ontwikklingscycli:** Door automatische builds, test en deployments.
 
 1. **CI/CD versnelt de ontwikkelingscyclus:**
   CI/CD automatiseert build, testing en deploy processen, waardoor software sneller en effiëcenter ontwikkeld kan worden.
