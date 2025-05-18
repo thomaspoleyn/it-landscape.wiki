@@ -4,7 +4,7 @@
 # Wat is CI/CD?
 Stel je voor: een team van developers werkt samen aan een applicatie. Na maanden coderen is het eindelijk tijd om de applicatie te testen en te deployen naar de server. Maar dan… Daantje van Quality Assurance vindt toch nog fouten in de code. De developers raken gefrustreerd, want ze moeten opnieuw tijd steken in het oplossen van bugs, het opnieuw testen én het opnieuw deployen van de applicatie.
 
-Dit is een typisch voorbeeld van hoe softwareontwikkeling er vroeger vaak uitzag: handmatig testen, vertragingen, en frustratie bij elk probleem dat opduikt vlak voor oplevering.
+Dit is een typisch voorbeeld van hoe softwareontwikkeling er vroeger vaak uitzag: handmatig testen, vertragingen en frustratie bij elk probleem dat opduikt vlak voor oplevering.
 
 ## De oplossing: CI/CD 🔁
 Gelukkig is daar de laatste jaren veel in veranderd. Sinds ongeveer **2010** zijn er krachtige tools ontwikkeld die dit proces sterk vereenvoudigen en automatiseren. Deze tools vallen onder **CI/CD**, wat staat voor:
@@ -194,7 +194,7 @@ Wanneer je rechtsboven op de groene knop `commit changes` klikt, verschijnt er e
 * De commit message en de description.
 * De branch waarop je de workflow wilt opslaan.
 
-Voor deze tutorial werken op de `main` branch, dus zorg dat deze juist ingesteld staat.
+Voor deze tutorial werken we op de `main` branch, dus zorg dat deze juist ingesteld staat.
 Klik vervolgens op de groene knop `Commit changes` om de workflow op te slaan. 
 
 _**(Bekijk onderstaande screenshot)**_
@@ -224,7 +224,7 @@ _**(Bekijk onderstaande screenshots)**_
 ### Jobs en taken volgen
 
 Onder het knopje jobs kun je de verschillende taken volgen die in de configuratie zijn ingesteld.
-Zo je zie je welke stappen worden uitgevoerd tijdens het builden en deployen van de **Docker** image.
+Zo zie je welke stappen worden uitgevoerd tijdens het builden en deployen van de **Docker** image.
 
 _**(Bekijk onderstaande screenshot)**_
 
