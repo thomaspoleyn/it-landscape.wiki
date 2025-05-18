@@ -40,7 +40,7 @@ _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www
 
 # Belangrijke voordelen van CI/CD
 
-1. **CI/CD versnelt de ontwikkelingscyclus:**
+1. **CI/CD versnelt de ontwikkelingscyclus:**  
   CI/CD automatiseert build, testing en deploy processen, waardoor software sneller en effiëcenter ontwikkeld kan worden.
 
 2. **Fouten en bugs worden vroegtijdig opgespoord:**  
