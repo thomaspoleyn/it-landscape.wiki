@@ -24,7 +24,7 @@ Werkende code wordt meteen live gezet zodra die door alle tests komt.
 Een typische **CI/CD pipeline** bestaat uit **meerdere fasen** die samen zorgen voor een **gestroomde** en **geautomatiseerd development proces**.
 
 ### Een visuele grafiek van het CI/CD proces
-<img src="https://www.testaify.com/hubfs/CI-CD_Pipeline_2-01.webp" width="650">
+<img src="https://www.testaify.com/hubfs/CI-CD_Pipeline_2-01.webp" width="750">
 
 _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www.testaify.com/blog/a-comprehensive-history-of-cicd)_
 
@@ -39,9 +39,7 @@ _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www
 | **Monitor**    | Monitoring bewaakt de statistieken en prestaties van de applicatie in real-time.                 | Datadog, Nagios, Splunk |
 
 # Belangrijke voordelen van CI/CD
-* **verbeterd de samenwerking:**
-* **Maxiliseert automatisering en Efficentie:** 
-* **Vroegtijdige feedback:** 
+
 
 # Tutorial: Het opzetten van een CI/CD pipeline
 ## Stap 1: Een applicatie kiezen
