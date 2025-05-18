@@ -20,10 +20,23 @@ Het doel? Fouten zo snel mogelijk opsporen en zorgen dat de code stabiel blijft,
 Met **CD** hoeft een team dus niet meer te wachten tot een geplande release. 
 Werkende code wordt meteen live gezet zodra die door alle tests komt.
 
+## Het CI/CD proces in detail
+Een typische **CI/CD pipeline** bestaat uit **meerdere fasen** die samen zorgen voor een **gestroomde** en **geautomatiseerd development proces**.
+
 ### Een visuele grafiek van het CI/CD proces
 <img src="https://www.testaify.com/hubfs/CI-CD_Pipeline_2-01.webp" width="650">
 
 _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www.testaify.com/blog/a-comprehensive-history-of-cicd)_
+
+| Fase          | Beschrijving                                                                                      | Veelgebruikte tools |
+|---------------|---------------------------------------------------------------------------------------------------|----------------------|
+| **Plan**       | Nieuwe features en verbeteringen worden gepland via tickets of user stories.                     | Trello, Jira, GitHub Projects, YouTrack |
+| **Code**       | Developers schrijven code en werken samen via versiebeheer in een centrale repository.           | Git, GitHub, Azure DevOps |
+| **Build**      | De code wordt gecompileerd en gebundeld tot een uitvoerbaar bestand of een package.              | Maven, SBT, Webpack, Bazel |
+| **Test**       | Geautomatiseerde tests worden uitgevoerd om de functionaliteit van de code te controleren.       | JUnit, Selenium, Jenkins |
+| **Deploy**     | De code wordt automatisch uitgerold naar verschillende omgevingen, zoals staging en productie.   | Docker, AWS, GitHub Actions |
+| **Operate**    | De applicatie wordt beheerd en onderhouden in de productieomgeving.                              | Kubernetes, Chef, Ansible |
+| **Monitor**    | Monitoring bewaakt de statistieken en prestaties van de applicatie in real-time.                 | Datadog, Nagios, Splunk |
 
 # Belangrijke voordelen van CI/CD
 * **verbeterd de samenwerking:**
