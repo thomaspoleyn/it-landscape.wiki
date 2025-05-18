@@ -40,8 +40,8 @@ _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www
 
 # Belangrijke voordelen van CI/CD
 * **verbeterd de samenwerking:**
-* **Maxiliseert automatisering en Efficentie:**
-* **Vroegtijdige feedback:**
+* **Maxiliseert automatisering en Efficentie:** 
+* **Vroegtijdige feedback:** 
 
 # Tutorial: Het opzetten van een CI/CD pipeline
 ## Stap 1: Een applicatie kiezen
