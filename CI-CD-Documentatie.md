@@ -41,20 +41,20 @@ _Deze afbeelding is afkomstig van [A Comprehensive History of CI/CD](https://www
 # Belangrijke voordelen van CI/CD
 * **CI/CD Versnelt de ontwikklingscycli:** Door automatische builds, test en deployments.
 
-1. **Fouten en bugs worden vroegtijdig opgespoord:**  
-  Dankzij geautomatiseerde builds en tests worden problemen snel gedetecteerd, nog vóór ze productie bereiken.
+1. **CI/CD versnelt de ontwikkelingscyclus:**
+  CI/CD automatiseert build, testing en deploy processen, waardoor software sneller en effiëcenter ontwikkeld kan worden.
 
-2. **Betere samenwerking tussen teamleden:**  
-  Teams van verschillende fases bv testing werken samen via een gedeelde, geautomatiseerde workflow.
+2. **Fouten en bugs worden vroegtijdig opgespoord:**  
+  Dankzij geautomatiseerde builds en tests worden problemen snel gedetecteerd, nog voor ze production bereiken.
 
-3. **Nieuwe features kunnen sneller worden uitgerold:**  
-  Door het CI/CD-proces kunnen nieuwe functionaliteiten snel en betrouwbaar bij de eindgebruiker terechtkomen, zonder handmatige tussenstappen.
+3. **Betere samenwerking tussen teamleden:**  
+  Teams van verschillende disciplines zoals coding en testing, werken samen via een gedeelde geautomatiseerde workflow.
 
-4. **Het reduceert risico’s bij releases:**  
+4. **Nieuwe features kunnen sneller worden uitgerold:**  
+  Door het CI/CD-proces kunnen nieuwe functionaliteiten snel en betrouwbaar bij de eindgebruiker terechtkomen, zonder manuele tussenstappen.
+
+5. **Het reduceert risico’s bij releases:**  
   Continue feedback, automatische validatie en testomgevingen zorgen voor veilige en stabiele deployments.
-
-5. **Verhoogde efficiëntie door automatisering:**  
-  Door repetitieve taken te automatiseren besparen teams tijd en kunnen ze zich focussen op waardevolle ontwikkeling.
 
 # Tutorial: Het opzetten van een CI/CD pipeline
 ## Stap 1: Een applicatie kiezen
