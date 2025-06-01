@@ -201,7 +201,7 @@ _**(Bekijk onderstaande screenshot)**_
 
 # Tutorial: Gebruik van Docker Compose + Mongo Express
 Nu je in staat bent om de **MongoDB** database manueel op te starten en te beheren in een **Docker** container.
-Tonen we je een effciënter manier om dit proces eenvoudiger met behulp van Docker Compose.
+Tonen we je een efficiëntere manier om dit proces eenvoudiger met behulp van Docker Compose.
  
 Zo hoef je niet telkens manueel **Docker** run commando’s uit te voeren, en beheer je alles in één overzichtelijke configuratie.
 
