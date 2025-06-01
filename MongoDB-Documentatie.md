@@ -207,7 +207,7 @@ Zo hoef je niet telkens manueel **Docker** run commando’s uit te voeren, en be
 
 Daarnaast willen we ook gebruik maken van een grafische interface **GUI**, want als je surft naar **`http://localhost:27017/`**, krijg je enkel een lege pagina te zien en jammer genoeg geen visuele interface.
 
-We willen ook gebruik maken van een **GUI** interface want wanneer we naar `http://localhost:27017/` zien we dat niks te zien.
+We willen ook gebruik maken van een **GUI** interface want wanneer we `http://localhost:27017/` openen, zien we niets.
 
 Om dit probleem op te lossen, maken we gebruik van [**Mongo Express**](https://github.com/mongo-express/mongo-express).
 
